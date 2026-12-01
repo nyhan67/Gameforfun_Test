@@ -1,6 +1,6 @@
 /* Chaotic Battlefield offline cache. Network first (so new versions always arrive), cache as the offline fallback. */
-var CACHE = 'cb-v2';
-var CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+var CACHE = 'cb-v6';
+var CORE = ['./', './index.html', './cloud-config.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () {}); })); }).then(function () { return self.skipWaiting(); }));
 });
