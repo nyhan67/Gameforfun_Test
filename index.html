@@ -984,7 +984,7 @@ body[data-orient="land"] #hInfo .hi-main, #hInfo:not([hidden]) .hi-main { flex: 
 .uppick .btn { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 1.1rem; }
 .uppick .btn small { font-size: .72rem; font-weight: 500; opacity: .85; }
 
-/* v285 */
+/* v286 */
 #sgZoom { position: absolute; left: calc(6.4 * var(--u) + 3 * max(34px, calc(6 * var(--u)))); top: calc(2.4 * var(--u)); width: max(34px, calc(5.2 * var(--u))); height: max(34px, calc(5.2 * var(--u))); padding: calc(.8 * var(--u)); border-radius: 50%; border: calc(.25 * var(--u)) solid #d8c48a; background: linear-gradient(#2a323c, #12191f); color: #ffe3a3; display: grid; place-items: center; cursor: pointer; box-shadow: 0 3px 8px rgba(0, 0, 0, .45); z-index: 3; }
 #sgZoom svg { width: 100%; height: 100%; }
 #sgZoom[hidden] { display: none; }
@@ -2265,7 +2265,7 @@ body.eco #cmBg *, body.eco #cmBg::after { animation: none !important; }
 #cmCf img { width: calc(2 * var(--u)); height: calc(2 * var(--u)); vertical-align: middle; }
 #cmCf .icg, #cmCf .icc, #cmCf i { vertical-align: middle; }
 #cmUI.cm-tw .twc, #cmUI.cm-tw .twm { background: rgba(10,6,16,.42); }
-/* v285 */
+/* v286 */
 #rdHpInfo { margin: 4px 0 0; font-size: max(11px, calc(1.35 * var(--u))); color: #e8dfc6; text-shadow: 0 1px 3px #000; }
 #rdHpInfo b { color: #ffd36b; }
 #rdHpInfo .enr { color: #ff8a7a; font-weight: 700; }
@@ -3466,13 +3466,13 @@ window.__runGame = function () {
     { id: 'aron', n: 'อารอน', price: 300, gem: true, cost: 1600, hp: 600, atk: 60, range: 50, spd: 60, as: 2, cd: 16, hit: 'ground', aron: true, armP: 200, armM: 150, h: 70, w: 30, col: '#8a1c1c', pcol: '#ff7a2a', ds: 'อัศวินขี่ม้าเปลวไฟ ธาตุไฟ+มืด ตีวนเป็นวงกว้าง 3 แบบ: ① ฟันกว้าง ② ม้ากระโดดแทงดาบลงพื้น ดาเมจ 200% ติดไฟ ③ เหวี่ยงรอบตัวเป็นวงไฟ ดาเมจจริง คริ 100% ตีได้ทั้งพื้นและอากาศ ศัตรูอ่อนแอ เกราะกาย/เวท +100 ฆ่าศัตรูได้ = เร็วขึ้น 10% นาน 5 วิ (ซ้อนสูงสุด 100%)' },
     { id: 'heli', n: 'เฮลิคอปเตอร์', price: 500, cost: 500, hp: 300, atk: 32, range: 140, spd: 60, as: 0.7, cd: 10, hit: 'hybrid', fly: true, h: 40, w: 26, col: '#5a6b4a', pcol: '#ffd24a', ds: 'เครื่องบินเฮลิคอปเตอร์ติดปืนกล บินได้ ยิงกายภาพเร็วใส่ได้ทั้งพื้นและอากาศ' },
     { id: 'judas', n: 'จูดาส', sec: true, gonly: true, pg: true, mag: true, fly: true, jd: true, cost: 1200, hp: 600, atk: 100, range: 190, spd: 44, as: 2.2, cd: 18, hit: 'hybrid', h: 70, w: 22, col: '#a9cdf5', pcol: '#b06bff', ds: 'ปีศาจปีกค้างคาวสีน้ำเงิน ธาตุมืด บินลอยได้ (ปีกขยับตอนเคลื่อนที่) ตีเป็นดาเมจเวท ตีได้ทั้งพื้นและอากาศ สลับ 2 แบบ: ① ปล่อยคลื่นพลังลำแสงเป็นเส้นตรงทะลุศัตรู ตัวแรกที่โดนติดคริ 100% ② วงเวทสีม่วงผุดใต้ศัตรูพร้อมเอฟเฟกต์พุ่งขึ้นฟ้า ดาเมจวงกว้าง 200% · Lv 10: ได้ประตูนรกฟรี 1 อัน (ในกระเป๋า) วางแล้วเรียกศัตรูทุกตัวที่จูดาสเคยฆ่ามาเป็นพวกเรา · Evo: ทุก 30 วิที่อยู่ในสนาม เปิดประตูใหญ่เรียกบอส EXTREME (สุ่ม) มาโจมตีพิเศษ · ได้จาก Portal เท่านั้น' },
-    /* v285 */
+    /* v286 */
     { id: 'alien', v3: 'alien', o2ok: true, n: 'เอเลี่ยน', cost: 600, hp: 260, atk: 45, range: 125, spd: 40, as: 1.3, cd: 9, hit: 'hybrid', mag: true, h: 40, w: 11, col: '#79d94f', pcol: '#9dff6a', ds: 'มนุษย์ต่างดาวสีเขียวถือปืนเลเซอร์ ยิงดาเมจเวทได้ทั้งพื้นและอากาศ หายใจในอวกาศได้ (ไม่ขาดออกซิเจน)' },
     { id: 'ufo', v3: 'ufo', o2ok: true, n: 'ยูเอฟโอ', price: 800, cost: 500, hp: 380, atk: 40, range: 120, spd: 46, as: 1.2, cd: 11, hit: 'hybrid', fly: true, h: 30, w: 26, col: '#9aa7b8', pcol: '#7dffcf', ds: 'จานบินติดปืน บินได้ ยิงกายภาพได้ทั้งพื้นและอากาศ ยิงลำแสงลงพื้นใต้ยาน ศัตรูที่อยู่ในแสงโดนดาเมจต่อเนื่อง หายใจในอวกาศได้' },
     { id: 'zata', v3: 'zata', sp2: true, gonly: true, n: 'ซาร', cost: 1100, hp: 520, atk: 110, range: 170, spd: 42, as: 1.6, cd: 4, hit: 'hybrid', mag: true, h: 56, w: 13, col: '#3ab8ff', pcol: '#8fe6ff', ds: 'นักเวทปีกขนนกแห่งสายลม ธาตุลม ดาเมจเวท ตีได้ทั้งพื้นและอากาศ ปาขนนกพลังเวทสีฟ้าใส่ศัตรู' },
     { id: 'teo', v3: 'teo', sp2: true, gonly: true, n: 'แทโอ', cost: 1500, hp: 700, atk: 130, cr: 0.15, range: 40, spd: 50, as: 1.5, cd: 16, hit: 'hybrid', h: 58, w: 13, col: '#2a2d34', pcol: '#bfe0ff', ds: 'นักดาบผมขาวผ้าคาดหัวแดง ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ฟันพระจันทร์ได้เมื่อแมพมืด' },
     { id: 'boros', v3: 'boros', o2ok: true, sp2: true, gonly: true, n: 'LordAlien', cost: 1800, hp: 800, atk: 140, cr: 0.25, range: 35, spd: 46, as: 1.5, cd: 20, hit: 'ground', mag: true, h: 64, w: 15, col: '#3d2b66', pcol: '#ff6ae0', ds: 'นักสู้เกราะดาราสีขาวตัดชมพู ดาเมจเวท ตีเฉพาะพื้น เตะใส่ศัตรู ยิงลำแสงยักษ์ใส่ตัวที่ตีมาจากไกล หายใจในอวกาศได้' },
-    /* v285 */
+    /* v286 */
     { id: 'wukong', v3: 'wukong', sec: true, gonly: true, s2: true, n: 'ซุนหงอคง', cost: 1800, hp: 1000, atk: 150, range: 170, spd: 48, as: 1.4, cd: 22, hit: 'hybrid', h: 58, w: 13, col: '#c98a3e', pcol: '#ffcf4a', ds: 'ราชาวานรถือกระบองวิเศษ สวมมงคลทองบนหัว ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ระยะใกล้ฟาดกระบอง ระยะไกลยืดกระบองแทงทะลุทั้งแนว' },
     { id: 'nifl', evx: true, gonly: true, nifl: true, mag: true, n: 'นีฟล์', cost: 1600, hp: 800, atk: 150, range: 40, spd: 44, as: 2, cd: 18, hit: 'hybrid', h: 50, w: 12, col: '#bfe9ff', pcol: '#dff8ff', ds: 'นักดาบผนึกหิมะ ตีติดแช่แข็ง ทุกครั้งที่ 2 ปล่อยคลื่นดาบทะลุ' },
     { id: 'rhaze', sp2: true, gonly: true, rhaze: true, n: 'เรซ', cost: 1300, hp: 600, atk: 80, range: 140, spd: 48, as: 1.5, cd: 14, hit: 'hybrid', h: 50, w: 12, col: '#ff6a3d', pcol: '#ff3355', ds: 'นักล่ากรงเล็บเพลิง ข่วนลดฮีล 70% และทำให้อ่อนแอ ทุกการตีครั้งที่ 3 ยิงลูกศรเพลิงระเบิด' },
@@ -13487,6 +13487,24 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   };
   window.__evr = { cur: evCur, at: evIdxAt, VM: VM, VS: VS, vmInit: vmInit };
 
+  /* ================= v286: the Random Events card follows the current event (picture, icon, colour, text) ================= */
+    vmPreview = function (c, w, h) {
+    c.save(); c.fillStyle = 'rgba(40,0,20,.55)'; c.fillRect(0, 0, w, h);
+    var mx = w * 0.5, my = h * 0.3, g = c.createRadialGradient(mx, my, 2, mx, my, w * 0.2); g.addColorStop(0, '#ff4a5a'); g.addColorStop(0.5, '#c4142e'); g.addColorStop(1, 'rgba(196,20,46,0)'); c.fillStyle = g; c.beginPath(); c.arc(mx, my, w * 0.2, 0, 6.283); c.fill();
+    c.fillStyle = '#d2183a'; c.beginPath(); c.arc(mx, my, w * 0.1, 0, 6.283); c.fill(); c.restore();
+    c.save(); c.fillStyle = '#07030a';
+    for (var i = 0; i < 5; i++) { var bx = w * (0.12 + i * 0.17), by = h * (0.18 + (i % 2) * 0.14), s = w / 230; c.beginPath(); c.moveTo(bx, by); c.quadraticCurveTo(bx + 6 * s, by - 6 * s, bx + 11 * s, by); c.quadraticCurveTo(bx + 16 * s, by - 6 * s, bx + 22 * s, by); c.lineTo(bx + 11 * s, by + 4 * s); c.closePath(); c.fill(); }
+    c.restore();
+  };
+  var EV_SKIN = {
+    sea: { c: '#4ac8ff', ic: '<path d="M3 15c3-3 6 3 9 0s6 3 9 0" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M3 10c3-3 6 3 9 0s6 3 9 0" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" opacity=".6"/>' },
+    moon: { c: '#ff4a5a', ic: '<path d="M15 4a8 8 0 1 0 5 13A7 7 0 0 1 15 4z" fill="currentColor"/>' }
+  };
+  Object.defineProperty(MODE_SKIN[4], 'c', { get: function () { return EV_SKIN[evCur()].c; }, configurable: true });
+  Object.defineProperty(MODE_SKIN[4], 'ic', { get: function () { return EV_SKIN[evCur()].ic; }, configurable: true });
+  function evModePv(cv2) { if (evCur() === 'moon') { drawMapPreview(cv2, 0); vmPreview(cv2.getContext('2d'), cv2.width, cv2.height); } else drawMapPreview(cv2, 12); }
+  function evModeSub() { var e = evObj(evCur()), m = Math.ceil(evLeft() / 60000); return 'ตอนนี้: ' + e.n + ' · ชนะครั้งแรกได้ ' + CH[heroIdxById(e.hero)].n + ' · เปลี่ยนอีเวนท์ในอีก ' + m + ' นาที'; }
+
   /* v200 accuracy & evasion: everyone 100% acc / 10% eva; enemies +1% of each every 10 s; bosses never miss */
   var ACC0 = 1, EVA0 = 0.10;
   function isBossU(u) { return !!(u && (u.boss || (u.d && (u.d.xb || u.d.pt || u.d.boss)))); }
@@ -19299,11 +19317,11 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
      { t: 'Random Events', ids: [13], sub: 'อีเวนท์สุ่มเปลี่ยนทุก 1 ชั่วโมง · ชนะครั้งแรกได้ตัวละครใหม่ (โพไซดอน · เวสเปอร์)', pv: 12, go: 13 },
      { t: 'ทดลองตัวละคร', ids: [16], sub: 'ฐานไม่มีวันแตก · ปล่อยตัวละครได้ฟรีทั้งสองฝั่ง · ไม่กระทบข้อมูลเซฟ', pv: 0, go: 16 }].forEach(function (m) {
       var b = document.createElement('button'); b.type = 'button'; b.className = 'modeopt' + (m.ids.indexOf(mapId) >= 0 ? ' on' : '');
-      var cv2 = document.createElement('canvas'); cv2.width = 230; cv2.height = 122; drawMapPreview(cv2, m.pv);
+      var cv2 = document.createElement('canvas'); cv2.width = 230; cv2.height = 122; if (m.go === 13) evModePv(cv2); else drawMapPreview(cv2, m.pv);
       if (m.pv === 4) { var pv2 = cv2.getContext('2d'); pv2.fillStyle = 'rgba(120,10,20,.35)'; pv2.fillRect(0, 0, 400, 400); pv2.font = '700 34px Kanit, sans-serif'; pv2.textAlign = 'center'; pv2.lineWidth = 4; pv2.strokeStyle = '#2a0008'; pv2.fillStyle = '#ffd24a'; pv2.strokeText('\u221e', 46, 40); pv2.fillText('\u221e', 46, 40); }
       b.appendChild(cv2);
       var nm = document.createElement('b'); nm.textContent = m.t; b.appendChild(nm);
-      var sm2 = document.createElement('small'); sm2.textContent = m.sub; b.appendChild(sm2);
+      var sm2 = document.createElement('small'); sm2.textContent = m.go === 13 ? evModeSub() : m.sub; b.appendChild(sm2);
       b.addEventListener('click', function () { if (m.ids.indexOf(mapId) < 0) mapId = m.go; if (mapId !== 16) { try { store.setItem('rl-map', mapId); } catch (err) {} } show('modeUI', false); refreshOpts(); });
       ls.appendChild(b);
     });
@@ -19418,6 +19436,9 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
 
   /* v202 update log: newest first; the button shows a dot until the newest entry has been opened */
   var ULOG = [
+    { v: 'v286', t: 'การ์ด Random Events เปลี่ยนตามอีเวนท์', it: [
+      'ในหน้าเลือกโหมด การ์ด Random Events เปลี่ยนรูป ไอคอน สี และข้อความตามอีเวนท์ตอนนี้: ทะเลเลเวียธาน = ทะเลสีฟ้า · ราตรีจันทร์เลือด = เมืองกลางคืน จันทร์เลือด ค้างคาว สีแดง',
+      'การ์ดบอกชื่ออีเวนท์ ตัวละครที่ได้ และอีกกี่นาทีจะเปลี่ยนอีเวนท์'] },
     { v: 'v285', t: 'Random Events + ตัวละครใหม่ เวสเปอร์', it: [
       'โหมด Event เปลี่ยนชื่อเป็น Random Events: อีเวนท์สุ่มเปลี่ยนทุก 1 ชั่วโมง (ทุกคนเจออีเวนท์เดียวกันในชั่วโมงนั้น ไม่ซ้ำกับชั่วโมงก่อน) · หน้าเลือกโหมดบอกเวลานับถอยหลังว่าอีกกี่นาทีจะเปลี่ยน · เข้าด่านทันก่อนหมดชั่วโมงเล่นจนจบได้',
       'อีเวนท์ ทะเลเลเวียธาน (ของเดิม) ชนะได้ โพไซดอน',
