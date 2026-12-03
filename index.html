@@ -984,7 +984,7 @@ body[data-orient="land"] #hInfo .hi-main, #hInfo:not([hidden]) .hi-main { flex: 
 .uppick .btn { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 1.1rem; }
 .uppick .btn small { font-size: .72rem; font-weight: 500; opacity: .85; }
 
-/* v286 */
+/* v287 */
 #sgZoom { position: absolute; left: calc(6.4 * var(--u) + 3 * max(34px, calc(6 * var(--u)))); top: calc(2.4 * var(--u)); width: max(34px, calc(5.2 * var(--u))); height: max(34px, calc(5.2 * var(--u))); padding: calc(.8 * var(--u)); border-radius: 50%; border: calc(.25 * var(--u)) solid #d8c48a; background: linear-gradient(#2a323c, #12191f); color: #ffe3a3; display: grid; place-items: center; cursor: pointer; box-shadow: 0 3px 8px rgba(0, 0, 0, .45); z-index: 3; }
 #sgZoom svg { width: 100%; height: 100%; }
 #sgZoom[hidden] { display: none; }
@@ -2265,7 +2265,7 @@ body.eco #cmBg *, body.eco #cmBg::after { animation: none !important; }
 #cmCf img { width: calc(2 * var(--u)); height: calc(2 * var(--u)); vertical-align: middle; }
 #cmCf .icg, #cmCf .icc, #cmCf i { vertical-align: middle; }
 #cmUI.cm-tw .twc, #cmUI.cm-tw .twm { background: rgba(10,6,16,.42); }
-/* v286 */
+/* v287 */
 #rdHpInfo { margin: 4px 0 0; font-size: max(11px, calc(1.35 * var(--u))); color: #e8dfc6; text-shadow: 0 1px 3px #000; }
 #rdHpInfo b { color: #ffd36b; }
 #rdHpInfo .enr { color: #ff8a7a; font-weight: 700; }
@@ -2496,6 +2496,55 @@ body.lgOn #evSnow { display: none !important; }
 /* ================= v283: Rhaze bag skill ================= */
 #bagGrid .bslot.rzoff canvas { filter: grayscale(.7) brightness(.6); }
 #bagGrid .bslot.rzoff .bc { color: #ff9a9a; }
+/* ================= v287: new sub-stat reroll ================= */
+.rr2 { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr); gap: 10px; align-items: start; }
+.rr2list { display: flex; flex-direction: column; gap: 6px; max-height: calc(34 * var(--u)); overflow-y: auto; padding-right: 2px; }
+.rr2it { display: flex; align-items: center; gap: 8px; text-align: left; padding: 5px 8px; border: 0; border-radius: 12px; cursor: pointer; background: rgba(255,255,255,.05); box-shadow: inset 0 0 0 1px rgba(255,255,255,.08); color: #eee6f8; font: 500 calc(1.35 * var(--u)) var(--font-body, Sarabun, sans-serif); }
+.rr2it canvas { width: calc(5 * var(--u)); height: calc(5 * var(--u)); flex: none; border-radius: 8px; background: rgba(0,0,0,.35); }
+.rr2it span { display: flex; flex-direction: column; min-width: 0; }
+.rr2it b { color: #fff; font-size: 1.08em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rr2it small { color: #b9a9d4; font-size: .92em; }
+.rr2it small:first-of-type { color: #ffd76a; }
+.rr2it.on { background: rgba(255,200,80,.14); box-shadow: inset 0 0 0 2px #ffc850; }
+.rr2mini em, .rr2t em { font-style: normal; font-weight: 700; }
+.rr2mini .g, .rr2t .g { color: #7dff9a; }
+.rr2mini .b, .rr2t .b { color: #ff7a8a; }
+.rr2card { display: flex; flex-direction: column; gap: 6px; padding: 8px 12px; border-radius: 14px; background: rgba(0,0,0,.32); box-shadow: inset 0 0 0 1px rgba(255,255,255,.1); font-size: calc(1.4 * var(--u)); color: #eee6f8; }
+.rr2hd { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.rr2hd b { color: #fff; font: 800 calc(1.7 * var(--u)) var(--font-display, Kanit, sans-serif); }
+.rr2hd small { color: #b9a9d4; }
+.rr2lines, .rr2cmp { display: flex; flex-direction: column; gap: 4px; }
+.rr2bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.rr2cmp { display: grid; grid-template-columns: minmax(0, 1fr); }
+.rr2ch { display: inline-flex; gap: 8px; align-items: center; color: #b9a9d4; font-size: .92em; }
+.rr2cmp .rr2ch { display: none; }
+.rr2row { display: flex; align-items: center; gap: 6px; padding: 2px 4px; border-radius: 10px; background: rgba(255,255,255,.04); }
+.rr2row.lk { box-shadow: inset 0 0 0 1.5px rgba(255,215,106,.7); background: rgba(255,215,106,.07); }
+.rr2v { flex: 1 1 0; min-width: 0; display: flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 8px; white-space: nowrap; }
+.rr2v i { font-style: normal; width: 1.1em; text-align: center; }
+.rr2v b { margin-left: auto; font-weight: 800; }
+.rr2v.good { color: #e9fff0; background: rgba(60,200,110,.12); }
+.rr2v.good i, .rr2v.good b { color: #7dff9a; }
+.rr2v.bad { color: #ffe3e7; background: rgba(230,60,80,.13); }
+.rr2v.bad i, .rr2v.bad b { color: #ff7a8a; }
+.rr2v.old { opacity: .62; }
+.rr2v.new { animation: rr2pop .35s ease-out; }
+.rr2v.spin { filter: blur(.4px); opacity: .85; }
+@keyframes rr2pop { 0% { transform: scale(.85); opacity: .3; } 70% { transform: scale(1.06); } 100% { transform: none; opacity: 1; } }
+.rr2ar { font-style: normal; color: #ffd76a; font-weight: 800; }
+.rr2lock { flex: none; display: inline-flex; align-items: center; gap: 3px; border: 0; cursor: pointer; padding: 2px 9px; border-radius: 999px; background: rgba(255,255,255,.08); color: #cdbfe6; font: 700 .9em var(--font-display, Kanit, sans-serif); min-height: 26px; }
+.rr2lock svg.ic { width: 1.2em; height: 1.2em; opacity: .55; }
+.rr2lock.on { background: linear-gradient(#ffe39a, #e0a52a); color: #3a2400; }
+.rr2lock.on svg.ic { opacity: 1; }
+.rr2lock:disabled { opacity: .35; cursor: default; }
+.rr2foot { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; color: #b9a9d4; font-size: .92em; }
+.rr2t { display: inline-flex; gap: 8px; }
+.rr2btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.rr2btns .rdbtn2 { min-height: 38px; padding: 6px 16px; }
+.rr2btns svg.ic { width: 1.2em; height: 1.2em; }
+.rdbtn2.rr2old { background: rgba(255,255,255,.1); color: #eee6f8; box-shadow: inset 0 0 0 1px rgba(255,255,255,.2); }
+.rr2note { color: #a99bc2; font-size: .88em; }
+@media (prefers-reduced-motion: reduce) { .rr2v.new { animation: none; } }
 </style>
 
 <div class="wrap">
@@ -3466,13 +3515,13 @@ window.__runGame = function () {
     { id: 'aron', n: 'อารอน', price: 300, gem: true, cost: 1600, hp: 600, atk: 60, range: 50, spd: 60, as: 2, cd: 16, hit: 'ground', aron: true, armP: 200, armM: 150, h: 70, w: 30, col: '#8a1c1c', pcol: '#ff7a2a', ds: 'อัศวินขี่ม้าเปลวไฟ ธาตุไฟ+มืด ตีวนเป็นวงกว้าง 3 แบบ: ① ฟันกว้าง ② ม้ากระโดดแทงดาบลงพื้น ดาเมจ 200% ติดไฟ ③ เหวี่ยงรอบตัวเป็นวงไฟ ดาเมจจริง คริ 100% ตีได้ทั้งพื้นและอากาศ ศัตรูอ่อนแอ เกราะกาย/เวท +100 ฆ่าศัตรูได้ = เร็วขึ้น 10% นาน 5 วิ (ซ้อนสูงสุด 100%)' },
     { id: 'heli', n: 'เฮลิคอปเตอร์', price: 500, cost: 500, hp: 300, atk: 32, range: 140, spd: 60, as: 0.7, cd: 10, hit: 'hybrid', fly: true, h: 40, w: 26, col: '#5a6b4a', pcol: '#ffd24a', ds: 'เครื่องบินเฮลิคอปเตอร์ติดปืนกล บินได้ ยิงกายภาพเร็วใส่ได้ทั้งพื้นและอากาศ' },
     { id: 'judas', n: 'จูดาส', sec: true, gonly: true, pg: true, mag: true, fly: true, jd: true, cost: 1200, hp: 600, atk: 100, range: 190, spd: 44, as: 2.2, cd: 18, hit: 'hybrid', h: 70, w: 22, col: '#a9cdf5', pcol: '#b06bff', ds: 'ปีศาจปีกค้างคาวสีน้ำเงิน ธาตุมืด บินลอยได้ (ปีกขยับตอนเคลื่อนที่) ตีเป็นดาเมจเวท ตีได้ทั้งพื้นและอากาศ สลับ 2 แบบ: ① ปล่อยคลื่นพลังลำแสงเป็นเส้นตรงทะลุศัตรู ตัวแรกที่โดนติดคริ 100% ② วงเวทสีม่วงผุดใต้ศัตรูพร้อมเอฟเฟกต์พุ่งขึ้นฟ้า ดาเมจวงกว้าง 200% · Lv 10: ได้ประตูนรกฟรี 1 อัน (ในกระเป๋า) วางแล้วเรียกศัตรูทุกตัวที่จูดาสเคยฆ่ามาเป็นพวกเรา · Evo: ทุก 30 วิที่อยู่ในสนาม เปิดประตูใหญ่เรียกบอส EXTREME (สุ่ม) มาโจมตีพิเศษ · ได้จาก Portal เท่านั้น' },
-    /* v286 */
+    /* v287 */
     { id: 'alien', v3: 'alien', o2ok: true, n: 'เอเลี่ยน', cost: 600, hp: 260, atk: 45, range: 125, spd: 40, as: 1.3, cd: 9, hit: 'hybrid', mag: true, h: 40, w: 11, col: '#79d94f', pcol: '#9dff6a', ds: 'มนุษย์ต่างดาวสีเขียวถือปืนเลเซอร์ ยิงดาเมจเวทได้ทั้งพื้นและอากาศ หายใจในอวกาศได้ (ไม่ขาดออกซิเจน)' },
     { id: 'ufo', v3: 'ufo', o2ok: true, n: 'ยูเอฟโอ', price: 800, cost: 500, hp: 380, atk: 40, range: 120, spd: 46, as: 1.2, cd: 11, hit: 'hybrid', fly: true, h: 30, w: 26, col: '#9aa7b8', pcol: '#7dffcf', ds: 'จานบินติดปืน บินได้ ยิงกายภาพได้ทั้งพื้นและอากาศ ยิงลำแสงลงพื้นใต้ยาน ศัตรูที่อยู่ในแสงโดนดาเมจต่อเนื่อง หายใจในอวกาศได้' },
     { id: 'zata', v3: 'zata', sp2: true, gonly: true, n: 'ซาร', cost: 1100, hp: 520, atk: 110, range: 170, spd: 42, as: 1.6, cd: 4, hit: 'hybrid', mag: true, h: 56, w: 13, col: '#3ab8ff', pcol: '#8fe6ff', ds: 'นักเวทปีกขนนกแห่งสายลม ธาตุลม ดาเมจเวท ตีได้ทั้งพื้นและอากาศ ปาขนนกพลังเวทสีฟ้าใส่ศัตรู' },
     { id: 'teo', v3: 'teo', sp2: true, gonly: true, n: 'แทโอ', cost: 1500, hp: 700, atk: 130, cr: 0.15, range: 40, spd: 50, as: 1.5, cd: 16, hit: 'hybrid', h: 58, w: 13, col: '#2a2d34', pcol: '#bfe0ff', ds: 'นักดาบผมขาวผ้าคาดหัวแดง ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ฟันพระจันทร์ได้เมื่อแมพมืด' },
     { id: 'boros', v3: 'boros', o2ok: true, sp2: true, gonly: true, n: 'LordAlien', cost: 1800, hp: 800, atk: 140, cr: 0.25, range: 35, spd: 46, as: 1.5, cd: 20, hit: 'ground', mag: true, h: 64, w: 15, col: '#3d2b66', pcol: '#ff6ae0', ds: 'นักสู้เกราะดาราสีขาวตัดชมพู ดาเมจเวท ตีเฉพาะพื้น เตะใส่ศัตรู ยิงลำแสงยักษ์ใส่ตัวที่ตีมาจากไกล หายใจในอวกาศได้' },
-    /* v286 */
+    /* v287 */
     { id: 'wukong', v3: 'wukong', sec: true, gonly: true, s2: true, n: 'ซุนหงอคง', cost: 1800, hp: 1000, atk: 150, range: 170, spd: 48, as: 1.4, cd: 22, hit: 'hybrid', h: 58, w: 13, col: '#c98a3e', pcol: '#ffcf4a', ds: 'ราชาวานรถือกระบองวิเศษ สวมมงคลทองบนหัว ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ระยะใกล้ฟาดกระบอง ระยะไกลยืดกระบองแทงทะลุทั้งแนว' },
     { id: 'nifl', evx: true, gonly: true, nifl: true, mag: true, n: 'นีฟล์', cost: 1600, hp: 800, atk: 150, range: 40, spd: 44, as: 2, cd: 18, hit: 'hybrid', h: 50, w: 12, col: '#bfe9ff', pcol: '#dff8ff', ds: 'นักดาบผนึกหิมะ ตีติดแช่แข็ง ทุกครั้งที่ 2 ปล่อยคลื่นดาบทะลุ' },
     { id: 'rhaze', sp2: true, gonly: true, rhaze: true, n: 'เรซ', cost: 1300, hp: 600, atk: 80, range: 140, spd: 48, as: 1.5, cd: 14, hit: 'hybrid', h: 50, w: 12, col: '#ff6a3d', pcol: '#ff3355', ds: 'นักล่ากรงเล็บเพลิง ข่วนลดฮีล 70% และทำให้อ่อนแอ ทุกการตีครั้งที่ 3 ยิงลูกศรเพลิงระเบิด' },
@@ -13505,6 +13554,88 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   function evModePv(cv2) { if (evCur() === 'moon') { drawMapPreview(cv2, 0); vmPreview(cv2.getContext('2d'), cv2.width, cv2.height); } else drawMapPreview(cv2, 12); }
   function evModeSub() { var e = evObj(evCur()), m = Math.ceil(evLeft() / 60000); return 'ตอนนี้: ' + e.n + ' · ชนะครั้งแรกได้ ' + CH[heroIdxById(e.hero)].n + ' · เปลี่ยนอีเวนท์ในอีก ' + m + ' นาที'; }
 
+  /* ================= v287: new sub-stat reroll (lock lines, roll animation, keep new or old) ================= */
+  var RR2 = { BASE: 30, LOCK: 20 };
+  /* never crash on an odd old item: every star gets exactly one line */
+  function wFixSub(w) {
+    var d = wDef(w.id); if (!d) return false; var ch = false;
+    if (!Array.isArray(w.sub)) { w.sub = []; ch = true; }
+    w.sub = w.sub.filter(function (x) { var ok = Array.isArray(x) && WSTAT[x[0]]; if (!ok) ch = true; return ok; });
+    while (w.sub.length < w.st) { w.sub.push(wRoll1(d.slot, w.r)); ch = true; }
+    if (w.sub.length > w.st) { w.sub.length = w.st; ch = true; }
+    if (w.neg && w.neg.length) { w.neg = []; ch = true; }
+    return ch;
+  }
+  (function () { var ch = false; wpnInv.forEach(function (w) { try { if (wFixSub(w)) ch = true; } catch (e) {} }); if (ch) wSave(); })();
+  var wStatsHtml0_287 = wStatsHtml;
+  wStatsHtml = function (w) { try { wFixSub(w); } catch (e) {} return wStatsHtml0_287.apply(this, arguments); };
+  function rr2Cost(w) { var L = RDU.rrLock && RDU.rrLock[w.u] || [], n = 0; for (var i = 0; i < w.st; i++) if (L[i]) n++; return RR2.BASE + RR2.LOCK * n; }
+  function rr2Line(x, cls) {
+    var bad = x[1] < 0;
+    return '<span class="rr2v ' + (bad ? 'bad' : 'good') + (cls ? ' ' + cls : '') + '"><i>' + (bad ? '✖' : '★') + '</i>' + WSTAT[x[0]][0] + '<b>' + wFmt(x[0], x[1]) + '</b></span>';
+  }
+  function rr2Tally(sub) { var g = 0; sub.forEach(function (x) { if (x[1] >= 0) g++; }); return '<span class="rr2t"><em class="g">ดี ' + g + '</em><em class="b">เสีย ' + (sub.length - g) + '</em></span>'; }
+  function rr2Render(S) {
+    var L = rdSetItems(function (w) { return w.st > 0; });
+    RDU.rrLock = RDU.rrLock || {};
+    S.innerHTML = '<div class="rdhow">' + icSvg('dice') + '<span>แตะชิ้นเซต · ล็อกช่องที่อยากเก็บไว้ · กดสุ่ม แล้วเลือกว่าจะใช้ค่าใหม่หรือเก็บค่าเดิม · แต่ละช่องสุ่มได้ ★ ดี หรือ ✖ เสีย อย่างละ 50%</span></div>' +
+      (L.length ? '<div class="rr2"><div class="rr2list" id="rr2L"></div><div class="rr2card" id="rr2C"></div></div>' : '<p class="rdempty">ยังไม่มีชิ้นเซตที่มีดาว · ผสานดาวที่หน้าอุปกรณ์ก่อน</p>');
+    if (!L.length) return;
+    var LS = $('rr2L');
+    if (!RDU.pick || !L.some(function (w) { return w.u === RDU.pick; })) RDU.pick = L[0].u;
+    L.forEach(function (w) {
+      try { wFixSub(w); } catch (e) {}
+      var d = wDef(w.id), b = document.createElement('button'); b.type = 'button'; b.className = 'rr2it' + (w.u === RDU.pick ? ' on' : '');
+      var cv2 = document.createElement('canvas'); cv2.width = 72; cv2.height = 72; try { wDraw(cv2, w); } catch (e) {} b.appendChild(cv2);
+      var g = 0; w.sub.forEach(function (x) { if (x[1] >= 0) g++; });
+      b.insertAdjacentHTML('beforeend', '<span><b>' + d.n + '</b><small>' + WRN2[w.r] + ' +' + w.lv + ' · ' + '★'.repeat(w.st) + '</small><small class="rr2mini"><em class="g">ดี ' + g + '</em> <em class="b">เสีย ' + (w.st - g) + '</em>' + (wOwner(w.u) >= 0 && CH[wOwner(w.u)] ? ' · ใส่อยู่: ' + CH[wOwner(w.u)].n : '') + '</small></span>');
+      b.addEventListener('click', function () { if (RDU.rrPend && RDU.rrPend.u !== w.u) RDU.rrPend = null; RDU.pick = w.u; rdShopRender(); });
+      LS.appendChild(b);
+    });
+    var w = wByU(RDU.pick), d = wDef(w.id), C = $('rr2C'), lock = RDU.rrLock[w.u] = (RDU.rrLock[w.u] || []).slice(0, w.st), P = RDU.rrPend && RDU.rrPend.u === w.u ? RDU.rrPend : null;
+    var nLock = lock.filter(Boolean).length, cost = rr2Cost(w), ok = RDS.sh >= cost;
+    var h = '<div class="rr2hd"><b>' + d.n + '</b><small>' + WRN2[w.r] + ' · +' + w.lv + ' · ' + w.st + ' ดาว</small></div>';
+    if (P) {
+      h += '<div class="rr2cmp"><span class="rr2ch">ค่าเดิม ' + rr2Tally(w.sub) + '</span><span class="rr2ch">ค่าใหม่ ' + rr2Tally(P.sub) + '</span>';
+      for (var i = 0; i < w.st; i++) h += '<div class="rr2row' + (lock[i] ? ' lk' : '') + '">' + rr2Line(w.sub[i], 'old') + '<i class="rr2ar">›</i>' + rr2Line(P.sub[i], lock[i] ? '' : 'new') + '</div>';
+      h += '</div><div class="rr2btns rr2bar"><button type="button" class="rdbtn2 go" id="rr2Keep">✔ ใช้ค่าใหม่</button><button type="button" class="rdbtn2 rr2old" id="rr2Back">↩ เก็บค่าเดิม</button></div><small class="rr2note">ใช้เศษไปแล้ว · ถ้าปิดหน้านี้โดยไม่เลือก จะเก็บค่าเดิมไว้</small>';
+    } else {
+      h += '<div class="rr2lines">';
+      for (var j = 0; j < w.st; j++) {
+        var canLock = lock[j] || nLock < w.st - 1;
+        h += '<div class="rr2row' + (lock[j] ? ' lk' : '') + '">' + rr2Line(w.sub[j]) + '<button type="button" class="rr2lock' + (lock[j] ? ' on' : '') + '" data-i="' + j + '"' + (canLock ? '' : ' disabled') + ' aria-pressed="' + !!lock[j] + '" aria-label="ล็อกช่องที่ ' + (j + 1) + '">' + icSvg('lock') + '<span>' + (lock[j] ? 'ล็อก' : 'ล็อก') + '</span></button></div>';
+      }
+      h += '</div><div class="rr2bar"><button type="button" class="rdbtn2 go" id="rr2Go"' + (ok ? '' : ' disabled') + '>' + icSvg('dice') + 'สุ่มใหม่ ' + rdCost(cost) + '</button><div class="rr2foot">' + rr2Tally(w.sub) + '<small>ล็อก ' + nLock + ' ช่อง · +' + RR2.LOCK + ' เศษ/ช่อง</small></div></div>' + (ok ? '' : '<small class="rdneed">เศษไม่พอ · ต้องใช้ ' + cost + ' มี ' + RDS.sh + '</small>');
+    }
+    C.innerHTML = h;
+    if (P) {
+      $('rr2Keep').addEventListener('click', function () { w.sub = P.sub.map(function (x) { return [x[0], x[1]]; }); w.neg = []; RDU.rrPend = null; wSave(); sfx('crit'); cbToast('ใช้ค่าใหม่แล้ว'); rdShopRender(); });
+      $('rr2Back').addEventListener('click', function () { RDU.rrPend = null; sfx('coin'); cbToast('เก็บค่าเดิมไว้'); rdShopRender(); });
+      return;
+    }
+    Array.prototype.forEach.call(C.querySelectorAll('.rr2lock'), function (b) { b.addEventListener('click', function () { var i = +b.dataset.i; lock[i] = !lock[i]; rdShopRender(); }); });
+    $('rr2Go').addEventListener('click', function () {
+      var c2 = rr2Cost(w); if (RDS.sh < c2 || RDU.rrBusy) return;
+      RDS.sh -= c2; rdSave(); RDU.rrBusy = true;
+      var nsub = w.sub.map(function (x, i) { return lock[i] ? [x[0], x[1]] : wRoll1(d.slot, w.r); });
+      /* a short dice roll on the unlocked lines before the result shows */
+      var rows = C.querySelectorAll('.rr2row'), n = 0, go = this; go.disabled = true; sfx('wave');
+      var iv = setInterval(function () {
+        n++;
+        Array.prototype.forEach.call(rows, function (r, i) { if (lock[i]) return; var f = wRoll1(d.slot, w.r), sp = r.querySelector('.rr2v'); if (sp) sp.outerHTML = rr2Line(f, 'spin'); });
+        if (n >= 9) { clearInterval(iv); RDU.rrBusy = false; RDU.rrPend = { u: w.u, sub: nsub }; if (typeof rdTkRender === 'function') rdTkRender(); rdShopRender(); sfx('coin'); }
+      }, 70);
+    });
+  }
+  var rdShopRender0_287 = rdShopRender;
+  rdShopRender = function () {
+    if (RDU.shopTab !== 'rr') { RDU.rrPend = null; return rdShopRender0_287.apply(this, arguments); }
+    try { rdShopRender0_287.apply(this, arguments); } catch (e) {}
+    var S = $('rdSb'); if (S) rr2Render(S);
+  };
+  var rdShop0_287 = rdShop;
+  rdShop = function (tab) { var keep = tab === 'rr' && RDU.shopTab === 'rr' ? RDU.pick : null; RDU.rrPend = null; var r = rdShop0_287.apply(this, arguments); if (keep) { RDU.pick = keep; rdShopRender(); } return r; };
+
   /* v200 accuracy & evasion: everyone 100% acc / 10% eva; enemies +1% of each every 10 s; bosses never miss */
   var ACC0 = 1, EVA0 = 0.10;
   function isBossU(u) { return !!(u && (u.boss || (u.d && (u.d.xb || u.d.pt || u.d.boss)))); }
@@ -19436,6 +19567,11 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
 
   /* v202 update log: newest first; the button shows a dot until the newest entry has been opened */
   var ULOG = [
+    { v: 'v287', t: 'ระบบสุ่มสแต็กรองใหม่', it: [
+      'ร้านเศษอสูร → สุ่มใหม่ ทำใหม่ทั้งหน้า: รายการชิ้นเซตทางซ้ายบอกชื่อ เลเวล ดาว จำนวนสแต็กดี/เสีย และใครใส่อยู่ · ทางขวาเห็นทุกช่องชัดเจน ★ ดี สีเขียว ✖ เสีย สีแดง',
+      'ล็อกช่องที่อยากเก็บไว้ได้ (+20 เศษต่อช่อง ล็อกได้ทุกช่องยกเว้น 1) · สุ่มแล้วมีแอนิเมชันทอยค่า',
+      'สุ่มแล้วเห็นค่าเดิมเทียบค่าใหม่ทีละช่อง แล้วเลือกได้ว่าจะ ใช้ค่าใหม่ หรือ เก็บค่าเดิม (ปิดหน้าไปโดยไม่เลือก = เก็บค่าเดิม)',
+      'แก้บัค: อุปกรณ์เก่าบางชิ้นที่ข้อมูลสแต็กรองไม่ครบ ทำให้หน้าสุ่มใหม่ว่างเปล่า ตอนนี้ซ่อมให้อัตโนมัติ'] },
     { v: 'v286', t: 'การ์ด Random Events เปลี่ยนตามอีเวนท์', it: [
       'ในหน้าเลือกโหมด การ์ด Random Events เปลี่ยนรูป ไอคอน สี และข้อความตามอีเวนท์ตอนนี้: ทะเลเลเวียธาน = ทะเลสีฟ้า · ราตรีจันทร์เลือด = เมืองกลางคืน จันทร์เลือด ค้างคาว สีแดง',
       'การ์ดบอกชื่ออีเวนท์ ตัวละครที่ได้ และอีกกี่นาทีจะเปลี่ยนอีเวนท์'] },
