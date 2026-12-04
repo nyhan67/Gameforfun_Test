@@ -984,7 +984,7 @@ body[data-orient="land"] #hInfo .hi-main, #hInfo:not([hidden]) .hi-main { flex: 
 .uppick .btn { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 1.1rem; }
 .uppick .btn small { font-size: .72rem; font-weight: 500; opacity: .85; }
 
-/* v326 */
+/* v327 */
 #sgZoom { position: absolute; left: calc(6.4 * var(--u) + 3 * max(34px, calc(6 * var(--u)))); top: calc(2.4 * var(--u)); width: max(34px, calc(5.2 * var(--u))); height: max(34px, calc(5.2 * var(--u))); padding: calc(.8 * var(--u)); border-radius: 50%; border: calc(.25 * var(--u)) solid #d8c48a; background: linear-gradient(#2a323c, #12191f); color: #ffe3a3; display: grid; place-items: center; cursor: pointer; box-shadow: 0 3px 8px rgba(0, 0, 0, .45); z-index: 3; }
 #sgZoom svg { width: 100%; height: 100%; }
 #sgZoom[hidden] { display: none; }
@@ -2265,7 +2265,7 @@ body.eco #cmBg *, body.eco #cmBg::after { animation: none !important; }
 #cmCf img { width: calc(2 * var(--u)); height: calc(2 * var(--u)); vertical-align: middle; }
 #cmCf .icg, #cmCf .icc, #cmCf i { vertical-align: middle; }
 #cmUI.cm-tw .twc, #cmUI.cm-tw .twm { background: rgba(10,6,16,.42); }
-/* v326 */
+/* v327 */
 #rdHpInfo { margin: 4px 0 0; font-size: max(11px, calc(1.35 * var(--u))); color: #e8dfc6; text-shadow: 0 1px 3px #000; }
 #rdHpInfo b { color: #ffd36b; }
 #rdHpInfo .enr { color: #ff8a7a; font-weight: 700; }
@@ -4107,13 +4107,13 @@ window.__runGame = function () {
     { id: 'aron', n: 'อารอน', price: 300, gem: true, cost: 1600, hp: 600, atk: 60, range: 50, spd: 60, as: 2, cd: 16, hit: 'ground', aron: true, armP: 200, armM: 150, h: 70, w: 30, col: '#8a1c1c', pcol: '#ff7a2a', ds: 'อัศวินขี่ม้าเปลวไฟ ธาตุไฟ+มืด ตีวนเป็นวงกว้าง 3 แบบ: ① ฟันกว้าง ② ม้ากระโดดแทงดาบลงพื้น ดาเมจ 200% ติดไฟ ③ เหวี่ยงรอบตัวเป็นวงไฟ ดาเมจจริง คริ 100% ตีได้ทั้งพื้นและอากาศ ศัตรูอ่อนแอ เกราะกาย/เวท +100 ฆ่าศัตรูได้ = เร็วขึ้น 10% นาน 5 วิ (ซ้อนสูงสุด 100%)' },
     { id: 'heli', n: 'เฮลิคอปเตอร์', price: 500, cost: 500, hp: 300, atk: 32, range: 140, spd: 60, as: 0.7, cd: 10, hit: 'hybrid', fly: true, h: 40, w: 26, col: '#5a6b4a', pcol: '#ffd24a', ds: 'เครื่องบินเฮลิคอปเตอร์ติดปืนกล บินได้ ยิงกายภาพเร็วใส่ได้ทั้งพื้นและอากาศ' },
     { id: 'judas', n: 'จูดาส', sec: true, gonly: true, pg: true, mag: true, fly: true, jd: true, cost: 1200, hp: 600, atk: 100, range: 190, spd: 44, as: 2.2, cd: 18, hit: 'hybrid', h: 70, w: 22, col: '#a9cdf5', pcol: '#b06bff', ds: 'ปีศาจปีกค้างคาวสีน้ำเงิน ธาตุมืด บินลอยได้ (ปีกขยับตอนเคลื่อนที่) ตีเป็นดาเมจเวท ตีได้ทั้งพื้นและอากาศ สลับ 2 แบบ: ① ปล่อยคลื่นพลังลำแสงเป็นเส้นตรงทะลุศัตรู ตัวแรกที่โดนติดคริ 100% ② วงเวทสีม่วงผุดใต้ศัตรูพร้อมเอฟเฟกต์พุ่งขึ้นฟ้า ดาเมจวงกว้าง 200% · Lv 10: ได้ประตูนรกฟรี 1 อัน (ในกระเป๋า) วางแล้วเรียกศัตรูทุกตัวที่จูดาสเคยฆ่ามาเป็นพวกเรา · Evo: ทุก 30 วิที่อยู่ในสนาม เปิดประตูใหญ่เรียกบอส EXTREME (สุ่ม) มาโจมตีพิเศษ · ได้จาก Portal เท่านั้น' },
-    /* v326 */
+    /* v327 */
     { id: 'alien', v3: 'alien', o2ok: true, n: 'เอเลี่ยน', cost: 600, hp: 260, atk: 45, range: 125, spd: 40, as: 1.3, cd: 9, hit: 'hybrid', mag: true, h: 40, w: 11, col: '#79d94f', pcol: '#9dff6a', ds: 'มนุษย์ต่างดาวสีเขียวถือปืนเลเซอร์ ยิงดาเมจเวทได้ทั้งพื้นและอากาศ หายใจในอวกาศได้ (ไม่ขาดออกซิเจน)' },
     { id: 'ufo', v3: 'ufo', o2ok: true, n: 'ยูเอฟโอ', price: 800, cost: 500, hp: 380, atk: 40, range: 120, spd: 46, as: 1.2, cd: 11, hit: 'hybrid', fly: true, h: 30, w: 26, col: '#9aa7b8', pcol: '#7dffcf', ds: 'จานบินติดปืน บินได้ ยิงกายภาพได้ทั้งพื้นและอากาศ ยิงลำแสงลงพื้นใต้ยาน ศัตรูที่อยู่ในแสงโดนดาเมจต่อเนื่อง หายใจในอวกาศได้' },
     { id: 'zata', v3: 'zata', sp2: true, gonly: true, n: 'ซาร', cost: 1100, hp: 520, atk: 110, range: 170, spd: 42, as: 1.6, cd: 4, hit: 'hybrid', mag: true, h: 56, w: 13, col: '#3ab8ff', pcol: '#8fe6ff', ds: 'นักเวทปีกขนนกแห่งสายลม ธาตุลม ดาเมจเวท ตีได้ทั้งพื้นและอากาศ ปาขนนกพลังเวทสีฟ้าใส่ศัตรู' },
     { id: 'teo', v3: 'teo', sp2: true, gonly: true, n: 'แทโอ', cost: 1500, hp: 700, atk: 130, cr: 0.15, range: 40, spd: 50, as: 1.5, cd: 16, hit: 'hybrid', h: 58, w: 13, col: '#2a2d34', pcol: '#bfe0ff', ds: 'นักดาบผมขาวผ้าคาดหัวแดง ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ฟันพระจันทร์ได้เมื่อแมพมืด' },
     { id: 'boros', v3: 'boros', o2ok: true, sp2: true, gonly: true, n: 'LordAlien', cost: 1800, hp: 800, atk: 140, cr: 0.25, range: 35, spd: 46, as: 1.5, cd: 20, hit: 'ground', mag: true, h: 64, w: 15, col: '#3d2b66', pcol: '#ff6ae0', ds: 'นักสู้เกราะดาราสีขาวตัดชมพู ดาเมจเวท ตีเฉพาะพื้น เตะใส่ศัตรู ยิงลำแสงยักษ์ใส่ตัวที่ตีมาจากไกล หายใจในอวกาศได้' },
-    /* v326 */
+    /* v327 */
     { id: 'wukong', v3: 'wukong', sec: true, gonly: true, s2: true, n: 'ซุนหงอคง', cost: 1800, hp: 1000, atk: 150, range: 170, spd: 48, as: 1.4, cd: 22, hit: 'hybrid', h: 58, w: 13, col: '#c98a3e', pcol: '#ffcf4a', ds: 'ราชาวานรถือกระบองวิเศษ สวมมงคลทองบนหัว ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ระยะใกล้ฟาดกระบอง ระยะไกลยืดกระบองแทงทะลุทั้งแนว' },
     { id: 'nifl', evx: true, gonly: true, nifl: true, mag: true, n: 'นีฟล์', cost: 1600, hp: 800, atk: 150, range: 40, spd: 44, as: 2, cd: 18, hit: 'hybrid', h: 50, w: 12, col: '#bfe9ff', pcol: '#dff8ff', ds: 'นักดาบผนึกหิมะ ตีติดแช่แข็ง ทุกครั้งที่ 2 ปล่อยคลื่นดาบทะลุ' },
     { id: 'rhaze', sp2: true, gonly: true, rhaze: true, n: 'เรซ', cost: 1300, hp: 600, atk: 80, range: 140, spd: 48, as: 1.5, cd: 14, hit: 'hybrid', h: 50, w: 12, col: '#ff6a3d', pcol: '#ff3355', ds: 'นักล่ากรงเล็บเพลิง ข่วนลดฮีล 70% และทำให้อ่อนแอ ทุกการตีครั้งที่ 3 ยิงลูกศรเพลิงระเบิด' },
@@ -16374,7 +16374,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   stkExempt = function (u) { if (u && u.d && u.d.twx) return true; return stkExempt0_323.apply(this, arguments); };
   var mkHeroPool0_323 = mkHeroPool;
   mkHeroPool = function (strong) { return mkHeroPool0_323(strong).filter(function (i) { return !CH[i].twx; }); };
-  var AU = { TAX: 3, KILL: 20, CAP: 60, SK: 12, SK_M: 1.8, SK_R: 90, SK_G: 8, SK_G10: 12, ST_T: 3, MID: 0.1, MID_T: 2, MID_G: 60, EVO_MAX: 5000, DR_MAX: 2500, DR_NUG: 250, DR_T: 10 };
+  var AUR = { TAX: 3, KILL: 20, CAP: 60, SK: 12, SK_M: 1.8, SK_R: 90, SK_G: 8, SK_G10: 12, ST_T: 3, MID: 0.1, MID_T: 2, MID_G: 60, EVO_MAX: 5000, DR_MAX: 2500, DR_NUG: 250, DR_T: 10 };
 
   /* ---------- model (same art as the design page) ---------- */
   function auRR(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
@@ -16463,7 +16463,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   function auTx(x, y, s, col) { (G.memTx = G.memTx || []).push({ x: x, y: y, s: s, col: col || '#ffd257', t: 1 }); }
   function auPay(v, x, y, capped) {
     if (!G || v <= 0) return 0;
-    if (capped) { var w = Math.floor(G.t); if (G.auW !== w) { G.auW = w; G.auWn = 0; } v = Math.min(v, AU.CAP - G.auWn); if (v <= 0) return 0; G.auWn += v; }
+    if (capped) { var w = Math.floor(G.t); if (G.auW !== w) { G.auW = w; G.auWn = 0; } v = Math.min(v, AUR.CAP - G.auWn); if (v <= 0) return 0; G.auWn += v; }
     G.money = Math.min(G.maxMoney, G.money + v); if (fxOn) auTx(x, y, '+' + v + ' ●', '#ffd257'); return v;
   }
   function auFoe(u, f) { return f && f.hp > 0 && f.side !== u.side && !(f.stealth > 0); }
@@ -16471,9 +16471,9 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   attack0 = function (u, tgt) {
     if (!u || !u.d || u.d.id !== 'aurum' || u.hp <= 0 || !tgt || tgt === 'base') return attack0_323.apply(this, arguments);
     var r = attack0_323.apply(this, arguments);
-    if (u.side === 0) auPay(AU.TAX, tgt.x, tgt.y - tgt.d.h - 18, true);
-    if (u.evo && tgt.hp > 0 && !isBossU(tgt) && !(tgt.auGold > G.t) && Math.random() < AU.MID) {
-      tgt.auGold = G.t + AU.MID_T; tgt.stun = Math.max(tgt.stun || 0, AU.MID_T); tgt.auGoldBy = u.side;
+    if (u.side === 0) auPay(AUR.TAX, tgt.x, tgt.y - tgt.d.h - 18, true);
+    if (u.evo && tgt.hp > 0 && !isBossU(tgt) && !(tgt.auGold > G.t) && Math.random() < AUR.MID) {
+      tgt.auGold = G.t + AUR.MID_T; tgt.stun = Math.max(tgt.stun || 0, AUR.MID_T); tgt.auGoldBy = u.side;
       if (fxOn) { burst(tgt.x, tgt.y - tgt.d.h * 0.6, '#ffd24a', 12, 110); auTx(tgt.x, tgt.y - tgt.d.h - 30, 'สัมผัสไมดาส!', '#ffe08a'); }
     }
     return r;
@@ -16484,10 +16484,10 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
     var n = 0;
     for (i = 0; i < (G.structs || []).length; i++) {
       var s = G.structs[i]; if (s.id !== 'audrill' || s.hp <= 0) continue; n++;
-      s.auN = (s.auN === undefined ? AU.DR_T : s.auN) - dt;
-      if (s.auN <= 0) { s.auN = AU.DR_T; auPay(AU.DR_NUG, s.x, s.y - 80, false); if (fxOn) burst(s.x, s.y - 40, '#ffd24a', 14, 140); }
+      s.auN = (s.auN === undefined ? AUR.DR_T : s.auN) - dt;
+      if (s.auN <= 0) { s.auN = AUR.DR_T; auPay(AUR.DR_NUG, s.x, s.y - 80, false); if (fxOn) burst(s.x, s.y - 40, '#ffd24a', 14, 140); }
     }
-    var want = G.auEvo ? n * AU.DR_MAX : 0;
+    var want = G.auEvo ? n * AUR.DR_MAX : 0;
     if (want !== (G.auDB || 0)) { G.maxMoney += want - (G.auDB || 0); G.auDB = want; G.money = Math.min(G.money, G.maxMoney); }
     for (i = 0; i < G.units.length; i++) {
       u = G.units[i]; if (u.hp <= 0 || u.d.id !== 'aurum') continue;
@@ -16496,7 +16496,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
       if (u.auSk <= 0 && !(u.stun > 0)) {
         var dir = u.side === 0 ? 1 : -1, best = null;
         for (j = 0; j < G.units.length; j++) { o = G.units[j]; if (!auFoe(u, o) || o.d.fly) continue; var dx = (o.x - u.x) * dir; if (dx > -20 && dx < 280 && (!best || Math.abs(o.x - u.x) < Math.abs(best.x - u.x))) best = o; }
-        if (best) { u.auSk = AU.SK; u.atkT = 0; (G.auBag = G.auBag || []).push({ x0: u.x + dir * 10, y0: u.y - u.d.h * 0.9, tx: best.x, ty: best.y, t: 0, src: u }); }
+        if (best) { u.auSk = AUR.SK; u.atkT = 0; (G.auBag = G.auBag || []).push({ x0: u.x + dir * 10, y0: u.y - u.d.h * 0.9, tx: best.x, ty: best.y, t: 0, src: u }); }
         else u.auSk = 0.5;
       }
     }
@@ -16504,8 +16504,8 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
       b.t += dt / 0.7;
       if (b.t >= 1 && !b.done) {
         b.done = 1; var u2 = b.src, hit = 0;
-        for (var k = 0; k < G.units.length; k++) { var f = G.units[k]; if (!auFoe(u2, f) || f.d.fly || Math.abs(f.x - b.tx) > AU.SK_R) continue; damage(f, u2.atk * AU.SK_M, u2); if (f.hp > 0) f.stun = Math.max(f.stun || 0, 0.5); hit++; }
-        if (u2.side === 0 && hit) auPay(hit * (u2.lv >= 10 ? AU.SK_G10 : AU.SK_G), b.tx, b.ty - 70, false);
+        for (var k = 0; k < G.units.length; k++) { var f = G.units[k]; if (!auFoe(u2, f) || f.d.fly || Math.abs(f.x - b.tx) > AUR.SK_R) continue; damage(f, u2.atk * AUR.SK_M, u2); if (f.hp > 0) f.stun = Math.max(f.stun || 0, 0.5); hit++; }
+        if (u2.side === 0 && hit) auPay(hit * (u2.lv >= 10 ? AUR.SK_G10 : AUR.SK_G), b.tx, b.ty - 70, false);
         burst(b.tx, b.ty - 20, '#ffd24a', fxOn ? 22 : 6, 170); sfx('coin');
         (G.auRing = G.auRing || []).push({ x: b.tx, y: b.ty, t: 0.5 });
       }
@@ -16539,12 +16539,12 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
     if (foe && gold) dmg *= 1.2;
     var r = damage0_323(o, dmg, src, type);
     if (alive && o.hp <= 0 && !(o.inv > 0) && foe) {
-      if (gold && o.auGoldBy === 0 && src.side === 0) auPay(AU.MID_G, o.x, o.y - o.d.h - 20, false);
-      else if (src.d.id === 'aurum' && src.side === 0) auPay(AU.KILL, o.x, o.y - o.d.h - 20, true);
+      if (gold && o.auGoldBy === 0 && src.side === 0) auPay(AUR.MID_G, o.x, o.y - o.d.h - 20, false);
+      else if (src.d.id === 'aurum' && src.side === 0) auPay(AUR.KILL, o.x, o.y - o.d.h - 20, true);
     }
     /* Lv 10: golden statue once per life */
     if (o.d.id === 'aurum' && o.lv >= 10 && !o.auStU && o.hp > 0 && o.hp < o.max * 0.3) {
-      o.auStU = 1; o.auSt = G.t + AU.ST_T; o.inv = Math.max(o.inv || 0, AU.ST_T); o.stun = Math.max(o.stun || 0, AU.ST_T);
+      o.auStU = 1; o.auSt = G.t + AUR.ST_T; o.inv = Math.max(o.inv || 0, AUR.ST_T); o.stun = Math.max(o.stun || 0, AUR.ST_T);
       burst(o.x, o.y - o.d.h * 0.6, '#ffd24a', 20, 150); if (fxOn) auTx(o.x, o.y - o.d.h - 26, 'รูปปั้นทอง!', '#ffe08a');
     }
     return r;
@@ -16563,7 +16563,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
       c.save(); c.translate(x, y); c.rotate(p * 8); c.lineWidth = 2; c.strokeStyle = '#2a1a08'; c.fillStyle = '#8a5a2a'; c.beginPath(); c.ellipse(0, 0, 7, 8, 0, 0, 6.283); c.fill(); c.stroke();
       c.fillStyle = '#ffd24a'; c.beginPath(); c.arc(0, 1, 3, 0, 6.283); c.fill(); c.restore();
     });
-    (G.auRing || []).forEach(function (p) { var r = AU.SK_R * (1 - p.t / 0.5 * 0.6); c.save(); c.globalAlpha = p.t * 2; c.strokeStyle = '#ffe08a'; c.lineWidth = 4; c.beginPath(); c.ellipse(p.x, p.y - 4, r, r * 0.3, 0, 0, 6.283); c.stroke(); c.restore(); });
+    (G.auRing || []).forEach(function (p) { var r = AUR.SK_R * (1 - p.t / 0.5 * 0.6); c.save(); c.globalAlpha = p.t * 2; c.strokeStyle = '#ffe08a'; c.lineWidth = 4; c.beginPath(); c.ellipse(p.x, p.y - 4, r, r * 0.3, 0, 0, 6.283); c.stroke(); c.restore(); });
     for (var i = 0; i < G.units.length; i++) {
       var u = G.units[i]; if (u.hp <= 0) continue;
       if (u.auGold > G.t) { c.save(); c.globalAlpha = 0.45; c.fillStyle = '#ffd24a'; c.beginPath(); c.ellipse(u.x, u.y - u.d.h * 0.55 - (u.d.fly ? ALT : 0), u.d.w + 6, u.d.h * 0.6, 0, 0, 6.283); c.fill(); c.restore(); }
@@ -16583,7 +16583,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
     if (G && mode === 'play') {
       var ix = heroIdxById('aurum');
       G.auEvo = ix >= 0 && deck.indexOf(ix) >= 0 && evoOf(ix) ? 1 : 0; G.auDB = 0;
-      if (G.auEvo) G.maxMoney += AU.EVO_MAX;
+      if (G.auEvo) G.maxMoney += AUR.EVO_MAX;
     }
     return r;
   };
@@ -16703,7 +16703,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   };
   var hubTw0_323 = CMHUB.tw;
   CMHUB.tw = function (el) { hubTw0_323(el); twhRoll(); if (TWH.unl && el) el.insertAdjacentHTML('beforeend', '<span class="chip" style="background:#ff8a5a">ยาก ' + TWH.best + '</span>'); };
-  window.__au = { AU: AU, TWH: TWH, floorH: twFloorH, grant: auGrant, hsOn: hsOn };
+  window.__au = { AUR: AUR, TWH: TWH, floorH: twFloorH, grant: auGrant, hsOn: hsOn };
 
   /* ================= v324: Limit Break (purple Evo) · easy tower floor 100 gives the hero chest again ================= */
   TW_MS[5] = [100, 'chest', 1, 'กล่องสมบัติฮีโร่ Special'];
@@ -16958,6 +16958,8 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   LB_P.rng.r = 0.01; LB_P.rng.ds = 'ระยะโจมตี +1% ต่อขั้น';
   LB_P.as.r = 0.005; LB_P.as.ds = 'ตีเร็วขึ้น +0.5% ต่อขั้น';
   function lbPct(x) { return Math.round(x * 1000) / 10; }
+
+  /* ================= v327: sound fix — Aurum's numbers had taken the name of the sound engine (AU), so every sound effect threw an error mid-frame and the game stuttered; they are AUR now ================= */
 
   /* v200 accuracy & evasion: everyone 100% acc / 10% eva; enemies +1% of each every 10 s; bosses never miss */
   var ACC0 = 1, EVA0 = 0.10;
@@ -22890,6 +22892,8 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
 
   /* v202 update log: newest first; the button shows a dot until the newest entry has been opened */
   var ULOG = [
+    { v: 'v327', t: 'แก้เกมกระตุกตอนเปิดเสียงเอฟเฟกต์', it: [
+      'แก้บัคตั้งแต่ v323: ค่าตัวเลขของออรัมไปทับชื่อระบบเสียง ทำให้เปิดเสียงเอฟเฟกต์แล้วทุกเสียงเกิด error กลางเฟรม เกมเลยกระตุก/ค้าง · ตอนนี้เสียงเอฟเฟกต์และดนตรีกลับมาปกติแล้ว'] },
     { v: 'v326', t: 'ปรับค่าข้ามขีดจำกัด', it: [
       'ข้ามขีดจำกัด: ดาเมจ เลือด และระยะ เพิ่มขั้นละ 1% · ความเร็วโจมตีเพิ่มขั้นละ 0.5% (เดิม 4% / 5% / 3% / 3%) · ฮีโร่ที่อัปไว้แล้วคำนวณตามค่าใหม่ทันที'] },
     { v: 'v325', t: 'หน้าค่าสถานะรวมโบนัสทุกอย่าง', it: [
