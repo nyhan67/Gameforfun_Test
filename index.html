@@ -984,7 +984,7 @@ body[data-orient="land"] #hInfo .hi-main, #hInfo:not([hidden]) .hi-main { flex: 
 .uppick .btn { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 1.1rem; }
 .uppick .btn small { font-size: .72rem; font-weight: 500; opacity: .85; }
 
-/* v312 */
+/* v315 */
 #sgZoom { position: absolute; left: calc(6.4 * var(--u) + 3 * max(34px, calc(6 * var(--u)))); top: calc(2.4 * var(--u)); width: max(34px, calc(5.2 * var(--u))); height: max(34px, calc(5.2 * var(--u))); padding: calc(.8 * var(--u)); border-radius: 50%; border: calc(.25 * var(--u)) solid #d8c48a; background: linear-gradient(#2a323c, #12191f); color: #ffe3a3; display: grid; place-items: center; cursor: pointer; box-shadow: 0 3px 8px rgba(0, 0, 0, .45); z-index: 3; }
 #sgZoom svg { width: 100%; height: 100%; }
 #sgZoom[hidden] { display: none; }
@@ -2265,7 +2265,7 @@ body.eco #cmBg *, body.eco #cmBg::after { animation: none !important; }
 #cmCf img { width: calc(2 * var(--u)); height: calc(2 * var(--u)); vertical-align: middle; }
 #cmCf .icg, #cmCf .icc, #cmCf i { vertical-align: middle; }
 #cmUI.cm-tw .twc, #cmUI.cm-tw .twm { background: rgba(10,6,16,.42); }
-/* v312 */
+/* v315 */
 #rdHpInfo { margin: 4px 0 0; font-size: max(11px, calc(1.35 * var(--u))); color: #e8dfc6; text-shadow: 0 1px 3px #000; }
 #rdHpInfo b { color: #ffd36b; }
 #rdHpInfo .enr { color: #ff8a7a; font-weight: 700; }
@@ -4023,13 +4023,13 @@ window.__runGame = function () {
     { id: 'aron', n: 'อารอน', price: 300, gem: true, cost: 1600, hp: 600, atk: 60, range: 50, spd: 60, as: 2, cd: 16, hit: 'ground', aron: true, armP: 200, armM: 150, h: 70, w: 30, col: '#8a1c1c', pcol: '#ff7a2a', ds: 'อัศวินขี่ม้าเปลวไฟ ธาตุไฟ+มืด ตีวนเป็นวงกว้าง 3 แบบ: ① ฟันกว้าง ② ม้ากระโดดแทงดาบลงพื้น ดาเมจ 200% ติดไฟ ③ เหวี่ยงรอบตัวเป็นวงไฟ ดาเมจจริง คริ 100% ตีได้ทั้งพื้นและอากาศ ศัตรูอ่อนแอ เกราะกาย/เวท +100 ฆ่าศัตรูได้ = เร็วขึ้น 10% นาน 5 วิ (ซ้อนสูงสุด 100%)' },
     { id: 'heli', n: 'เฮลิคอปเตอร์', price: 500, cost: 500, hp: 300, atk: 32, range: 140, spd: 60, as: 0.7, cd: 10, hit: 'hybrid', fly: true, h: 40, w: 26, col: '#5a6b4a', pcol: '#ffd24a', ds: 'เครื่องบินเฮลิคอปเตอร์ติดปืนกล บินได้ ยิงกายภาพเร็วใส่ได้ทั้งพื้นและอากาศ' },
     { id: 'judas', n: 'จูดาส', sec: true, gonly: true, pg: true, mag: true, fly: true, jd: true, cost: 1200, hp: 600, atk: 100, range: 190, spd: 44, as: 2.2, cd: 18, hit: 'hybrid', h: 70, w: 22, col: '#a9cdf5', pcol: '#b06bff', ds: 'ปีศาจปีกค้างคาวสีน้ำเงิน ธาตุมืด บินลอยได้ (ปีกขยับตอนเคลื่อนที่) ตีเป็นดาเมจเวท ตีได้ทั้งพื้นและอากาศ สลับ 2 แบบ: ① ปล่อยคลื่นพลังลำแสงเป็นเส้นตรงทะลุศัตรู ตัวแรกที่โดนติดคริ 100% ② วงเวทสีม่วงผุดใต้ศัตรูพร้อมเอฟเฟกต์พุ่งขึ้นฟ้า ดาเมจวงกว้าง 200% · Lv 10: ได้ประตูนรกฟรี 1 อัน (ในกระเป๋า) วางแล้วเรียกศัตรูทุกตัวที่จูดาสเคยฆ่ามาเป็นพวกเรา · Evo: ทุก 30 วิที่อยู่ในสนาม เปิดประตูใหญ่เรียกบอส EXTREME (สุ่ม) มาโจมตีพิเศษ · ได้จาก Portal เท่านั้น' },
-    /* v312 */
+    /* v315 */
     { id: 'alien', v3: 'alien', o2ok: true, n: 'เอเลี่ยน', cost: 600, hp: 260, atk: 45, range: 125, spd: 40, as: 1.3, cd: 9, hit: 'hybrid', mag: true, h: 40, w: 11, col: '#79d94f', pcol: '#9dff6a', ds: 'มนุษย์ต่างดาวสีเขียวถือปืนเลเซอร์ ยิงดาเมจเวทได้ทั้งพื้นและอากาศ หายใจในอวกาศได้ (ไม่ขาดออกซิเจน)' },
     { id: 'ufo', v3: 'ufo', o2ok: true, n: 'ยูเอฟโอ', price: 800, cost: 500, hp: 380, atk: 40, range: 120, spd: 46, as: 1.2, cd: 11, hit: 'hybrid', fly: true, h: 30, w: 26, col: '#9aa7b8', pcol: '#7dffcf', ds: 'จานบินติดปืน บินได้ ยิงกายภาพได้ทั้งพื้นและอากาศ ยิงลำแสงลงพื้นใต้ยาน ศัตรูที่อยู่ในแสงโดนดาเมจต่อเนื่อง หายใจในอวกาศได้' },
     { id: 'zata', v3: 'zata', sp2: true, gonly: true, n: 'ซาร', cost: 1100, hp: 520, atk: 110, range: 170, spd: 42, as: 1.6, cd: 4, hit: 'hybrid', mag: true, h: 56, w: 13, col: '#3ab8ff', pcol: '#8fe6ff', ds: 'นักเวทปีกขนนกแห่งสายลม ธาตุลม ดาเมจเวท ตีได้ทั้งพื้นและอากาศ ปาขนนกพลังเวทสีฟ้าใส่ศัตรู' },
     { id: 'teo', v3: 'teo', sp2: true, gonly: true, n: 'แทโอ', cost: 1500, hp: 700, atk: 130, cr: 0.15, range: 40, spd: 50, as: 1.5, cd: 16, hit: 'hybrid', h: 58, w: 13, col: '#2a2d34', pcol: '#bfe0ff', ds: 'นักดาบผมขาวผ้าคาดหัวแดง ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ฟันพระจันทร์ได้เมื่อแมพมืด' },
     { id: 'boros', v3: 'boros', o2ok: true, sp2: true, gonly: true, n: 'LordAlien', cost: 1800, hp: 800, atk: 140, cr: 0.25, range: 35, spd: 46, as: 1.5, cd: 20, hit: 'ground', mag: true, h: 64, w: 15, col: '#3d2b66', pcol: '#ff6ae0', ds: 'นักสู้เกราะดาราสีขาวตัดชมพู ดาเมจเวท ตีเฉพาะพื้น เตะใส่ศัตรู ยิงลำแสงยักษ์ใส่ตัวที่ตีมาจากไกล หายใจในอวกาศได้' },
-    /* v312 */
+    /* v315 */
     { id: 'wukong', v3: 'wukong', sec: true, gonly: true, s2: true, n: 'ซุนหงอคง', cost: 1800, hp: 1000, atk: 150, range: 170, spd: 48, as: 1.4, cd: 22, hit: 'hybrid', h: 58, w: 13, col: '#c98a3e', pcol: '#ffcf4a', ds: 'ราชาวานรถือกระบองวิเศษ สวมมงคลทองบนหัว ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ระยะใกล้ฟาดกระบอง ระยะไกลยืดกระบองแทงทะลุทั้งแนว' },
     { id: 'nifl', evx: true, gonly: true, nifl: true, mag: true, n: 'นีฟล์', cost: 1600, hp: 800, atk: 150, range: 40, spd: 44, as: 2, cd: 18, hit: 'hybrid', h: 50, w: 12, col: '#bfe9ff', pcol: '#dff8ff', ds: 'นักดาบผนึกหิมะ ตีติดแช่แข็ง ทุกครั้งที่ 2 ปล่อยคลื่นดาบทะลุ' },
     { id: 'rhaze', sp2: true, gonly: true, rhaze: true, n: 'เรซ', cost: 1300, hp: 600, atk: 80, range: 140, spd: 48, as: 1.5, cd: 14, hit: 'hybrid', h: 50, w: 12, col: '#ff6a3d', pcol: '#ff3355', ds: 'นักล่ากรงเล็บเพลิง ข่วนลดฮีล 70% และทำให้อ่อนแอ ทุกการตีครั้งที่ 3 ยิงลูกศรเพลิงระเบิด' },
@@ -15989,6 +15989,63 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   setInterval(function () { try { var t = $('title'); if (t && !t.hidden) navSnow(); } catch (e) {} }, 1500);
   navSnow();
 
+  /* ================= v313: path of boons — quitting mid-run still pays out the rewards for the wave reached ================= */
+  $('quitBtn').addEventListener('click', function (e) {
+    var o = G && G.cm;
+    if (mode !== 'play' || !G || G.over || !o || o.k !== 'rg') return;
+    e.stopImmediatePropagation();
+    o.guard = 0; o.quit = true; G.paused = false; show('pauseUI', false);
+    endGame('lose');
+  });
+  var rgEnd0_313 = CMODE.rg.end;
+  CMODE.rg.end = function (r, o) {
+    var x = rgEnd0_313.apply(this, arguments);
+    if (o && o.quit) { $('resultTitle').textContent = 'ออกจากเส้นทางพร'; $('resultReward').textContent = $('resultReward').textContent.replace('ไปถึงเวฟ', 'ออกที่เวฟ') + ' · ได้รางวัลครบ'; }
+    return x;
+  };
+  var setPause0_313 = setPause;
+  setPause = function (on) {
+    var r = setPause0_313.apply(this, arguments), q = $('quitBtn');
+    if (q) { var rg = on && G && G.cm && G.cm.k === 'rg' && !G.over; q.textContent = rg ? 'ออก · รับรางวัล' : 'ออกหน้าหลัก'; }
+    return r;
+  };
+
+  /* ================= v314: FX off also hides Nifl's blizzard screen and Judas's summoning circles; Rhaze no longer errors when shooting the base ================= */
+  var nfBzFx0_314 = nfBzFx;
+  nfBzFx = function (on) { return nfBzFx0_314(on && fxOn); };
+  var jdDraw0_314 = jdDraw;
+  jdDraw = function (c) {
+    if (fxOn || !G) return jdDraw0_314(c);
+    var keep = G.jdc; G.jdc = null;
+    try { jdDraw0_314(c); } finally { G.jdc = keep; }
+  };
+  var attack0_314 = attack0;
+  attack0 = function (u, tgt) {
+    if (u && u.d && u.d.rhaze && !(tgt && tgt.d)) return attack0_283.apply(this, arguments);
+    return attack0_314.apply(this, arguments);
+  };
+
+  /* ================= v315: merge duplicates — a pile over 100 shows only 2 bodies, 300+ shows only 1 ================= */
+  function stkVis(n) { return n >= 300 ? 1 : n > 100 ? 2 : STK.MAXV; }
+  stkCompute = function () {
+    var L = G.units, i, u, groups = {};
+    for (i = 0; i < L.length; i++) { u = L[i]; u.stkN = 0; if (!STK.on || u.hp <= 0 || stkExempt(u)) { u.stk = false; continue; } var k = u.side + ':' + u.d.id; (groups[k] = groups[k] || []).push(u); }
+    if (!STK.on) return;
+    Object.keys(groups).forEach(function (k) {
+      var A = groups[k], side = A[0].side; if (A.length <= STK.MAXV) { A.forEach(function (x) { x.stk = false; }); return; }
+      A.sort(function (a, b) { return side === 0 ? b.x - a.x : a.x - b.x; });
+      var j = 0;
+      while (j < A.length) {
+        var head = A[j], pile = [head], n = j + 1;
+        while (n < A.length) { var o = A[n], lim = STK.R + (o.stk ? STK.HYS : 0); if (Math.abs(o.x - head.x) <= lim && Math.abs(o.y - head.y) <= 16 && Math.abs((o.air || 0) - (head.air || 0)) <= 20) { pile.push(o); n++; } else break; }
+        var v = stkVis(pile.length);
+        pile.forEach(function (o, q) { o.stk = q >= v; });
+        if (pile.length > v) pile[v - 1].stkN = pile.length;
+        j = n;
+      }
+    });
+  };
+
   /* v200 accuracy & evasion: everyone 100% acc / 10% eva; enemies +1% of each every 10 s; bosses never miss */
   var ACC0 = 1, EVA0 = 0.10;
   function isBossU(u) { return !!(u && (u.boss || (u.d && (u.d.xb || u.d.pt || u.d.boss)))); }
@@ -21920,6 +21977,13 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
 
   /* v202 update log: newest first; the button shows a dot until the newest entry has been opened */
   var ULOG = [
+    { v: 'v315', t: 'รวมตัวซ้ำ: ลดตัวที่โชว์ตามจำนวน', it: [
+      'เปิด "รวมตัวซ้ำ (ลดแล็ก)" แล้ว: กองตัวซ้ำไม่เกิน 100 ตัวโชว์ 5 ตัวเหมือนเดิม · เกิน 100 ตัวโชว์แค่ 2 ตัว · ถึง 300 ตัวโชว์แค่ 1 ตัว · ป้าย ×จำนวน ยังบอกจำนวนจริง และทุกตัวยังสู้ครบ'] },
+    { v: 'v314', t: 'ปิด FX ได้ครบขึ้น', it: [
+      'ปิดเอฟเฟกต์ (FX ✕) แล้วพายุหิมะเต็มจอของนีฟล์ไม่โชว์ (สกิลยังทำดาเมจเหมือนเดิม) · วงเวทอัญเชิญของจูดาสก็ซ่อนด้วย',
+      'แก้บัคเรซยิงลูกศรใส่ฐานศัตรูแล้วเกมขึ้น error'] },
+    { v: 'v313', t: 'เส้นทางพร: กดออกแล้วได้รางวัล', it: [
+      'กดหยุดแล้ว "ออก" ระหว่างเล่นเส้นทางพร จะจบรอบและได้รางวัลตามเวฟที่ไปถึง (เหรียญ · เพชร · เศษความทรงจำ · สถิติ) เหมือนตอนฐานพัง · ปุ่มเขียนว่า "ออก · รับรางวัล"'] },
     { v: 'v312', t: 'สีเงิน/เพชร · หิมะในปุ่มหน้าหลัก', it: [
       'หน้าฮีโร่และจัดทีม: เหรียญเป็นสีทอง เพชรเป็นสีฟ้า',
       'ปุ่มหน้าหลัก (ฮีโร่ · อัปเกรด · กระเป๋า · กาชา · ร้านค้า · ท้าทาย) มีหิมะตกอยู่ข้างในเมื่อเปิดเอฟเฟกต์ (FX) และไม่ได้เปิดโหมดลดกราฟิก'] },
