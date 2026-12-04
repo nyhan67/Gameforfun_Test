@@ -984,7 +984,7 @@ body[data-orient="land"] #hInfo .hi-main, #hInfo:not([hidden]) .hi-main { flex: 
 .uppick .btn { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 1.1rem; }
 .uppick .btn small { font-size: .72rem; font-weight: 500; opacity: .85; }
 
-/* v320 */
+/* v326 */
 #sgZoom { position: absolute; left: calc(6.4 * var(--u) + 3 * max(34px, calc(6 * var(--u)))); top: calc(2.4 * var(--u)); width: max(34px, calc(5.2 * var(--u))); height: max(34px, calc(5.2 * var(--u))); padding: calc(.8 * var(--u)); border-radius: 50%; border: calc(.25 * var(--u)) solid #d8c48a; background: linear-gradient(#2a323c, #12191f); color: #ffe3a3; display: grid; place-items: center; cursor: pointer; box-shadow: 0 3px 8px rgba(0, 0, 0, .45); z-index: 3; }
 #sgZoom svg { width: 100%; height: 100%; }
 #sgZoom[hidden] { display: none; }
@@ -2265,7 +2265,7 @@ body.eco #cmBg *, body.eco #cmBg::after { animation: none !important; }
 #cmCf img { width: calc(2 * var(--u)); height: calc(2 * var(--u)); vertical-align: middle; }
 #cmCf .icg, #cmCf .icc, #cmCf i { vertical-align: middle; }
 #cmUI.cm-tw .twc, #cmUI.cm-tw .twm { background: rgba(10,6,16,.42); }
-/* v320 */
+/* v326 */
 #rdHpInfo { margin: 4px 0 0; font-size: max(11px, calc(1.35 * var(--u))); color: #e8dfc6; text-shadow: 0 1px 3px #000; }
 #rdHpInfo b { color: #ffd36b; }
 #rdHpInfo .enr { color: #ff8a7a; font-weight: 700; }
@@ -3074,6 +3074,69 @@ body.lgOn #title #mapPrev2, body.lgIdle #title #mapPrev2 { animation: none !impo
 #rgPick .rgc.rx { background: linear-gradient(#5a1230, #1e0610); border-color: #d0457a; box-shadow: 0 0 26px rgba(208,69,122,.5); }
 #rgPick .rgc.rx .rgr { color: #fff; }
 #rgPick .rgc.rx b { color: #ffc2d6; }
+/* ================= v322: equipment sort ================= */
+.wqbar .wsort { display: flex; align-items: center; gap: 4px; margin-left: auto; font-size: .78rem; color: #cfd8cf; }
+.wqbar .wsort .btn { padding: 4px 9px; }
+/* ================= v323: hard tower tabs · Tower Xclusive ================= */
+#cmUI .twtabs { display: flex; gap: 8px; margin-bottom: calc(1 * var(--u)); }
+#cmUI .twtab { flex: 0 0 auto; padding: calc(.6 * var(--u)) calc(2 * var(--u)); border-radius: 999px; border: 2px solid rgba(242,193,78,.5); background: rgba(10,14,12,.7); color: #e8dcc0; font: 800 calc(1.6 * var(--u)) var(--font-display); }
+#cmUI .twtab.on { background: linear-gradient(#ffd36b, #e59a1c); color: #3a2200; border-color: #ffe08a; }
+#cmUI .twtab.hard.on { background: linear-gradient(#ff8a5a, #d8452a); color: #fff; border-color: #ffb08a; }
+#cmUI .twtab.lock { opacity: .6; }
+#cmUI .twwrap.hard .twt { border-color: #ff7a4a; background: linear-gradient(#3a1410, #1e0a08); }
+#cmUI .twrw span.au { background: linear-gradient(90deg, #c98a1e, #ffe08a); color: #2a1a00; }
+.tile.r-twx, #heroScreen .tile.r-twx { box-shadow: inset 0 0 0 2px #ffe08a, 0 0 calc(1.2 * var(--u)) rgba(255,210,74,.5) !important; background: linear-gradient(160deg, #5a3e14, #2a1a08 60%, #3a2a10) !important; }
+#hsUI[data-r="twx"] .hsbadge { background: linear-gradient(90deg, #c98a1e, #ffe08a 45%, #f2c14e); }
+/* ================= v324: Limit Break ================= */
+#lbkUI { position: absolute; inset: 0; z-index: 90; background: rgba(8,4,18,.78); display: flex; align-items: center; justify-content: center; padding: 12px; font-family: var(--font-display); color: #f2ecff; }
+#lbkUI[hidden] { display: none; }
+#lbkUI .lbbox { position: relative; width: min(640px, 96%); max-height: 94%; overflow: auto; border-radius: 20px; padding: calc(1.6 * var(--u)) calc(2 * var(--u)); background: linear-gradient(160deg, #2a1a4a, #140a26 70%); border: 3px solid #8a6ad8; box-shadow: 0 0 30px rgba(170,110,255,.35); }
+#lbkUI .lbbox.on { border-color: #c77dff; }
+#lbkUI .lbx { position: absolute; right: 10px; top: 10px; width: 34px; height: 34px; border-radius: 50%; border: 2px solid #8a6ad8; background: #1a1030; color: #fff; font-size: 16px; }
+#lbkUI .lbhd { display: flex; gap: 12px; align-items: center; margin-bottom: 10px; padding-right: 38px; }
+#lbkUI .lbpic { position: relative; width: calc(7 * var(--u)); height: calc(7 * var(--u)); min-width: 48px; min-height: 48px; border-radius: 14px; background: #0e0820; border: 2px solid #5a3e9a; flex: none; }
+#lbkUI .lbpic img { width: 100%; height: 100%; object-fit: contain; }
+#lbkUI .lbst { position: absolute; right: -4px; bottom: -6px; font-style: normal; font-size: 20px; color: #ffd54a; text-shadow: 0 1px 2px #000, 0 0 8px #ff9c1a; }
+#lbkUI .lbst.p, .ev.lb, .evs.lb, .pu { color: #d08bff !important; text-shadow: 0 1px 2px #000, 0 0 8px #a04dff !important; }
+#lbkUI h3 { margin: 0; font-size: calc(2 * var(--u)); }
+#lbkUI .lbhd p { margin: 2px 0 0; font-size: calc(1.3 * var(--u)); color: #cbbde8; }
+#lbkUI .lbreq, #lbkUI .lbcost { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+#lbkUI .lbreq span, #lbkUI .lbcost span { padding: 5px 12px; border-radius: 10px; font-weight: 800; font-size: calc(1.4 * var(--u)); background: rgba(255,255,255,.06); border: 2px solid; display: inline-flex; align-items: center; gap: 4px; }
+#lbkUI .ok { border-color: #6fe07f; color: #b8f5c2; } #lbkUI .no { border-color: #e0575f; color: #ffb0b5; }
+#lbkUI .lbtx { font-size: calc(1.25 * var(--u)); color: #b9aedb; margin: 8px 0 0; line-height: 1.45; font-family: inherit; }
+#lbkUI .lbgo { width: 100%; margin-top: 8px; padding: calc(1 * var(--u)); border-radius: 14px; border: 0; font: 800 calc(1.8 * var(--u)) var(--font-display); color: #fff; background: linear-gradient(#b86bff, #6a2fd0); box-shadow: 0 4px 0 #3e1a80, 0 0 18px rgba(180,110,255,.5); }
+#lbkUI .lbgo:disabled { filter: grayscale(.8) brightness(.6); box-shadow: none; }
+#lbkUI .lbbtns { display: grid; grid-template-columns: 2fr 1.2fr; gap: 8px; align-items: end; }
+#lbkUI .lbsw { padding: calc(1 * var(--u)) 8px; border-radius: 14px; border: 2px solid #8a6ad8; background: #1a1030; color: #e6dcff; font: 700 calc(1.3 * var(--u)) var(--font-display); }
+#lbkUI .lbsw:disabled { opacity: .5; }
+#lbkUI .lbpaths { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+#lbkUI .lbp { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: calc(1.2 * var(--u)) 6px; border-radius: 14px; border: 2px solid var(--pc); background: linear-gradient(#24163e, #120a22); color: #fff; font-family: var(--font-display); }
+#lbkUI .lbp i { font-style: normal; font-size: calc(3 * var(--u)); color: var(--pc); text-shadow: 0 0 10px var(--pc); }
+#lbkUI .lbp b { font-size: calc(1.6 * var(--u)); } #lbkUI .lbp small { font-size: calc(1.15 * var(--u)); color: #cbbde8; }
+#lbkUI .lbp:active { transform: scale(.96); }
+#lbkUI .lbcur { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 14px; border: 2px solid var(--pc); background: rgba(0,0,0,.25); }
+#lbkUI .lbcur > i { font-style: normal; font-size: calc(3 * var(--u)); color: var(--pc); }
+#lbkUI .lbcur div { flex: 1; display: flex; flex-direction: column; } #lbkUI .lbcur b { font-size: calc(1.8 * var(--u)); } #lbkUI .lbcur small { color: #cbbde8; font-size: calc(1.25 * var(--u)); }
+#lbkUI .lbpct { text-align: center; font-size: calc(1.1 * var(--u)); color: #cbbde8; display: flex; flex-direction: column; }
+#lbkUI .lbpct b { font-size: calc(2.6 * var(--u)); color: #8dffb0; } #lbkUI .lbpct.lo b { color: #ff8a8a; }
+#lbkUI .lbres { margin: 6px 0 0; padding: 6px 10px; border-radius: 10px; font-weight: 800; font-size: calc(1.4 * var(--u)); border: 2px solid; }
+#lbkUI .lbbox.pop { animation: lbPop .45s cubic-bezier(.2,1.6,.4,1); } #lbkUI .lbbox.shk { animation: lbShk .45s; }
+@keyframes lbPop { 0% { transform: scale(.94); box-shadow: 0 0 60px rgba(210,140,255,.9); } 100% { transform: none; } }
+@keyframes lbShk { 0%, 100% { transform: none; } 20% { transform: translateX(-10px); } 40% { transform: translateX(9px); } 60% { transform: translateX(-6px); } 80% { transform: translateX(4px); } }
+#lbkUI .lbanim { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle, rgba(60,20,110,.9), rgba(6,2,14,.96) 70%); overflow: hidden; animation: lbFade 2.6s ease forwards; }
+#lbkUI .lbanim .rays { position: absolute; left: 50%; top: 50%; width: 160vmax; height: 160vmax; transform: translate(-50%, -50%); background: repeating-conic-gradient(rgba(200,140,255,.28) 0 6deg, transparent 6deg 18deg); animation: lbSpin 2.6s linear; opacity: 0; animation-name: lbSpin, lbRays; }
+#lbkUI .lbanim .star { position: relative; font-size: calc(16 * var(--u)); line-height: 1; animation: lbStar 2.6s cubic-bezier(.2,.9,.3,1) forwards; }
+#lbkUI .lbanim b { position: relative; font-size: calc(4 * var(--u)); letter-spacing: .12em; color: #fff; text-shadow: 0 0 18px #b86bff; opacity: 0; animation: lbTx 2.6s ease forwards; }
+#lbkUI .lbanim small { position: relative; font-size: calc(1.8 * var(--u)); color: #e6d6ff; opacity: 0; animation: lbTx 2.6s ease forwards; }
+@keyframes lbSpin { to { transform: translate(-50%, -50%) rotate(120deg); } }
+@keyframes lbRays { 0%, 30% { opacity: 0; } 45% { opacity: 1; } 85% { opacity: .8; } 100% { opacity: 0; } }
+@keyframes lbStar { 0% { color: #ffd54a; text-shadow: 0 0 20px #ff9c1a; transform: scale(.6); } 30% { color: #ffd54a; text-shadow: 0 0 30px #ffb030; transform: scale(1) rotate(0); } 42% { color: #ffffff; text-shadow: 0 0 60px #fff; transform: scale(1.35) rotate(-12deg); } 60%, 100% { color: #d08bff; text-shadow: 0 0 40px #a04dff, 0 0 80px #7a2dff; transform: scale(1.1) rotate(0); } }
+@keyframes lbTx { 0%, 45% { opacity: 0; transform: translateY(10px); } 60%, 100% { opacity: 1; transform: none; } }
+@keyframes lbFade { 0%, 88% { opacity: 1; } 100% { opacity: 0; } }
+.evobox .lbbtn { background: linear-gradient(#b86bff, #6a2fd0); color: #fff; border-color: #c99bff; }
+.evobox .lbbtn.on { box-shadow: 0 0 12px rgba(180,110,255,.6); }
+.evobox .lbbtn:disabled { filter: grayscale(.8) brightness(.7); }
+.hxlv i.lb { color: #d08bff; }
 </style>
 
 <div class="wrap">
@@ -4044,13 +4107,13 @@ window.__runGame = function () {
     { id: 'aron', n: 'อารอน', price: 300, gem: true, cost: 1600, hp: 600, atk: 60, range: 50, spd: 60, as: 2, cd: 16, hit: 'ground', aron: true, armP: 200, armM: 150, h: 70, w: 30, col: '#8a1c1c', pcol: '#ff7a2a', ds: 'อัศวินขี่ม้าเปลวไฟ ธาตุไฟ+มืด ตีวนเป็นวงกว้าง 3 แบบ: ① ฟันกว้าง ② ม้ากระโดดแทงดาบลงพื้น ดาเมจ 200% ติดไฟ ③ เหวี่ยงรอบตัวเป็นวงไฟ ดาเมจจริง คริ 100% ตีได้ทั้งพื้นและอากาศ ศัตรูอ่อนแอ เกราะกาย/เวท +100 ฆ่าศัตรูได้ = เร็วขึ้น 10% นาน 5 วิ (ซ้อนสูงสุด 100%)' },
     { id: 'heli', n: 'เฮลิคอปเตอร์', price: 500, cost: 500, hp: 300, atk: 32, range: 140, spd: 60, as: 0.7, cd: 10, hit: 'hybrid', fly: true, h: 40, w: 26, col: '#5a6b4a', pcol: '#ffd24a', ds: 'เครื่องบินเฮลิคอปเตอร์ติดปืนกล บินได้ ยิงกายภาพเร็วใส่ได้ทั้งพื้นและอากาศ' },
     { id: 'judas', n: 'จูดาส', sec: true, gonly: true, pg: true, mag: true, fly: true, jd: true, cost: 1200, hp: 600, atk: 100, range: 190, spd: 44, as: 2.2, cd: 18, hit: 'hybrid', h: 70, w: 22, col: '#a9cdf5', pcol: '#b06bff', ds: 'ปีศาจปีกค้างคาวสีน้ำเงิน ธาตุมืด บินลอยได้ (ปีกขยับตอนเคลื่อนที่) ตีเป็นดาเมจเวท ตีได้ทั้งพื้นและอากาศ สลับ 2 แบบ: ① ปล่อยคลื่นพลังลำแสงเป็นเส้นตรงทะลุศัตรู ตัวแรกที่โดนติดคริ 100% ② วงเวทสีม่วงผุดใต้ศัตรูพร้อมเอฟเฟกต์พุ่งขึ้นฟ้า ดาเมจวงกว้าง 200% · Lv 10: ได้ประตูนรกฟรี 1 อัน (ในกระเป๋า) วางแล้วเรียกศัตรูทุกตัวที่จูดาสเคยฆ่ามาเป็นพวกเรา · Evo: ทุก 30 วิที่อยู่ในสนาม เปิดประตูใหญ่เรียกบอส EXTREME (สุ่ม) มาโจมตีพิเศษ · ได้จาก Portal เท่านั้น' },
-    /* v320 */
+    /* v326 */
     { id: 'alien', v3: 'alien', o2ok: true, n: 'เอเลี่ยน', cost: 600, hp: 260, atk: 45, range: 125, spd: 40, as: 1.3, cd: 9, hit: 'hybrid', mag: true, h: 40, w: 11, col: '#79d94f', pcol: '#9dff6a', ds: 'มนุษย์ต่างดาวสีเขียวถือปืนเลเซอร์ ยิงดาเมจเวทได้ทั้งพื้นและอากาศ หายใจในอวกาศได้ (ไม่ขาดออกซิเจน)' },
     { id: 'ufo', v3: 'ufo', o2ok: true, n: 'ยูเอฟโอ', price: 800, cost: 500, hp: 380, atk: 40, range: 120, spd: 46, as: 1.2, cd: 11, hit: 'hybrid', fly: true, h: 30, w: 26, col: '#9aa7b8', pcol: '#7dffcf', ds: 'จานบินติดปืน บินได้ ยิงกายภาพได้ทั้งพื้นและอากาศ ยิงลำแสงลงพื้นใต้ยาน ศัตรูที่อยู่ในแสงโดนดาเมจต่อเนื่อง หายใจในอวกาศได้' },
     { id: 'zata', v3: 'zata', sp2: true, gonly: true, n: 'ซาร', cost: 1100, hp: 520, atk: 110, range: 170, spd: 42, as: 1.6, cd: 4, hit: 'hybrid', mag: true, h: 56, w: 13, col: '#3ab8ff', pcol: '#8fe6ff', ds: 'นักเวทปีกขนนกแห่งสายลม ธาตุลม ดาเมจเวท ตีได้ทั้งพื้นและอากาศ ปาขนนกพลังเวทสีฟ้าใส่ศัตรู' },
     { id: 'teo', v3: 'teo', sp2: true, gonly: true, n: 'แทโอ', cost: 1500, hp: 700, atk: 130, cr: 0.15, range: 40, spd: 50, as: 1.5, cd: 16, hit: 'hybrid', h: 58, w: 13, col: '#2a2d34', pcol: '#bfe0ff', ds: 'นักดาบผมขาวผ้าคาดหัวแดง ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ฟันพระจันทร์ได้เมื่อแมพมืด' },
     { id: 'boros', v3: 'boros', o2ok: true, sp2: true, gonly: true, n: 'LordAlien', cost: 1800, hp: 800, atk: 140, cr: 0.25, range: 35, spd: 46, as: 1.5, cd: 20, hit: 'ground', mag: true, h: 64, w: 15, col: '#3d2b66', pcol: '#ff6ae0', ds: 'นักสู้เกราะดาราสีขาวตัดชมพู ดาเมจเวท ตีเฉพาะพื้น เตะใส่ศัตรู ยิงลำแสงยักษ์ใส่ตัวที่ตีมาจากไกล หายใจในอวกาศได้' },
-    /* v320 */
+    /* v326 */
     { id: 'wukong', v3: 'wukong', sec: true, gonly: true, s2: true, n: 'ซุนหงอคง', cost: 1800, hp: 1000, atk: 150, range: 170, spd: 48, as: 1.4, cd: 22, hit: 'hybrid', h: 58, w: 13, col: '#c98a3e', pcol: '#ffcf4a', ds: 'ราชาวานรถือกระบองวิเศษ สวมมงคลทองบนหัว ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ระยะใกล้ฟาดกระบอง ระยะไกลยืดกระบองแทงทะลุทั้งแนว' },
     { id: 'nifl', evx: true, gonly: true, nifl: true, mag: true, n: 'นีฟล์', cost: 1600, hp: 800, atk: 150, range: 40, spd: 44, as: 2, cd: 18, hit: 'hybrid', h: 50, w: 12, col: '#bfe9ff', pcol: '#dff8ff', ds: 'นักดาบผนึกหิมะ ตีติดแช่แข็ง ทุกครั้งที่ 2 ปล่อยคลื่นดาบทะลุ' },
     { id: 'rhaze', sp2: true, gonly: true, rhaze: true, n: 'เรซ', cost: 1300, hp: 600, atk: 80, range: 140, spd: 48, as: 1.5, cd: 14, hit: 'hybrid', h: 50, w: 12, col: '#ff6a3d', pcol: '#ff3355', ds: 'นักล่ากรงเล็บเพลิง ข่วนลดฮีล 70% และทำให้อ่อนแอ ทุกการตีครั้งที่ 3 ยิงลูกศรเพลิงระเบิด' },
@@ -4058,6 +4121,7 @@ window.__runGame = function () {
     { id: 'nameless', echo: true, gonly: true, n: 'ทหารนิรนาม', cost: 1000, hp: 700, atk: 60, range: 16, spd: 34, as: 1.3, cd: 12, hit: 'ground', h: 52, w: 14, col: '#8a929c', pcol: '#bff6ff', ds: 'อัศวินเงาสะท้อน ตายครั้งแรกกลายเป็นร่างเงาสู้ต่อ 5 วิ' },
     { id: 'tarot', echo: true, gonly: true, mag: true, n: 'ทาโรต์', cost: 1100, hp: 420, atk: 70, range: 160, spd: 40, as: 1.1, cd: 11, hit: 'hybrid', h: 52, w: 12, col: '#2b2140', pcol: '#e8b84a', ds: 'นักอ่านไพ่ชะตา ทุกการตีเปิดไพ่ 1 ใบ: คริ · เกราะ · เงิน · ระเบิดดาว' },
     { id: 'ethel', extra: true, gonly: true, mag: true, n: 'อีเธล', cost: 1400, hp: 680, atk: 120, range: 165, spd: 38, as: 1.1, cd: 16, hit: 'hybrid', h: 54, w: 12, col: '#b48cff', pcol: '#e6d9ff', ds: 'ผู้ทอความทรงจำ ด้ายเด้ง 3 ตัว ทุกครั้งที่ 5 ผูกชะตาศัตรูไว้ด้วยกัน' },
+    { id: 'aurum', twx: true, gonly: true, n: 'ออรัม', cost: 1200, hp: 500, atk: 50, range: 30, spd: 34, as: 1.5, cd: 20, hit: 'ground', h: 58, w: 16, col: '#e8b43a', pcol: '#ffe08a', ds: 'เจ้าพ่อเหมืองทอง ตีแล้วได้เงิน ฝนเหรียญทองทุก 12 วิ · Evo: เงินสูงสุด +5,000 และวางเครื่องขุดเจาะทองได้' },
   ];
   window.__chIds = CH.map(function (c) { return c.id; });
   /* ---------- elements: fire > wind > earth > water > fire; light <-> dark beat each other. a character has 1-2 elements.
@@ -14233,7 +14297,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   function hxTile(i, extra) {
     var d = CH[i], own = isOwned(i), p = deck.indexOf(i), r = rarityOf(d);
     return '<button type="button" class="hxt' + (i === focus ? ' sel' : '') + (own ? '' : ' lk') + (own ? '' : d.gonly ? ' sil' : '') + '" data-h="' + i + '" style="--rc:' + (HX_RC[r] || '#8fb59f') + '" aria-label="' + hxEsc(d.n) + (own ? '' : ' ยังไม่มี') + (p >= 0 ? ' อยู่ในทีมช่อง ' + (p + 1) : '') + '">' +
-      '<span class="hxi"><img alt="" src="' + hxIcon(i) + '">' + (own && lvOf(i) ? '<em class="lv">Lv' + lvOf(i) + '</em>' : '') + (p >= 0 && own ? '<em class="no">' + (p + 1) + '</em>' : '') + (own && evoOf(i) ? '<em class="ev">★</em>' : '') + (own ? '' : '<em class="lkb">' + hxLockTxt(i) + '</em>') + '</span>' +
+      '<span class="hxi"><img alt="" src="' + hxIcon(i) + '">' + (own && lvOf(i) ? '<em class="lv">Lv' + lvOf(i) + '</em>' : '') + (p >= 0 && own ? '<em class="no">' + (p + 1) + '</em>' : '') + (own && evoOf(i) ? '<em class="ev' + (lbOf(i) ? ' lb' : '') + '">★</em>' : '') + (own ? '' : '<em class="lkb">' + hxLockTxt(i) + '</em>') + '</span>' +
       '<span class="hxn">' + hxEsc(d.n) + '</span>' + (extra || '') + '</button>';
   }
   /* ---- the big model: drawn live, whole body, fitted to its box ---- */
@@ -14304,7 +14368,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
     var L = hxList();
     var h = '<div class="hxbg" style="--rc:' + rc + '"></div>' + hxHead() +
       '<div class="hxname"><span class="hxrar" style="background:' + rc + '">' + HX_RN[r] + '</span><b>' + hxEsc(d.n) + '</b>' +
-      '<span class="hxlv">' + (own ? 'Lv ' + lvOf(i) + '/10' + (evoOf(i) ? ' · <i>★ Evo</i>' : '') : 'ยังไม่มี') + '</span>' +
+      '<span class="hxlv">' + (own ? 'Lv ' + lvOf(i) + '/10' + (evoOf(i) ? (lbOf(i) ? ' · <i class="lb">★ Limit Break' + (lbLv(i) ? ' ' + lbLv(i) : '') + '</i>' : ' · <i>★ Evo</i>') : '') : 'ยังไม่มี') + '</span>' +
       '<span class="hxels">' + (els.length ? els.map(function (e) { var E = HX_EC[e]; return E ? '<span class="hxel"><i style="background:' + E[0] + '"></i>' + E[1] + '</span>' : ''; }).join('') : '<span class="hxel">ไร้ธาตุ</span>') + '</span>' +
       (p >= 0 && own ? '<span class="hxchip">อยู่ในทีม ช่อง ' + (p + 1) + '</span>' : '') + '</div>' +
       '<button type="button" class="hxnav l" data-nav="-1" aria-label="ฮีโร่ก่อนหน้า">‹</button><button type="button" class="hxnav r" data-nav="1" aria-label="ฮีโร่ถัดไป">›</button>' +
@@ -14323,7 +14387,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
     var slots = deck.map(function (i, k) {
       var d = i >= 0 ? CH[i] : null, on = HX.slot === k;
       return '<button type="button" class="hxslot' + (d ? ' full' : '') + (on ? ' arm' : '') + (k >= FREE_SLOTS ? ' x' : '') + '" data-s="' + k + '" style="--rc:' + (d ? HX_RC[rarityOf(d)] : 'transparent') + '" aria-label="ช่อง ' + (k + 1) + (d ? ' ' + hxEsc(d.n) : ' ว่าง') + '">' +
-        '<em class="sn">' + (k + 1) + '</em>' + (d ? '<img alt="" src="' + hxIcon(i) + '"><span class="sc">● ' + d.cost + '</span>' + (evoOf(i) ? '<em class="ev">★</em>' : '') + '<span class="snm">' + hxEsc(d.n) + '</span>' : '<span class="plus">+</span>') + '</button>';
+        '<em class="sn">' + (k + 1) + '</em>' + (d ? '<img alt="" src="' + hxIcon(i) + '"><span class="sc">● ' + d.cost + '</span>' + (evoOf(i) ? '<em class="ev' + (lbOf(i) ? ' lb' : '') + '">★</em>' : '') + '<span class="snm">' + hxEsc(d.n) + '</span>' : '<span class="plus">+</span>') + '</button>';
     }).join('');
     var tbar = TEAMS.map(function (t, k) { return '<span class="hxpre"><b>ทีม ' + (k + 1) + '</b><small>' + (t ? deckCountOf(t.deck) + ' ตัว' : 'ว่าง') + '</small><button type="button" class="hxchip" data-load="' + k + '"' + (t ? '' : ' disabled') + '>โหลด</button><button type="button" class="hxchip" data-save="' + k + '">บันทึก</button></span>'; }).join('');
     var L = hxList().filter(function (i) { return isOwned(i); });
@@ -16265,6 +16329,635 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
     if (h) h.innerHTML = 'พรอยู่ถึงจบรอบ · เลือกพรเดิมซ้ำได้ (แรงขึ้น) · <span class="rgcuw">☠ มีโอกาส ' + Math.round(rgCuChance(o) * 100) + '% มีการ์ดคำสาปโผล่ 1 ใบ (เลือกแล้วได้พรหายากแถม + เศษตอนจบ +10%)</span>';
     return r;
   };
+
+  /* ================= v321: path of boons — from wave 1500 a curse card can land in the auto-pick slot ================= */
+  var RG_CU_AUTO_W = 1500;
+  var rgRoll0_321 = rgRoll;
+  rgRoll = function (o) {
+    if (!o || (o.w || 0) < RG_CU_AUTO_W) return rgRoll0_321.apply(this, arguments);
+    var a = RGS.auto; RGS.auto = -1;
+    try { return rgRoll0_321.apply(this, arguments); } finally { RGS.auto = a; }
+  };
+
+  /* ================= v322: path of boons — enemies scale harder after wave 1000 · equipment sort (rarity / newest / oldest) ================= */
+  var RG_LATE_W = 1000, RG_LATE_K = 1.003;
+  function rgLateMul(w) { return w > RG_LATE_W ? Math.pow(RG_LATE_K, w - RG_LATE_W) : 1; }
+  var emod0_322 = CMODE.rg.emod;
+  CMODE.rg.emod = function (u, o) { var r = emod0_322.apply(this, arguments); var m = rgLateMul(o.w || 1); if (m > 1) cmMul(u, m); return r; };
+  /* equipment sort */
+  var WSORT = (function () { try { return store.getItem('rl-wsort') || 'old'; } catch (e) { return 'old'; } })();
+  var WRANK = { s: 5, l: 4, e: 3, u: 2, c: 1 };
+  function wSorted(L) {
+    var a = L.slice();
+    if (WSORT === 'new') a.sort(function (x, y) { return (y.u || 0) - (x.u || 0); });
+    else if (WSORT === 'rar') a.sort(function (x, y) { return (WRANK[y.r] || 0) - (WRANK[x.r] || 0) || (y.lv || 0) - (x.lv || 0) || (y.u || 0) - (x.u || 0); });
+    return a;
+  }
+  var buildWup0_322 = buildWup;
+  buildWup = function () {
+    var orig = wpnInv; wpnInv = wSorted(orig);
+    try { buildWup0_322.apply(this, arguments); } finally { wpnInv = orig; }
+    var qb = $('wqBar'); if (!qb) return;
+    var s = document.createElement('div'); s.className = 'wsort';
+    s.innerHTML = '<span>เรียง:</span>' + [['old', 'ได้ก่อน'], ['new', 'ได้ล่าสุด'], ['rar', 'ความแรร์']].map(function (t) { return '<button type="button" class="btn' + (WSORT === t[0] ? ' on' : '') + '" data-ws="' + t[0] + '">' + t[1] + '</button>'; }).join('');
+    s.addEventListener('click', function (e) { var b = e.target.closest('[data-ws]'); if (!b) return; WSORT = b.dataset.ws; try { store.setItem('rl-wsort', WSORT); } catch (er) {} buildWup(); });
+    qb.appendChild(s);
+  };
+
+  /* ================= v323: Aurum (Tower Xclusive) · hard tower (unlocks after easy floor 100) · hit-shield status on hard tower / story HARD enemies ================= */
+  RCOL.twx = '#ffd24a'; RNAME.twx = 'Tower Xclusive'; SHARD_GAIN.twx = 5;
+  SUM_COL.twx = '#ffd24a'; HX_RC.twx = '#ffd24a'; HX_RN.twx = 'Tower Xclusive'; HX_RK.twx = 5.5; HS_RN.twx = 'TOWER XCLUSIVE';
+  ELEM.aurum = ['earth']; ATK_SND.aurum = 'slash';
+  var rarityOf0_323 = rarityOf;
+  rarityOf = function (d) { return d && d.twx ? 'twx' : rarityOf0_323(d); };
+  var stkExempt0_323 = stkExempt;
+  stkExempt = function (u) { if (u && u.d && u.d.twx) return true; return stkExempt0_323.apply(this, arguments); };
+  var mkHeroPool0_323 = mkHeroPool;
+  mkHeroPool = function (strong) { return mkHeroPool0_323(strong).filter(function (i) { return !CH[i].twx; }); };
+  var AU = { TAX: 3, KILL: 20, CAP: 60, SK: 12, SK_M: 1.8, SK_R: 90, SK_G: 8, SK_G10: 12, ST_T: 3, MID: 0.1, MID_T: 2, MID_G: 60, EVO_MAX: 5000, DR_MAX: 2500, DR_NUG: 250, DR_T: 10 };
+
+  /* ---------- model (same art as the design page) ---------- */
+  function auRR(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
+  function mdAurum(c, t, sw, ev, st, lo) {
+    var ink = '#2a1a08', G0 = st ? '#ffd24a' : null;
+    var suit = G0 || (ev ? '#d9a52a' : '#4a2e16'), suitD = G0 ? '#e0a830' : ev ? '#a8741a' : '#2e1c0c', vest = G0 || (ev ? '#fff0a8' : '#e8b43a'), skin = G0 ? '#ffe08a' : '#f3c9a0', bob = st ? 0 : Math.sin(t * 3) * 1.2, i;
+    c.lineJoin = 'round'; c.lineCap = 'round'; c.lineWidth = 3; c.strokeStyle = ink;
+    c.save(); c.translate(-22, -62 + bob); c.rotate(-0.15);
+    c.fillStyle = G0 || '#8a5a2a'; c.beginPath(); c.ellipse(0, 0, 16, 19, 0, 0, 6.283); c.fill(); c.stroke();
+    c.fillStyle = G0 || '#c98a3e'; c.fillRect(-7, -20, 14, 6); c.strokeRect(-7, -20, 14, 6);
+    c.fillStyle = '#ffd24a'; c.beginPath(); c.arc(0, 3, 7, 0, 6.283); c.fill(); c.stroke();
+    c.restore();
+    c.fillStyle = suitD; auRR(c, -15, -30, 12, 24, 3); c.fill(); c.stroke(); auRR(c, 3, -30, 12, 24, 3); c.fill(); c.stroke();
+    c.fillStyle = G0 || '#3a2410'; auRR(c, -18, -9, 16, 9, 3); c.fill(); c.stroke(); auRR(c, 2, -9, 16, 9, 3); c.fill(); c.stroke();
+    c.fillStyle = suit; auRR(c, -22, -78 + bob, 44, 52, 14); c.fill(); c.stroke();
+    c.fillStyle = vest; c.beginPath(); c.moveTo(-12, -76 + bob); c.lineTo(12, -76 + bob); c.lineTo(15, -32 + bob); c.quadraticCurveTo(0, -26 + bob, -15, -32 + bob); c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = ink; for (i = 0; i < 3; i++) { c.beginPath(); c.arc(0, -66 + i * 11 + bob, 2, 0, 6.283); c.fill(); }
+    c.strokeStyle = '#ffe08a'; c.lineWidth = 2; c.beginPath(); c.moveTo(-10, -55 + bob); c.quadraticCurveTo(-2, -44 + bob, 9, -52 + bob); c.stroke();
+    c.fillStyle = '#ffe08a'; c.beginPath(); c.arc(10, -52 + bob, 3.5, 0, 6.283); c.fill(); c.strokeStyle = ink; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 3;
+    var hy = -98 + bob;
+    c.fillStyle = skin; c.beginPath(); c.arc(0, hy, 19, 0, 6.283); c.fill(); c.stroke();
+    c.fillStyle = G0 || '#d8d2c8'; c.beginPath(); c.moveTo(0, hy + 6); c.quadraticCurveTo(-10, hy + 2, -19, hy + 9); c.quadraticCurveTo(-9, hy + 13, 0, hy + 9); c.quadraticCurveTo(9, hy + 13, 19, hy + 9); c.quadraticCurveTo(10, hy + 2, 0, hy + 6); c.fill(); c.stroke();
+    c.fillStyle = ink; c.beginPath(); c.arc(-7, hy - 3, 2.4, 0, 6.283); c.fill(); c.beginPath(); c.arc(8, hy - 3, 2.4, 0, 6.283); c.fill();
+    c.strokeStyle = '#ffe08a'; c.lineWidth = 2.5; c.beginPath(); c.arc(8, hy - 3, 6.5, 0, 6.283); c.stroke();
+    c.lineWidth = 1.5; c.beginPath(); c.moveTo(14, hy - 1); c.quadraticCurveTo(18, hy + 12, 12, hy + 20); c.stroke();
+    c.strokeStyle = ink; c.lineWidth = 3;
+    c.fillStyle = G0 || (ev ? '#ffd24a' : '#1c140c'); auRR(c, -24, hy - 18, 48, 7, 3); c.fill(); c.stroke();
+    auRR(c, -15, hy - 46, 30, 30, 4); c.fill(); c.stroke();
+    c.fillStyle = ev || G0 ? '#b07410' : '#f2c14e'; c.fillRect(-15, hy - 24, 30, 6); c.strokeRect(-15, hy - 24, 30, 6);
+    if (ev) {
+      c.fillStyle = '#3fd08a'; c.beginPath(); c.moveTo(0, hy - 40); c.lineTo(6, hy - 33); c.lineTo(0, hy - 26); c.lineTo(-6, hy - 33); c.closePath(); c.fill(); c.stroke();
+      if (!lo) for (var k = 0; k < 3; k++) { var a = t * 2 + k * 2.1; c.fillStyle = 'rgba(255,240,170,' + (0.5 + 0.5 * Math.sin(a * 2)) + ')'; c.beginPath(); c.arc(Math.cos(a) * 30, hy - 30 + Math.sin(a) * 8, 2.5, 0, 6.283); c.fill(); }
+    }
+    var ang = 0.62 + sw * 1.25;
+    c.save(); c.translate(20, -62 + bob); c.rotate(ang);
+    c.strokeStyle = G0 || '#7a4a1a'; c.lineWidth = 5; c.beginPath(); c.moveTo(0, 0); c.lineTo(0, -48); c.stroke();
+    c.strokeStyle = ink; c.lineWidth = 3;
+    if (!ev) { c.fillStyle = '#ffd24a'; c.beginPath(); c.moveTo(-24, -46); c.quadraticCurveTo(0, -60, 24, -46); c.lineTo(20, -42); c.quadraticCurveTo(0, -52, -20, -42); c.closePath(); c.fill(); c.stroke(); }
+    else {
+      c.fillStyle = '#ffd24a'; auRR(c, -9, -60, 18, 16, 3); c.fill(); c.stroke();
+      c.save(); c.translate(0, -60); c.fillStyle = G0 || '#e8eef4'; c.beginPath(); c.moveTo(-8, 0); c.lineTo(8, 0); c.lineTo(0, -22); c.closePath(); c.fill(); c.stroke();
+      c.strokeStyle = '#8a96a3'; c.lineWidth = 1.5; var sp = st ? 0 : t * 20; for (var j = 0; j < 3; j++) { var yy = -((sp + j * 7) % 21); c.beginPath(); c.moveTo(-8 * (1 + yy / 22), yy); c.lineTo(8 * (1 + yy / 22), yy - 3); c.stroke(); }
+      c.restore();
+    }
+    c.restore();
+    c.fillStyle = suit; c.strokeStyle = ink; c.lineWidth = 3; c.beginPath(); c.arc(20, -62 + bob, 7, 0, 6.283); c.fill(); c.stroke();
+  }
+  function auDraw(c, d, o) {
+    var u = o.u, t = o.t || 0, atk = o.atk === undefined ? 9 : o.atk, th = atk < 0.3 ? 1 - atk / 0.3 : 0, lo = typeof QL !== 'undefined' && QL >= 1 && mode === 'play';
+    var ix = CH.indexOf(d), ev = u ? !!u.evo : ix >= 0 && evoOf(ix), st = !!(u && u.auSt > (G ? G.t : 0));
+    c.save(); c.translate(o.x, o.y); if (o.alpha !== undefined) c.globalAlpha = o.alpha;
+    var k = o.s * d.h / 140;
+    if (o.team !== undefined) { c.fillStyle = o.team === 0 ? 'rgba(90,170,255,.6)' : 'rgba(255,90,90,.6)'; c.beginPath(); c.ellipse(0, 1, d.w + 5, 4, 0, 0, 6.283); c.fill(); }
+    c.translate(0, -(o.lift || 0)); c.scale(k * o.dir, k);
+    if (st && !lo) { c.shadowColor = '#ffd24a'; c.shadowBlur = 18; }
+    mdAurum(c, t, th, ev, st, lo);
+    c.restore();
+    if (o.hit > 0) { c.save(); c.globalAlpha = Math.min(1, o.hit * 8) * 0.4; c.fillStyle = '#fff'; c.beginPath(); c.ellipse(o.x, o.y - d.h * 0.55 * o.s - (o.lift || 0), d.w * 1.4 * o.s, d.h * 0.6 * o.s, 0, 0, 6.283); c.fill(); c.restore(); }
+  }
+  var drawChar0_323 = drawChar;
+  drawChar = function (c, d, o) { if (d && d.id === 'aurum') { auDraw(c, d, o); return; } return drawChar0_323(c, d, o); };
+
+  /* ---------- gold drill rig (Evo structure) ---------- */
+  function auRig(c, x, y, s, t, lo) {
+    c.save(); c.translate(x, y); c.scale(s, s); c.lineJoin = 'round'; c.lineCap = 'round'; c.strokeStyle = '#2a1a08'; c.lineWidth = 3;
+    var pump = lo ? 0 : Math.sin(t * 6);
+    c.fillStyle = '#5a3a18'; c.beginPath(); c.ellipse(0, 0, 46, 10, 0, 0, 6.283); c.fill();
+    c.strokeStyle = '#8a5a2a'; c.lineWidth = 5; c.beginPath(); c.moveTo(-30, -4); c.lineTo(-6, -110); c.lineTo(6, -110); c.lineTo(30, -4); c.stroke();
+    c.lineWidth = 3; c.beginPath(); c.moveTo(-24, -30); c.lineTo(24, -30); c.moveTo(-18, -60); c.lineTo(18, -60); c.moveTo(-12, -88); c.lineTo(12, -88); c.moveTo(-24, -30); c.lineTo(18, -60); c.moveTo(24, -30); c.lineTo(-18, -60); c.stroke();
+    c.strokeStyle = '#2a1a08'; c.fillStyle = '#ffd24a'; auRR(c, -10, -122, 20, 14, 3); c.fill(); c.stroke();
+    var dy = pump * 8; c.strokeStyle = '#c8d2dc'; c.lineWidth = 4; c.beginPath(); c.moveTo(0, -108); c.lineTo(0, -14 + dy); c.stroke();
+    c.fillStyle = '#e8eef4'; c.strokeStyle = '#2a1a08'; c.lineWidth = 2.5; c.beginPath(); c.moveTo(-7, -16 + dy); c.lineTo(7, -16 + dy); c.lineTo(0, 2 + dy); c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = '#c98a1e'; auRR(c, 34, -46, 30, 40, 6); c.fill(); c.stroke();
+    c.fillStyle = '#ffe08a'; c.fillRect(38, -42 + (1 - ((t * 0.1) % 1)) * 30, 22, 4);
+    c.fillStyle = '#2a1a08'; c.font = 'bold 18px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText('Au', 49, -20);
+    c.restore();
+  }
+  var AU_DRILL = { n: 'เครื่องขุดเจาะทอง', cost: 1500, hp: 800, decay: 3, max: 2, inc: 45, refund: 500, w: 30, h: 70, ds: 'ของออรัม Evo · ผลิตเงิน 45 ต่อวินาที ทุก 10 วิ พ่นก้อนทอง +250 · เงินสูงสุด +2,500 ต่อเครื่องตอนที่ยังตั้งอยู่ · เลือด 800 ลดลง 3 ต่อวินาที ศัตรูตีพังได้ · พังแล้วคืนเงิน 500' };
+  function auDrillDef() { if (typeof STRUCT !== 'undefined' && STRUCT && !STRUCT.audrill) STRUCT.audrill = AU_DRILL; }
+  var drawStructShape0_323 = drawStructShape;
+  drawStructShape = function (c, id, x, y, sc, s) { if (id === 'audrill') { auRig(c, x, y, 0.52 * (sc || 1), G ? G.t : 0, typeof QL !== 'undefined' && QL >= 1); return; } return drawStructShape0_323.apply(this, arguments); };
+  var bagItems0_323 = bagItems;
+  bagItems = function () { auDrillDef(); var l = bagItems0_323.apply(this, arguments); if (G && G.auEvo) l.push('audrill'); return l; };
+
+  /* ---------- combat ---------- */
+  function auTx(x, y, s, col) { (G.memTx = G.memTx || []).push({ x: x, y: y, s: s, col: col || '#ffd257', t: 1 }); }
+  function auPay(v, x, y, capped) {
+    if (!G || v <= 0) return 0;
+    if (capped) { var w = Math.floor(G.t); if (G.auW !== w) { G.auW = w; G.auWn = 0; } v = Math.min(v, AU.CAP - G.auWn); if (v <= 0) return 0; G.auWn += v; }
+    G.money = Math.min(G.maxMoney, G.money + v); if (fxOn) auTx(x, y, '+' + v + ' ●', '#ffd257'); return v;
+  }
+  function auFoe(u, f) { return f && f.hp > 0 && f.side !== u.side && !(f.stealth > 0); }
+  var attack0_323 = attack0;
+  attack0 = function (u, tgt) {
+    if (!u || !u.d || u.d.id !== 'aurum' || u.hp <= 0 || !tgt || tgt === 'base') return attack0_323.apply(this, arguments);
+    var r = attack0_323.apply(this, arguments);
+    if (u.side === 0) auPay(AU.TAX, tgt.x, tgt.y - tgt.d.h - 18, true);
+    if (u.evo && tgt.hp > 0 && !isBossU(tgt) && !(tgt.auGold > G.t) && Math.random() < AU.MID) {
+      tgt.auGold = G.t + AU.MID_T; tgt.stun = Math.max(tgt.stun || 0, AU.MID_T); tgt.auGoldBy = u.side;
+      if (fxOn) { burst(tgt.x, tgt.y - tgt.d.h * 0.6, '#ffd24a', 12, 110); auTx(tgt.x, tgt.y - tgt.d.h - 30, 'สัมผัสไมดาส!', '#ffe08a'); }
+    }
+    return r;
+  };
+  function auTick(dt) {
+    var i, j, u, o;
+    /* drills: nuggets + max money while they stand (only counts with an Evo Aurum in the team) */
+    var n = 0;
+    for (i = 0; i < (G.structs || []).length; i++) {
+      var s = G.structs[i]; if (s.id !== 'audrill' || s.hp <= 0) continue; n++;
+      s.auN = (s.auN === undefined ? AU.DR_T : s.auN) - dt;
+      if (s.auN <= 0) { s.auN = AU.DR_T; auPay(AU.DR_NUG, s.x, s.y - 80, false); if (fxOn) burst(s.x, s.y - 40, '#ffd24a', 14, 140); }
+    }
+    var want = G.auEvo ? n * AU.DR_MAX : 0;
+    if (want !== (G.auDB || 0)) { G.maxMoney += want - (G.auDB || 0); G.auDB = want; G.money = Math.min(G.money, G.maxMoney); }
+    for (i = 0; i < G.units.length; i++) {
+      u = G.units[i]; if (u.hp <= 0 || u.d.id !== 'aurum') continue;
+      if (u.evo && !u.auAs) { u.auAs = 1; u.asm = (u.asm || 1) * 1.15; if (u.asm0 !== undefined) u.asm0 *= 1.15; }
+      u.auSk = (u.auSk === undefined ? 3 : u.auSk) - dt;
+      if (u.auSk <= 0 && !(u.stun > 0)) {
+        var dir = u.side === 0 ? 1 : -1, best = null;
+        for (j = 0; j < G.units.length; j++) { o = G.units[j]; if (!auFoe(u, o) || o.d.fly) continue; var dx = (o.x - u.x) * dir; if (dx > -20 && dx < 280 && (!best || Math.abs(o.x - u.x) < Math.abs(best.x - u.x))) best = o; }
+        if (best) { u.auSk = AU.SK; u.atkT = 0; (G.auBag = G.auBag || []).push({ x0: u.x + dir * 10, y0: u.y - u.d.h * 0.9, tx: best.x, ty: best.y, t: 0, src: u }); }
+        else u.auSk = 0.5;
+      }
+    }
+    (G.auBag || []).forEach(function (b) {
+      b.t += dt / 0.7;
+      if (b.t >= 1 && !b.done) {
+        b.done = 1; var u2 = b.src, hit = 0;
+        for (var k = 0; k < G.units.length; k++) { var f = G.units[k]; if (!auFoe(u2, f) || f.d.fly || Math.abs(f.x - b.tx) > AU.SK_R) continue; damage(f, u2.atk * AU.SK_M, u2); if (f.hp > 0) f.stun = Math.max(f.stun || 0, 0.5); hit++; }
+        if (u2.side === 0 && hit) auPay(hit * (u2.lv >= 10 ? AU.SK_G10 : AU.SK_G), b.tx, b.ty - 70, false);
+        burst(b.tx, b.ty - 20, '#ffd24a', fxOn ? 22 : 6, 170); sfx('coin');
+        (G.auRing = G.auRing || []).push({ x: b.tx, y: b.ty, t: 0.5 });
+      }
+    });
+    G.auBag = (G.auBag || []).filter(function (b) { return b.t < 1.05; });
+    (G.auRing || []).forEach(function (p) { p.t -= dt; }); G.auRing = (G.auRing || []).filter(function (p) { return p.t > 0; });
+  }
+  /* hit shield: an enemy with it shrugs off whole hits (any damage) until the count runs out */
+  function hsOn() { if (!G) return 0; if (G.cm && G.cm.k === 'tw' && G.cm.hard) return Math.min(0.4, 0.25 + (G.cm.f || 1) * 0.0015); if (!G.cm && mapId === 3 && stHard) return 0.2; return 0; }
+  var spawnUnit0_323 = spawnUnit;
+  spawnUnit = function (d, side) {
+    var n0 = G && G.units ? G.units.length : 0, r = spawnUnit0_323.apply(this, arguments);
+    if (side === 1 && G && G.units.length > n0) {
+      var p = hsOn(), u = G.units[G.units.length - 1];
+      if (p && u && u.side === 1 && !u.d.xb && !u.d.pt && Math.random() < p) {
+        u.hs = 1 + Math.floor(Math.random() * 5);
+        if (!G.hsBan) { G.hsBan = 1; G.bannerT = 2.6; G.bannerTxt = 'ศัตรูบางตัวมีโล่กันฮิต (เลขสีขาว) · ต้องตีให้ครบก่อนถึงจะเข้าเลือด'; }
+      }
+    }
+    return r;
+  };
+  var damage0_323 = damage;
+  damage = function (o, dmg, src, type) {
+    if (!G || !o || !o.d) return damage0_323.apply(this, arguments);
+    if (o.hs > 0 && o.side === 1 && o.hp > 0 && dmg > 0 && !(o.inv > 0)) {
+      o.hs--; o.hsT = G.t;
+      if (fxOn) (G.dnum = G.dnum || []).push({ x: o.x + (Math.random() - 0.5) * 10, y: o.y - o.d.h - (o.d.fly ? ALT : 0) - 6, v: o.hs ? 'กัน ' + o.hs : 'โล่แตก', t: 0, sk: '#ffffff' });
+      return 0;
+    }
+    var foe = src && src.d && src.side !== o.side, alive = o.hp > 0, gold = o.auGold > G.t;
+    if (foe && gold) dmg *= 1.2;
+    var r = damage0_323(o, dmg, src, type);
+    if (alive && o.hp <= 0 && !(o.inv > 0) && foe) {
+      if (gold && o.auGoldBy === 0 && src.side === 0) auPay(AU.MID_G, o.x, o.y - o.d.h - 20, false);
+      else if (src.d.id === 'aurum' && src.side === 0) auPay(AU.KILL, o.x, o.y - o.d.h - 20, true);
+    }
+    /* Lv 10: golden statue once per life */
+    if (o.d.id === 'aurum' && o.lv >= 10 && !o.auStU && o.hp > 0 && o.hp < o.max * 0.3) {
+      o.auStU = 1; o.auSt = G.t + AU.ST_T; o.inv = Math.max(o.inv || 0, AU.ST_T); o.stun = Math.max(o.stun || 0, AU.ST_T);
+      burst(o.x, o.y - o.d.h * 0.6, '#ffd24a', 20, 150); if (fxOn) auTx(o.x, o.y - o.d.h - 26, 'รูปปั้นทอง!', '#ffe08a');
+    }
+    return r;
+  };
+  var update0_323 = update;
+  update = function (dt) {
+    var r = update0_323.apply(this, arguments);
+    if (G && mode === 'play' && G.units && !G.paused) { try { auTick(dt); } catch (e) {} }
+    return r;
+  };
+  var drawWaves0_323 = drawWaves;
+  drawWaves = function (c) {
+    drawWaves0_323(c); if (!G) return;
+    (G.auBag || []).forEach(function (b) {
+      var p = Math.min(1, b.t), x = b.x0 + (b.tx - b.x0) * p, y = b.y0 + (b.ty - 20 - b.y0) * p - Math.sin(p * Math.PI) * 90;
+      c.save(); c.translate(x, y); c.rotate(p * 8); c.lineWidth = 2; c.strokeStyle = '#2a1a08'; c.fillStyle = '#8a5a2a'; c.beginPath(); c.ellipse(0, 0, 7, 8, 0, 0, 6.283); c.fill(); c.stroke();
+      c.fillStyle = '#ffd24a'; c.beginPath(); c.arc(0, 1, 3, 0, 6.283); c.fill(); c.restore();
+    });
+    (G.auRing || []).forEach(function (p) { var r = AU.SK_R * (1 - p.t / 0.5 * 0.6); c.save(); c.globalAlpha = p.t * 2; c.strokeStyle = '#ffe08a'; c.lineWidth = 4; c.beginPath(); c.ellipse(p.x, p.y - 4, r, r * 0.3, 0, 0, 6.283); c.stroke(); c.restore(); });
+    for (var i = 0; i < G.units.length; i++) {
+      var u = G.units[i]; if (u.hp <= 0) continue;
+      if (u.auGold > G.t) { c.save(); c.globalAlpha = 0.45; c.fillStyle = '#ffd24a'; c.beginPath(); c.ellipse(u.x, u.y - u.d.h * 0.55 - (u.d.fly ? ALT : 0), u.d.w + 6, u.d.h * 0.6, 0, 0, 6.283); c.fill(); c.restore(); }
+      if (u.hs > 0 && fxOn && !(u.stealth > 0)) {
+        var lf = (u.d.fly ? ALT : 0) + (u.air || 0), by = u.y - u.d.h * 1.25 * (u.boss ? 1.35 : 1) - 8 - lf - (u.boss ? 26 : 16);
+        var pop = u.hsT && G.t - u.hsT < 0.15 ? 1.35 : 1;
+        c.save(); c.translate(u.x, by); c.scale(pop, pop); c.font = '800 13px Kanit, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round';
+        c.lineWidth = 3.5; c.strokeStyle = '#10161d'; c.strokeText('' + u.hs, 0, 0); c.fillStyle = '#ffffff'; c.fillText('' + u.hs, 0, 0); c.restore();
+      }
+    }
+  };
+  /* Evo Aurum in the team: +5,000 max money and the drill in the bag */
+  var startGame0_323 = startGame;
+  startGame = function () {
+    auDrillDef();
+    var r = startGame0_323.apply(this, arguments);
+    if (G && mode === 'play') {
+      var ix = heroIdxById('aurum');
+      G.auEvo = ix >= 0 && deck.indexOf(ix) >= 0 && evoOf(ix) ? 1 : 0; G.auDB = 0;
+      if (G.auEvo) G.maxMoney += AU.EVO_MAX;
+    }
+    return r;
+  };
+
+  /* ---------- texts ---------- */
+  var statRows0_323 = statRows;
+  statRows = function (d) {
+    var R = statRows0_323.apply(this, arguments);
+    if (!d || d.id !== 'aurum') return R;
+    var ix = CH.indexOf(d), lv = lvOf(ix), ny = lv >= 10 ? '' : ' (ยังไม่ถึง)';
+    R.sx.unshift('ภาษีทองคำ: ตีโดนศัตรูได้เงิน +3 · ฆ่าได้ +20 (รวมไม่เกิน 60 ต่อวินาที)', 'ฝนเหรียญทอง: ทุก 12 วิ โยนถุงเหรียญระเบิดวงกว้าง 180% · ศัตรูที่โดนล้ม 0.5 วิ · ได้เงิน +8 ต่อตัวที่โดน');
+    R.sx.push('Lv 10' + ny + ': รูปปั้นทอง — เลือดต่ำกว่า 30% ครั้งแรก กลายเป็นรูปปั้นทอง อมตะ 3 วิ · ฝนเหรียญได้ +12 ต่อตัว', '★ Evo: เงินสูงสุด +5,000 · ปลดล็อกเครื่องขุดเจาะทองในกระเป๋า (1,500 · สูงสุด 2 · +45/วิ · เงินสูงสุด +2,500 ต่อเครื่อง) · สัมผัสไมดาส 10% เปลี่ยนศัตรูเป็นทอง 2 วิ (รับดาเมจ +20% · ตายตอนเป็นทองได้ +60) · ตีเร็วขึ้น 15%');
+    return R;
+  };
+  var hsGet0_323 = hsGet;
+  hsGet = function (d) { if (d && d.twx) return 'ได้จาก <b>หอคอยท้าทาย ระดับยาก ชั้น 100</b> · มีแล้วผ่านชั้น 100 ซ้ำได้เศษ ×5'; return hsGet0_323.apply(this, arguments); };
+  var hxHeroView0_323 = hxHeroView;
+  hxHeroView = function () { var h = hxHeroView0_323.apply(this, arguments), d = CH[focus]; if (d && d.twx) h = h.replace('ได้จากกาชา / กล่องสุ่ม', 'ได้จากหอคอยระดับยาก ชั้น 100'); return h; };
+  CUT_TH.mine = { sky: ['#2a1606', '#c98a1e'], far: '#4a2e10', near: '#24160a', ground: '#3a2a14', fx: 'spark', pcol: '#ffe08a' };
+  CUT_SEC.aurum = { th: 'mine', col: '#ffd24a', name: 'Aurum', line: 'Every swing strikes gold... and you pay the tax.', sub: 'The gold mine tycoon' };
+  var cutSecretScene0_323 = cutSecretScene;
+  cutSecretScene = function (hid) { var S = cutSecretScene0_323(hid); if (S && hid === 'aurum') S.beats[1].title.big = 'TOWER XCLUSIVE'; return S; };
+  function auGrant() {
+    var idx = heroIdxById('aurum'); if (idx < 0) return '';
+    if (owned.indexOf(idx) < 0) { owned.push(idx); saveOwned(); setTimeout(function () { try { cutPlay(cutSecretScene('aurum')); } catch (e) {} }, 700); return 'ได้ฮีโร่ ออรัม!'; }
+    shards[idx] = (shards[idx] || 0) + SHARD_GAIN.twx; saveShard(); return 'เศษออรัม ×' + SHARD_GAIN.twx;
+  }
+
+  /* ---------- hard tower ---------- */
+  TW_MS[5] = [100, 'spsh', 30, 'เศษฮีโร่ Special ×30'];   /* the hero chest moved to hard floor 50 */
+  var TWH = cmLoad('rl-twh', { mon: 0, best: 0, first: {}, msg: '', unl: 0 });
+  function twhSave() { cmSave('rl-twh', TWH); }
+  if (!TWH.unl && TW.best >= 100) { TWH.unl = 1; twhSave(); }
+  var TWH_MS = [[10, 'gems', 200, '200 เพชร'], [20, 'keys', 8, 'กุญแจสุ่ม ×8'], [30, 'wk', 8, 'กุญแจเพชร ×8'], [50, 'chest', 1, 'กล่องสมบัติฮีโร่ Special (เลือกตัว)'], [80, 'gems', 800, '800 เพชร'], [100, 'gems', 1500, '1,500 เพชร']];
+  function twhRoll() {
+    var m = twMon(); if (TWH.mon === m) return;
+    if (TWH.mon && TWH.best > 0) {
+      var got = []; TWH_MS.forEach(function (q) { if (TWH.best >= q[0]) { var x = twGive(q[1], q[2]); got.push(x || q[3]); } });
+      if (got.length) TWH.msg = 'รางวัลหอคอยระดับยากเดือนที่แล้ว (ชั้น ' + TWH.best + '): ' + got.join(' · ');
+    }
+    TWH.mon = m; TWH.best = 0; TWH.first = {}; twhSave();
+  }
+  function twFloorH(f) {
+    var R = twRand(f + 5000), rules = [], pick = function (L) { var x; do { x = L[Math.floor(R() * L.length)]; } while (rules.indexOf(x) >= 0); rules.push(x); };
+    var a = R();
+    if (a < 0.45) rules.push(R() < 0.5 ? 'mag' : 'phy'); else if (f >= 3 && a < 0.7) pick(['range', 'melee', 'cheap']);
+    pick(TW_BAD); pick(TW_BAD); if (f >= 40) pick(TW_BAD); if (f >= 75) pick(TW_BAD);
+    pick(TW_GOOD);
+    var boss = f % 10 === 0, e = 1 + 0.09 * (f - 1) + 0.002 * (f - 1) * (f - 1);
+    return { f: f, hard: 1, boss: boss, rules: rules, n: (boss ? 'ชั้นผู้คุมหอ ' + f : TW_NAMES[Math.floor(R() * TW_NAMES.length)]) + ' (ยาก)',
+      m: e * 1.8 + 0.6,
+      rw: { gems: Math.round(20 + f) + (boss ? 100 : 0), coins: 3000 + 150 * f, st: f % 5 === 0 ? 3 + Math.floor(f / 10) : 0, wk: boss ? 2 : 0 } };
+  }
+  var twCan0_323 = CMODE.tw.can, twSetup0_323 = CMODE.tw.setup, twEnd0_323 = CMODE.tw.end;
+  CMODE.tw.can = function (o) {
+    if (!o.hard) return twCan0_323.apply(this, arguments);
+    twhRoll(); return !TWH.unl ? 'ผ่านหอคอยระดับปกติชั้น 100 ก่อน' : o.f > TWH.best + 1 ? 'ต้องผ่านชั้นก่อนหน้าก่อน' : o.f > 100 ? 'พิชิตหอคอยครบแล้ว!' : '';
+  };
+  CMODE.tw.setup = function (o) {
+    if (!o.hard) return twSetup0_323.apply(this, arguments);
+    var F = o.F = twFloorH(o.f);
+    G.hpEn = G.hpEnMax = Math.round(G.hpEnMax * (1.5 + o.f * 0.05));
+    F.rules.forEach(function (k) { if (TW_R[k].setup) TW_R[k].setup(o); });
+    if (F.boss) { G.nextBoss = 1e9; spawnBoss(); }
+    G.bannerT = 3.2; G.bannerTxt = 'หอคอยยาก ชั้น ' + o.f + ' · ' + F.rules.map(function (k) { return TW_R[k].n; }).join(' · ');
+  };
+  CMODE.tw.end = function (r, o) {
+    if (!o.hard) {
+      var x = twEnd0_323.apply(this, arguments);
+      if (r === 'win' && TW.best >= 100 && !TWH.unl) { TWH.unl = 1; twhSave(); $('resultDrop').textContent += '\nปลดล็อกหอคอยระดับยากแล้ว!'; }
+      return x;
+    }
+    var F = o.F;
+    if (r !== 'win') { $('resultTitle').textContent = 'ตกหอคอยระดับยาก!'; $('resultReward').textContent = 'ชั้น ' + o.f + ' · ' + F.rules.map(function (k) { return TW_R[k].n; }).join(' · '); $('resultDrop').textContent = 'ศัตรูบางตัวมีโล่กันฮิต ใช้ตัวที่ตีถี่ช่วยทุบโล่ · สู้ใหม่ได้ (ไม่มีค่าเข้า)'; return; }
+    twhRoll();
+    var first = !TWH.first[o.f], txt = 'ชั้น ' + o.f + ' (ยาก) ผ่านแล้ว';
+    if (first) {
+      TWH.first[o.f] = 1; var R = F.rw; wallet.gems += R.gems; wallet.coins += R.coins; saveWallet();
+      txt += ' · +' + R.gems + ' เพชร · +' + R.coins + ' เหรียญ';
+      if (R.st) { var el = EL_ORDER[Math.floor(Math.random() * 6)]; AW.st[el] = (AW.st[el] || 0) + R.st; awSave(); txt += ' · หิน' + EL[el].n + ' ×' + R.st; cmTiles([[cmGemHtml(el), '×' + R.st, 'หิน' + EL[el].n]]); }
+      if (R.wk) { wKeys += R.wk; saveWKeys(); txt += ' · กุญแจเพชร ×' + R.wk; }
+    } else txt += ' (เคยได้รางวัลชั้นนี้แล้วเดือนนี้)';
+    if (o.f === 100) { var g = auGrant(); txt += ' · ' + g; }
+    TWH.best = Math.max(TWH.best, o.f); twhSave();
+    $('resultTitle').textContent = o.f >= 100 ? 'พิชิตหอคอยระดับยาก 100 ชั้น!' : 'ผ่านชั้น ' + o.f + ' (ยาก)!';
+    $('resultReward').textContent = txt;
+    var nx = TWH_MS.filter(function (q) { return q[0] > TWH.best; })[0];
+    $('resultDrop').textContent = 'สูงสุดเดือนนี้ (ยาก): ชั้น ' + TWH.best + (nx ? ' · ถึงชั้น ' + nx[0] + ' สิ้นเดือนได้ ' + nx[3] : '') + (o.f < 100 ? '\nกด "เล่นอีกครั้ง" เพื่อขึ้นชั้น ' + (o.f + 1) : '\nเล่นชั้น 100 ซ้ำได้ · มีออรัมแล้วได้เศษ ×5 ทุกครั้งที่ผ่าน');
+    if (o.f < 100) o.f++;
+  };
+  CMACT.twFight = function (v) { var f = +v; CM.cur = { k: 'tw', f: f, diff: 'medium', hard: CMU.twHard ? 1 : 0 }; $('cmUI').hidden = true; startGame(); };
+  CMACT.twMode = function (v) { if (+v && !TWH.unl) { cbToast('ผ่านหอคอยระดับปกติชั้น 100 ก่อน ถึงจะเล่นระดับยากได้'); return; } CMU.twHard = +v; CMU.twSel = 0; cmRender(); };
+  function twTabs() {
+    return '<div class="twtabs"><button type="button" class="twtab' + (CMU.twHard ? '' : ' on') + '" data-a="twMode" data-v="0">ปกติ</button><button type="button" class="twtab hard' + (CMU.twHard ? ' on' : '') + (TWH.unl ? '' : ' lock') + '" data-a="twMode" data-v="1">' + (TWH.unl ? 'ยาก' : '🔒 ยาก · ผ่านปกติชั้น 100') + '</button></div>';
+  }
+  var twView0_323 = CMVIEW.tw;
+  CMVIEW.tw = function () {
+    if (!CMU.twHard || !TWH.unl) { CMU.twHard = 0; var o0 = twView0_323.apply(this, arguments); o0.b = twTabs() + o0.b; return o0; }
+    twhRoll();
+    if (TWH.msg) { var m = TWH.msg; TWH.msg = ''; twhSave(); setTimeout(function () { cbToast(m); }, 200); }
+    var nx = Math.min(100, TWH.best + 1), sel = CMU.twSel && CMU.twSel <= nx ? CMU.twSel : nx, F = twFloorH(sel), f, h = twTabs() + '<div class="twwrap hard"><div class="twt">';
+    var top = Math.min(100, Math.max(nx + 2, 6)), bot = Math.max(1, top - 6);
+    for (f = top; f >= bot; f--) {
+      var cls = f <= TWH.best ? 'done' : f === nx ? 'next' : 'lock';
+      h += '<button type="button" class="twf ' + cls + (f % 10 === 0 ? ' boss' : '') + (f === sel ? ' sel' : '') + '" data-a="twSel" data-v="' + f + '"' + (f > nx ? ' disabled' : '') + '>' + f + (f === 100 ? ' · ออรัม' : f === 50 ? ' · กล่อง' : f % 10 === 0 ? ' · บอส' : '') + (f <= TWH.best ? ' ✓' : f === nx ? ' · ถัดไป' : '') + '</button>';
+    }
+    h += '</div><div class="twc"><div class="lbl">ชั้น ' + sel + ' · ระดับยาก' + (sel <= TWH.best ? ' · ผ่านแล้ว' : '') + '</div><h3>' + F.n + '</h3><div class="lbl">กฎของชั้นนี้</div>';
+    F.rules.forEach(function (k) { h += '<div class="twr ' + (TW_R[k].good ? 'g' : 'b') + '">' + TW_R[k].n + '</div>'; });
+    h += '<div class="twr b">ศัตรูบางตัวมีโล่กันฮิต 1–5 ครั้ง</div>';
+    var dk = twDeckOk(F), lim = F.rules.some(function (k) { return TW_R[k].lim; });
+    if (lim) h += '<p class="twdk' + (dk.n ? '' : ' no') + '">ทีมตอนนี้ลงสนามได้ ' + dk.n + '/' + dk.t + ' ตัว' + (dk.n ? '' : ' · เปลี่ยนทีมก่อนสู้') + '</p>';
+    var R = F.rw;
+    h += '<div class="lbl">รางวัลผ่านครั้งแรก (เดือนนี้)' + (TWH.first[sel] ? ' · รับแล้ว' : '') + '</div><div class="twrw"><span>' + R.gems + CUI(1) + '</span><span>' + (R.coins / 1000) + 'k' + CUI(0) + '</span>' + (R.st ? '<span>หินธาตุ ×' + R.st + '</span>' : '') + (R.wk ? '<span>กุญแจเพชร ×' + R.wk + '</span>' : '') + (sel === 100 ? '<span class="au">' + (owned.indexOf(heroIdxById('aurum')) >= 0 ? 'เศษออรัม ×5 ทุกครั้ง' : 'ฮีโร่ ออรัม') + '</span>' : '') + '</div>' +
+      '<button type="button" class="cmbtn y" data-a="twFight" data-v="' + sel + '">' + (sel <= TWH.best ? 'เล่นชั้น ' + sel + ' อีกครั้ง' : 'จัดทีมแล้วสู้ชั้น ' + sel) + '</button></div>';
+    h += '<div class="twm"><div class="lbl">รางวัลสิ้นเดือน (ระดับยาก)</div>' + TWH_MS.map(function (q) { return '<div class="twms' + (TWH.best >= q[0] ? ' ok' : '') + '"><b>ชั้น ' + q[0] + '</b><span>' + q[3] + '</span></div>'; }).join('') + '<p class="mut">ชั้น 100 ได้ฮีโร่ออรัม (Tower Xclusive) · มีแล้วเล่นซ้ำได้เศษ ×5 · รีเซ็ตทุกต้นเดือนเหมือนระดับปกติ</p></div></div>';
+    return { h: 'หอคอยท้าทาย · ระดับยาก', s: 'สูงสุดเดือนนี้ ชั้น ' + TWH.best + ' · รีเซ็ตใน ' + twDaysLeft() + ' วัน', b: h };
+  };
+  var hubTw0_323 = CMHUB.tw;
+  CMHUB.tw = function (el) { hubTw0_323(el); twhRoll(); if (TWH.unl && el) el.insertAdjacentHTML('beforeend', '<span class="chip" style="background:#ff8a5a">ยาก ' + TWH.best + '</span>'); };
+  window.__au = { AU: AU, TWH: TWH, floorH: twFloorH, grant: auGrant, hsOn: hsOn };
+
+  /* ================= v324: Limit Break (purple Evo) · easy tower floor 100 gives the hero chest again ================= */
+  TW_MS[5] = [100, 'chest', 1, 'กล่องสมบัติฮีโร่ Special'];
+  var LB = cmLoad('rl-lb', {});
+  function lbSave() { cmSave('rl-lb', LB); }
+  var LB_P = {
+    atk: { n: 'ดาเมจ', ic: '⚔', r: 0.04, col: '#ff6a5a', ds: 'ดาเมจ +4% ต่อขั้น' },
+    hp: { n: 'เลือด', ic: '♥', r: 0.05, col: '#6fe07f', ds: 'เลือด +5% ต่อขั้น' },
+    as: { n: 'ความเร็วโจมตี', ic: '⚡', r: 0.03, col: '#ffd24a', ds: 'ตีเร็วขึ้น +3% ต่อขั้น' },
+    rng: { n: 'ระยะ', ic: '◎', r: 0.03, col: '#6ac8ff', ds: 'ระยะโจมตี +3% ต่อขั้น' }
+  };
+  var LB_SWAP = 5000;
+  function lbOf(i) { return !!(LB[i] && LB[i].on); }
+  function lbLv(i) { return (LB[i] && LB[i].lv) || 0; }
+  function lbCan(i) { return isOwned(i) && evoOf(i) && awLv(i) >= 5; }
+  function lbCost(k) { return { sh: k, c: 2000 * k, g: 10 * k, p: Math.max(1, 102 - 2 * k) }; }
+  function lbMul(i) { var L = LB[i]; return L && L.on && L.path && L.lv ? 1 + LB_P[L.path].r * L.lv : 1; }
+  function lbApply(u, i) {
+    var L = LB[i]; if (!L || !L.on || !L.path || !L.lv) return;
+    var m = lbMul(i);
+    if (L.path === 'atk') { u.atk *= m; if (u.atk0 !== undefined) u.atk0 *= m; }
+    else if (L.path === 'hp') { var r = u.hp / u.max; u.max = Math.round(u.max * m); u.hp = u.max * r; }
+    else if (L.path === 'as') { u.asm = (u.asm || 1) * m; if (u.asm0 !== undefined) u.asm0 *= m; }
+    else if (L.path === 'rng') { u.rng = (u.rng || u.d.range || 0) * m; }
+    u.lb = L.lv;
+  }
+  var spawnPlayer0_324 = spawnPlayer;
+  spawnPlayer = function (i) {
+    var n0 = G && G.units ? G.units.length : 0, r = spawnPlayer0_324.apply(this, arguments), ix = deck[i];
+    if (G && ix >= 0 && lbOf(ix)) for (var k = n0; k < G.units.length; k++) { var u = G.units[k]; if (u.side === 0 && u.d === CH[ix] && !u.lbDone) { u.lbDone = 1; lbApply(u, ix); } }
+    return r;
+  };
+  var heroPower0_324 = heroPower;
+  heroPower = function (i) {
+    var p = heroPower0_324.apply(this, arguments), L = LB[i];
+    if (!L || !L.on || !isOwned(i)) return p;
+    p *= 1.1;
+    if (L.path && L.lv) p *= 1 + LB_P[L.path].r * L.lv * (L.path === 'atk' ? 0.6 : L.path === 'hp' ? 0.45 : L.path === 'as' ? 0.6 : 0.35);
+    return Math.round(p);
+  };
+  var statRows0_324 = statRows;
+  statRows = function (d) {
+    var R = statRows0_324.apply(this, arguments), i = CH.indexOf(d), L = LB[i];
+    if (L && L.on && R && R.sx) R.sx.push('✦ ข้ามขีดจำกัด' + (L.path ? ' · ' + LB_P[L.path].n + ' ขั้น ' + L.lv + ' (+' + lbPct(LB_P[L.path].r * L.lv) + '%)' : ' · ยังไม่ได้เลือกทาง'));
+    return R;
+  };
+  /* ---------- the panel ---------- */
+  var LBU = { i: -1, msg: '', anim: 0, res: '' };
+  function lbEl() {
+    var e = $('lbkUI'); if (e) return e;
+    e = document.createElement('div'); e.id = 'lbkUI'; e.className = 'layer'; e.hidden = true; var hs = $('hInfo'); (hs && hs.parentNode || document.body).appendChild(e);
+    e.addEventListener('click', function (ev) { var b = ev.target.closest('[data-lb]'); if (!b || b.disabled) return; lbAct(b.dataset.lb, b.dataset.v); });
+    return e;
+  }
+  function lbIcon(i) { try { return hxIcon(i); } catch (e) { return ''; } }
+  function lbOpen(i) { LBU.i = i; LBU.msg = ''; LBU.res = ''; lbEl().hidden = false; lbRender(); }
+  function lbClose() { var e = $('lbkUI'); if (e) e.hidden = true; try { refreshHero(); } catch (er) {} }
+  function lbRender() {
+    var e = lbEl(), i = LBU.i, d = CH[i]; if (!d) return;
+    var L = LB[i] || {}, h = '<div class="lbbox' + (L.on ? ' on' : '') + '"><button type="button" class="lbx" data-lb="close" aria-label="ปิด">✕</button>';
+    h += '<div class="lbhd"><span class="lbpic"><img alt="" src="' + lbIcon(i) + '"><em class="lbst' + (L.on ? ' p' : '') + '">★</em></span><div><h3>ข้ามขีดจำกัด · ' + hxEsc(d.n) + '</h3><p>' + (L.on ? '<b class="pu">★ ดาวม่วง</b> · ' + (L.path ? LB_P[L.path].n + ' ขั้น ' + L.lv + ' · +' + lbPct(LB_P[L.path].r * L.lv) + '%' : 'เลือกทางอัปเกรด 1 ทาง') : 'ต้อง Evo และปลุกพลังครบ 5 ดาว') + ' · สูงสุดเคยถึงขั้น ' + (L.best || 0) + '</p></div></div>';
+    if (!L.on) {
+      var ok = lbCan(i);
+      h += '<div class="lbreq"><span class="' + (evoOf(i) ? 'ok' : 'no') + '">★ Evo</span><span class="' + (awLv(i) >= 5 ? 'ok' : 'no') + '">ปลุกพลัง ' + awLv(i) + '/5 ดาว</span></div>';
+      h += '<p class="lbtx">กดแล้วดาว Evo สีเหลืองจะกลายเป็นสีม่วง และเลือกทางอัปเกรดได้ 1 ทาง: ดาเมจ เลือด ความเร็วโจมตี หรือระยะ · อัปขั้นได้ไม่จำกัด แต่โอกาสสำเร็จลดลงทีละ 2% ถ้าพลาดจะกลับไปเริ่มขั้น 1 ใหม่</p>';
+      h += '<button type="button" class="lbgo" data-lb="break"' + (ok ? '' : ' disabled') + '>' + (ok ? '✦ ข้ามขีดจำกัด' : 'ยังข้ามขีดจำกัดไม่ได้') + '</button>';
+    } else if (!L.path) {
+      h += '<p class="lbtx">เลือกได้ 1 ทาง · เปลี่ยนทีหลังได้ด้วยเพชร ' + LB_SWAP.toLocaleString() + ' (ขั้นที่อัปไว้จะรีเซ็ต)</p><div class="lbpaths">';
+      Object.keys(LB_P).forEach(function (k) { var P = LB_P[k]; h += '<button type="button" class="lbp" data-lb="path" data-v="' + k + '" style="--pc:' + P.col + '"><i>' + P.ic + '</i><b>' + P.n + '</b><small>' + P.ds + '</small></button>'; });
+      h += '</div>';
+    } else {
+      var P = LB_P[L.path], k = L.lv + 1, C = lbCost(k), sh = shards[i] || 0;
+      var okc = sh >= C.sh && wallet.coins >= C.c && wallet.gems >= C.g;
+      h += '<div class="lbcur" style="--pc:' + P.col + '"><i>' + P.ic + '</i><div><b>' + P.n + ' ขั้น ' + L.lv + '</b><small>ตอนนี้ +' + lbPct(P.r * L.lv) + '% · ขั้นถัดไป +' + lbPct(P.r * k) + '%</small></div><span class="lbpct' + (C.p < 30 ? ' lo' : '') + '">โอกาสสำเร็จ<b>' + C.p + '%</b></span></div>';
+      h += '<div class="lbcost"><span class="' + (sh >= C.sh ? 'ok' : 'no') + '">เศษ ' + sh + '/' + C.sh + '</span><span class="' + (wallet.coins >= C.c ? 'ok' : 'no') + '">' + C.c.toLocaleString() + ' ' + CUI(0) + '</span><span class="' + (wallet.gems >= C.g ? 'ok' : 'no') + '">' + C.g.toLocaleString() + ' ' + CUI(1) + '</span></div>';
+      if (LBU.res) h += '<p class="lbres ' + (LBU.res === 'ok' ? 'ok' : 'no') + '">' + LBU.msg + '</p>';
+      h += '<div class="lbbtns"><button type="button" class="lbgo" data-lb="up"' + (okc ? '' : ' disabled') + '>' + (okc ? 'อัปขั้น ' + k + ' (' + C.p + '%)' : 'ของไม่พอ') + '</button><button type="button" class="lbsw" data-lb="swap"' + (wallet.gems >= LB_SWAP ? '' : ' disabled') + '>' + (LBU.arm ? 'กดอีกครั้งเพื่อยืนยัน' : 'เปลี่ยนทางเลือก · ' + LB_SWAP.toLocaleString() + ' ' + CUI(1)) + '</button></div>';
+      h += '<p class="lbtx">พลาด = กลับไปเริ่มขั้น 1 ใหม่ (ของที่ใช้ไปไม่คืน) · ทุกขั้นโอกาสลดลง 2% ต่ำสุด 1% · ค่าอัปขั้น k: เศษ k · เหรียญ 2,000×k · เพชร 10×k</p>';
+    }
+    h += '</div>';
+    if (LBU.anim) h += '<div class="lbanim"><div class="rays"></div><span class="star">★</span><b>LIMIT BREAK</b><small>' + hxEsc(d.n) + '</small></div>';
+    e.innerHTML = h;
+  }
+  function lbAct(a, v) {
+    var i = LBU.i, L = LB[i] = LB[i] || {};
+    if (a === 'close') { lbClose(); return; }
+    if (a === 'break') {
+      if (!lbCan(i) || L.on) return;
+      L.on = 1; L.path = ''; L.lv = 0; L.best = L.best || 0; lbSave(); sfx('boss');
+      LBU.anim = 1; lbRender(); setTimeout(function () { sfx('win'); }, 900); setTimeout(function () { LBU.anim = 0; lbRender(); }, 2600); return;
+    }
+    if (a === 'path') { if (!L.on || L.path || !LB_P[v]) return; L.path = v; L.lv = 0; lbSave(); sfx('coin'); LBU.res = ''; lbRender(); return; }
+    if (a === 'swap') {
+      if (!LBU.arm) { LBU.arm = 1; lbRender(); setTimeout(function () { LBU.arm = 0; if (!$('lbkUI').hidden) lbRender(); }, 3000); return; }
+      LBU.arm = 0; if (wallet.gems < LB_SWAP) return;
+      wallet.gems -= LB_SWAP; saveWallet(); L.path = ''; L.lv = 0; lbSave(); LBU.res = ''; sfx('coin'); refreshWallet && refreshWallet(); lbRender(); return;
+    }
+    if (a === 'up') {
+      if (!L.on || !L.path) return;
+      var k = L.lv + 1, C = lbCost(k);
+      if ((shards[i] || 0) < C.sh || wallet.coins < C.c || wallet.gems < C.g) return;
+      shards[i] -= C.sh; if (shards[i] <= 0) delete shards[i]; wallet.coins -= C.c; wallet.gems -= C.g; saveShard(); saveWallet();
+      if (Math.random() * 100 < C.p) { L.lv = k; L.best = Math.max(L.best || 0, k); LBU.res = 'ok'; LBU.msg = 'สำเร็จ! ' + LB_P[L.path].n + ' ขั้น ' + k + ' (+' + lbPct(LB_P[L.path].r * k) + '%)'; sfx('win'); }
+      else { var was = L.lv; L.lv = 0; LBU.res = 'no'; LBU.msg = 'ล้มเหลว (โอกาส ' + C.p + '%) · ขั้น ' + was + ' กลับไปเริ่มขั้น 1 ใหม่'; sfx('boss'); }
+      lbSave(); try { refreshWallet(); } catch (er) {} lbRender();
+      var bx = document.querySelector('#lbkUI .lbbox'); if (bx) { bx.classList.remove('shk', 'pop'); void bx.offsetWidth; bx.classList.add(LBU.res === 'ok' ? 'pop' : 'shk'); }
+    }
+  }
+  /* button next to Evo in the upgrade panel */
+  var refreshHero0_324 = refreshHero;
+  refreshHero = function () {
+    var r = refreshHero0_324.apply(this, arguments);
+    try {
+      var box = document.querySelector('#heroDetail .evobox'), i = focus;
+      if (box && CH[i] && isOwned(i) && !box.querySelector('.lbbtn')) {
+        var L = LB[i], ok = lbCan(i), b = document.createElement('button'); b.type = 'button'; b.className = 'btn lbbtn' + (L && L.on ? ' on' : '');
+        b.textContent = L && L.on ? '✦ ข้ามขีดจำกัด' + (L.path ? ' · ' + LB_P[L.path].n + ' ขั้น ' + L.lv : ' · เลือกทาง') : ok ? '✦ ข้ามขีดจำกัด' : '✦ ข้ามขีดจำกัด (ปลุกพลัง ' + awLv(i) + '/5)';
+        if (!evoOf(i)) b.disabled = true;
+        b.addEventListener('click', function () { lbOpen(i); });
+        box.appendChild(b);
+        if (L && L.on) { var bt = box.querySelector('.et b'); if (bt) bt.innerHTML = '<span class="pu">Evo ★</span>'; }
+      }
+      if (CH[i] && lbOf(i)) Array.prototype.forEach.call(document.querySelectorAll('#heroDetail .evs'), function (x) { x.classList.add('lb'); });
+    } catch (e) {}
+    return r;
+  };
+  window.__lb = { LB: LB, open: lbOpen, cost: lbCost, mul: lbMul };
+  /* Aurum walk cycle: legs swing, body bobs, coin sack and pickaxe sway */
+  function mdAurumW(c, t, sw, ev, st, lo, wk) {
+    var ph = wk ? t * 9 : 0, sn = Math.sin(ph), lift = wk ? Math.abs(Math.sin(ph)) * 2.6 : 0;
+    var ink = '#2a1a08', G0 = st ? '#ffd24a' : null;
+    var suit = G0 || (ev ? '#d9a52a' : '#4a2e16'), suitD = G0 ? '#e0a830' : ev ? '#a8741a' : '#2e1c0c', vest = G0 || (ev ? '#fff0a8' : '#e8b43a'), skin = G0 ? '#ffe08a' : '#f3c9a0', bob = st ? 0 : wk ? -lift : Math.sin(t * 3) * 1.2, i;
+    c.lineJoin = 'round'; c.lineCap = 'round'; c.lineWidth = 3; c.strokeStyle = ink;
+    c.save(); c.translate(-22, -62 + bob); c.rotate(-0.15 + (wk ? sn * 0.14 : 0));
+    c.fillStyle = G0 || '#8a5a2a'; c.beginPath(); c.ellipse(0, 0, 16, 19, 0, 0, 6.283); c.fill(); c.stroke();
+    c.fillStyle = G0 || '#c98a3e'; c.fillRect(-7, -20, 14, 6); c.strokeRect(-7, -20, 14, 6);
+    c.fillStyle = '#ffd24a'; c.beginPath(); c.arc(0, 3, 7, 0, 6.283); c.fill(); c.stroke();
+    c.restore();
+    [[-9, -1], [9, 1]].forEach(function (L) {
+      var a = wk ? sn * 0.42 * L[1] : 0, up = wk ? Math.max(0, Math.sin(ph) * L[1]) * 3.5 : 0;
+      c.save(); c.translate(L[0], -30 - up * 0.3); c.rotate(a);
+      c.fillStyle = suitD; auRR(c, -6, 0, 12, 24, 3); c.fill(); c.stroke();
+      c.fillStyle = G0 || '#3a2410'; auRR(c, L[0] < 0 ? -9 : -7, 21 - up * 0.4, 16, 9, 3); c.fill(); c.stroke();
+      c.restore();
+    });
+    c.fillStyle = suit; auRR(c, -22, -78 + bob, 44, 52, 14); c.fill(); c.stroke();
+    c.fillStyle = vest; c.beginPath(); c.moveTo(-12, -76 + bob); c.lineTo(12, -76 + bob); c.lineTo(15, -32 + bob); c.quadraticCurveTo(0, -26 + bob, -15, -32 + bob); c.closePath(); c.fill(); c.stroke();
+    c.fillStyle = ink; for (i = 0; i < 3; i++) { c.beginPath(); c.arc(0, -66 + i * 11 + bob, 2, 0, 6.283); c.fill(); }
+    c.strokeStyle = '#ffe08a'; c.lineWidth = 2; c.beginPath(); c.moveTo(-10, -55 + bob); c.quadraticCurveTo(-2, -44 + bob, 9, -52 + bob); c.stroke();
+    c.fillStyle = '#ffe08a'; c.beginPath(); c.arc(10, -52 + bob, 3.5, 0, 6.283); c.fill(); c.strokeStyle = ink; c.lineWidth = 1.5; c.stroke(); c.lineWidth = 3;
+    var hy = -98 + bob;
+    c.fillStyle = skin; c.beginPath(); c.arc(0, hy, 19, 0, 6.283); c.fill(); c.stroke();
+    c.fillStyle = G0 || '#d8d2c8'; c.beginPath(); c.moveTo(0, hy + 6); c.quadraticCurveTo(-10, hy + 2, -19, hy + 9); c.quadraticCurveTo(-9, hy + 13, 0, hy + 9); c.quadraticCurveTo(9, hy + 13, 19, hy + 9); c.quadraticCurveTo(10, hy + 2, 0, hy + 6); c.fill(); c.stroke();
+    c.fillStyle = ink; c.beginPath(); c.arc(-7, hy - 3, 2.4, 0, 6.283); c.fill(); c.beginPath(); c.arc(8, hy - 3, 2.4, 0, 6.283); c.fill();
+    c.strokeStyle = '#ffe08a'; c.lineWidth = 2.5; c.beginPath(); c.arc(8, hy - 3, 6.5, 0, 6.283); c.stroke();
+    c.lineWidth = 1.5; c.beginPath(); c.moveTo(14, hy - 1); c.quadraticCurveTo(18, hy + 12, 12, hy + 20); c.stroke();
+    c.strokeStyle = ink; c.lineWidth = 3;
+    c.fillStyle = G0 || (ev ? '#ffd24a' : '#1c140c'); auRR(c, -24, hy - 18, 48, 7, 3); c.fill(); c.stroke();
+    auRR(c, -15, hy - 46, 30, 30, 4); c.fill(); c.stroke();
+    c.fillStyle = ev || G0 ? '#b07410' : '#f2c14e'; c.fillRect(-15, hy - 24, 30, 6); c.strokeRect(-15, hy - 24, 30, 6);
+    if (ev) {
+      c.fillStyle = '#3fd08a'; c.beginPath(); c.moveTo(0, hy - 40); c.lineTo(6, hy - 33); c.lineTo(0, hy - 26); c.lineTo(-6, hy - 33); c.closePath(); c.fill(); c.stroke();
+      if (!lo) for (var k = 0; k < 3; k++) { var a = t * 2 + k * 2.1; c.fillStyle = 'rgba(255,240,170,' + (0.5 + 0.5 * Math.sin(a * 2)) + ')'; c.beginPath(); c.arc(Math.cos(a) * 30, hy - 30 + Math.sin(a) * 8, 2.5, 0, 6.283); c.fill(); }
+    }
+    var ang = 0.62 + sw * 1.25 + (wk && !sw ? Math.sin(ph + 1.2) * 0.16 : 0);
+    c.save(); c.translate(20, -62 + bob); c.rotate(ang);
+    c.strokeStyle = G0 || '#7a4a1a'; c.lineWidth = 5; c.beginPath(); c.moveTo(0, 0); c.lineTo(0, -48); c.stroke();
+    c.strokeStyle = ink; c.lineWidth = 3;
+    if (!ev) { c.fillStyle = '#ffd24a'; c.beginPath(); c.moveTo(-24, -46); c.quadraticCurveTo(0, -60, 24, -46); c.lineTo(20, -42); c.quadraticCurveTo(0, -52, -20, -42); c.closePath(); c.fill(); c.stroke(); }
+    else {
+      c.fillStyle = '#ffd24a'; auRR(c, -9, -60, 18, 16, 3); c.fill(); c.stroke();
+      c.save(); c.translate(0, -60); c.fillStyle = G0 || '#e8eef4'; c.beginPath(); c.moveTo(-8, 0); c.lineTo(8, 0); c.lineTo(0, -22); c.closePath(); c.fill(); c.stroke();
+      c.strokeStyle = '#8a96a3'; c.lineWidth = 1.5; var sp = st ? 0 : t * 20; for (var j = 0; j < 3; j++) { var yy = -((sp + j * 7) % 21); c.beginPath(); c.moveTo(-8 * (1 + yy / 22), yy); c.lineTo(8 * (1 + yy / 22), yy - 3); c.stroke(); }
+      c.restore();
+    }
+    c.restore();
+    c.fillStyle = suit; c.strokeStyle = ink; c.lineWidth = 3; c.beginPath(); c.arc(20, -62 + bob, 7, 0, 6.283); c.fill(); c.stroke();
+  }
+  function auDrawW(c, d, o) {
+    var u = o.u, t = o.t || 0, atk = o.atk === undefined ? 9 : o.atk, th = atk < 0.3 ? 1 - atk / 0.3 : 0, lo = typeof QL !== 'undefined' && QL >= 1 && mode === 'play';
+    var ix = CH.indexOf(d), ev = u ? !!u.evo : ix >= 0 && evoOf(ix), st = !!(u && u.auSt > (G ? G.t : 0));
+    c.save(); c.translate(o.x, o.y); if (o.alpha !== undefined) c.globalAlpha = o.alpha;
+    var k = o.s * d.h / 140;
+    if (o.team !== undefined) { c.fillStyle = o.team === 0 ? 'rgba(90,170,255,.6)' : 'rgba(255,90,90,.6)'; c.beginPath(); c.ellipse(0, 1, d.w + 5, 4, 0, 0, 6.283); c.fill(); }
+    c.translate(0, -(o.lift || 0)); c.scale(k * o.dir, k);
+    if (st && !lo) { c.shadowColor = '#ffd24a'; c.shadowBlur = 18; }
+    mdAurumW(c, t, th, ev, st, lo, !!o.moving && !st && !(u && u.stun > 0));
+    c.restore();
+    if (o.hit > 0) { c.save(); c.globalAlpha = Math.min(1, o.hit * 8) * 0.4; c.fillStyle = '#fff'; c.beginPath(); c.ellipse(o.x, o.y - d.h * 0.55 * o.s - (o.lift || 0), d.w * 1.4 * o.s, d.h * 0.6 * o.s, 0, 0, 6.283); c.fill(); c.restore(); }
+  }
+  auDraw = auDrawW;
+
+  /* ================= v325: hero stats show every bonus — awakening (power + element passive), Evo pierce, Limit Break — on top of level and gear ================= */
+  function sbRow(R, l) { for (var i = 0; i < R.rows.length; i++) if (R.rows[i][0] === l) return R.rows[i]; return null; }
+  function sbVal(R, l, f) { var r = R && R.rows && sbRow(R, l), v = r ? sbNum(r[1]) : NaN; return isNaN(v) ? f : Math.round(v); }
+  function sbNum(v) { var m = String(v).match(/-?[\d.]+/); return m ? parseFloat(m[0]) : NaN; }
+  function sbPart(r, name, t, s) {
+    if (!r[2] || !r[2].parts) r[2] = { base: String(r[1]).replace(/\s*\(.*\)$/, ''), parts: [] };
+    r[2].parts.push({ n: name, t: t, s: s });
+  }
+  function sbMul(r, m, name, dec, inv) {
+    if (!r || m === 1) return; var v = sbNum(r[1]); if (isNaN(v)) return;
+    var p = dec ? 100 : 1, nv = inv ? v / m : v * m; nv = Math.round(nv * p) / p;
+    var dl = Math.round((nv - v) * p) / p; if (!dl) return;
+    sbPart(r, name, (dl > 0 ? '+' : '−') + Math.abs(dl) + (inv ? ' วิ' : ''), inv ? 1 : dl > 0 ? 1 : -1);
+    r[1] = typeof r[1] === 'number' ? nv : String(r[1]).replace(/-?[\d.]+/, String(nv));
+  }
+  function sbPct(r, add, name) {
+    if (!r || !add) return;
+    var s = String(r[1]), m = s.match(/([\d.]+)%/);
+    r[1] = m ? s.replace(/([\d.]+)%/, (Math.round((parseFloat(m[1]) + add) * 10) / 10) + '%') : s + ' + ' + add + '%';
+    sbPart(r, name, '+' + add + '%', 1);
+  }
+  var statRows0_325 = statRows;
+  statRows = function (d) {
+    var R = statRows0_325.apply(this, arguments), i = CH.indexOf(d);
+    if (i < 0 || !R || !R.rows || !isOwned(i)) return R;
+    try {
+      var hp = sbRow(R, 'เลือด'), atk = sbRow(R, 'โจมตี') || sbRow(R, 'ดาเมจ'), as = sbRow(R, 'ตีเร็ว'), rng = sbRow(R, 'ระยะโจมตี');
+      var pen = sbRow(R, d.mag ? 'เจาะเกราะเวท' : 'เจาะเกราะกายภาพ'), pa = sbRow(R, 'เกราะกายภาพ'), ma = sbRow(R, 'เกราะเวท');
+      var ls = lvSpd(lvOf(i)); if (ls > 0) sbMul(as, 1 + ls, 'เลเวล +' + Math.round(ls * 100) + '%', 1, 1);
+      if (evoOf(i)) sbPct(pen, Math.round(EVO_PEN * 100), 'Evo');
+      var n = awLv(i), el = awEl(d);
+      if (n > 0) {
+        var am = AW_MUL[n], nm = 'ปลุกพลัง ★' + n;
+        sbMul(hp, am, nm); if (atk && !d.heal) sbMul(atk, am, nm);
+        if (n >= 2) {
+          var pn = 'ติดตัวธาตุ' + EL[el].n;
+          if (el === 'fire') sbMul(atk, 1.12, pn);
+          else if (el === 'water') sbMul(hp, 1.15, pn);
+          else if (el === 'wind') sbMul(as, 1.15, pn, 1, 1);
+          else if (el === 'earth') { sbMul(pa, 1.25, pn); sbMul(ma, 1.25, pn); }
+          else if (el === 'light') { sbMul(hp, 1.08, pn); sbMul(atk, 1.08, pn); }
+          else if (el === 'dark') sbPct(pen, 10, pn);
+        }
+      }
+      var L = typeof LB !== 'undefined' && LB[i];
+      if (L && L.on && L.path && L.lv) {
+        var lm = lbMul(i), ln = 'ข้ามขีดจำกัด ขั้น ' + L.lv;
+        if (L.path === 'atk') sbMul(atk, lm, ln); else if (L.path === 'hp') sbMul(hp, lm, ln);
+        else if (L.path === 'as') sbMul(as, lm, ln, 1, 1); else if (L.path === 'rng') sbMul(rng, lm, ln);
+      }
+    } catch (e) {}
+    return R;
+  };
+  var heroPower0_325 = heroPower;
+  heroPower = function (i) { var p = heroPower0_325.apply(this, arguments), n = isOwned(i) ? awLv(i) : 0; return n > 0 ? Math.round(p * AW_MUL[n] * (n >= 2 ? 1.08 : 1)) : p; };
+
+  /* ================= v326: Limit Break rates — damage / hp / range +1% per step, attack speed +0.5% per step ================= */
+  LB_P.atk.r = 0.01; LB_P.atk.ds = 'ดาเมจ +1% ต่อขั้น';
+  LB_P.hp.r = 0.01; LB_P.hp.ds = 'เลือด +1% ต่อขั้น';
+  LB_P.rng.r = 0.01; LB_P.rng.ds = 'ระยะโจมตี +1% ต่อขั้น';
+  LB_P.as.r = 0.005; LB_P.as.ds = 'ตีเร็วขึ้น +0.5% ต่อขั้น';
+  function lbPct(x) { return Math.round(x * 1000) / 10; }
 
   /* v200 accuracy & evasion: everyone 100% acc / 10% eva; enemies +1% of each every 10 s; bosses never miss */
   var ACC0 = 1, EVA0 = 0.10;
@@ -20349,7 +21042,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
       var cdv = document.createElement('span'); cdv.className = 'cdv';
       var cdn = document.createElement('span'); cdn.className = 'cdn'; cdn.hidden = true;
       b.appendChild(cn); b.appendChild(k); b.appendChild(elb); b.appendChild(tg); b.appendChild(cdv); b.appendChild(cdn); b.appendChild(cs);
-      if (evoOf(idx)) { var ev4 = document.createElement('span'); ev4.className = 'evs'; ev4.textContent = '★'; b.appendChild(ev4); }
+      if (evoOf(idx)) { var ev4 = document.createElement('span'); ev4.className = 'evs' + (lbOf(idx) ? ' lb' : ''); ev4.textContent = '★'; b.appendChild(ev4); }
       var lkc = document.createElement('span'); lkc.className = 'lkc'; lkc.innerHTML = 'ล็อก<br>' + SLOT_COST; lkc.hidden = i < FREE_SLOTS; b.appendChild(lkc);
       b.addEventListener('click', function () { if (G && !G.unlocked[i]) unlockSlot(i); else spawnPlayer(i); });
       box.appendChild(b); cardEls.push({ el: b, cdv: cdv, cdn: cdn, d: d, eq: equip[idx], poor: false, sh: '', lk: lkc, locked: i >= FREE_SLOTS });
@@ -20902,7 +21595,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
     var ds = document.createElement('p'); ds.className = 'dsc'; ds.textContent = d.ds; dt.appendChild(ds);
     /* quick summary, always visible */
     var ub2 = 1 + lvBonus(lvOf(focus)), chips = document.createElement('div'); chips.className = 'chips';
-    [['เลือด', Math.round(d.hp * ub2)], ['ดาเมจ', d.heal ? 'ฟื้น ' + d.heal : d.flo ? '50-100' : Math.round(d.atk * ub2)], ['ราคาปล่อย', d.cost], ['พัก', d.haste ? '½' : d.cd + ' วิ']].forEach(function (cp) {
+    [['เลือด', sbVal(sr, 'เลือด', Math.round(d.hp * ub2))], ['ดาเมจ', d.heal ? 'ฟื้น ' + d.heal : d.flo ? '50-100' : sbVal(sr, 'โจมตี', Math.round(d.atk * ub2))], ['ราคาปล่อย', d.cost], ['พัก', d.haste ? '½' : d.cd + ' วิ']].forEach(function (cp) {
       var e = document.createElement('span'); e.className = 'chip'; e.innerHTML = '<b></b><i></i>'; e.firstChild.textContent = cp[1]; e.lastChild.textContent = cp[0]; chips.appendChild(e);
     });
     dt.appendChild(chips);
@@ -22197,10 +22890,33 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
 
   /* v202 update log: newest first; the button shows a dot until the newest entry has been opened */
   var ULOG = [
+    { v: 'v326', t: 'ปรับค่าข้ามขีดจำกัด', it: [
+      'ข้ามขีดจำกัด: ดาเมจ เลือด และระยะ เพิ่มขั้นละ 1% · ความเร็วโจมตีเพิ่มขั้นละ 0.5% (เดิม 4% / 5% / 3% / 3%) · ฮีโร่ที่อัปไว้แล้วคำนวณตามค่าใหม่ทันที'] },
+    { v: 'v325', t: 'หน้าค่าสถานะรวมโบนัสทุกอย่าง', it: [
+      'ค่าเลือด โจมตี ตีเร็ว ระยะ เกราะ และเจาะเกราะในหน้าฮีโร่ (ทั้งแบบใหม่และแบบเก่า) รวมโบนัสทุกอย่างแล้ว: เลเวล · อาวุธ/อุปกรณ์ · ปลุกพลัง (พลัง +10/25/35% และติดตัวตามธาตุ) · Evo (เจาะเกราะ) · ข้ามขีดจำกัด',
+      'หน้าแบบเก่าบอกแยกว่าแต่ละส่วนเพิ่มเท่าไหร่ เช่น เลือด 300 (พื้นฐาน 130) +65 เลเวล +20 ปลุกพลัง ★1 ...',
+      'ค่าพลังนับโบนัสปลุกพลังด้วย'] },
+    { v: 'v324', t: 'ข้ามขีดจำกัด (ดาวม่วง)', it: [
+      'ระบบใหม่ ข้ามขีดจำกัด: ปุ่มอยู่ข้างปุ่ม Evo (หน้าอัปเกรด / Evo) · ใช้ได้เมื่อฮีโร่ Evo แล้วและปลุกพลังครบ 5 ดาว · กดแล้วมีอนิเมชันดาว Evo เหลืองกลายเป็นม่วง',
+      'เลือกอัปได้ 1 ทาง: ดาเมจ (+4%/ขั้น) · เลือด (+5%/ขั้น) · ความเร็วโจมตี (+3%/ขั้น) · ระยะ (+3%/ขั้น) · เปลี่ยนทางได้ด้วยเพชร 5,000 (ขั้นรีเซ็ต)',
+      'อัปขั้นได้ไม่จำกัด · ขั้น k ใช้เศษฮีโร่ k ชิ้น เหรียญ 2,000×k เพชร 10×k · โอกาสสำเร็จขั้น 1 = 100% ลดลงขั้นละ 2% ต่ำสุด 1% · พลาดแล้วกลับไปเริ่มขั้น 1',
+      'ดาว Evo ของฮีโร่ที่ข้ามขีดจำกัดแล้วเป็นสีม่วงในหน้าฮีโร่ ทีม และการ์ด · ค่าพลังนับโบนัสนี้ด้วย',
+      'ออรัมมีท่าเดินแล้ว: ขาก้าวสลับ ตัวโยกขึ้นลง ถุงเหรียญกับจอบแกว่งตามจังหวะ',
+      'หอคอยระดับปกติชั้น 100 กลับมาให้กล่องสมบัติฮีโร่ Special (เลือกตัว Special I/II) เหมือนเดิม · ระดับยากชั้น 50 ก็ยังได้กล่องด้วย'] },
+    { v: 'v323', t: 'ฮีโร่ออรัม · หอคอยระดับยาก · โล่กันฮิต', it: [
+      'ฮีโร่ใหม่ ออรัม เจ้าพ่อเหมืองทอง (Tower Xclusive · ธาตุดิน · เลือด 500 โจมตี 50): ตีโดนได้เงิน +3 ฆ่าได้ +20 · ฝนเหรียญทองทุก 12 วิ · Lv 10 รูปปั้นทอง · Evo เงินสูงสุด +5,000 ปลดล็อกเครื่องขุดเจาะทอง (1,500 · +45/วิ · เงินสูงสุด +2,500 ต่อเครื่อง) และสัมผัสไมดาส · มีฉากเปิดตัว',
+      'หอคอยท้าทายมีแท็บ ปกติ / ยาก · ระดับยากปลดล็อกเมื่อผ่านระดับปกติชั้น 100 · ศัตรูแรงกว่า กฎเยอะกว่า บางชั้นใช้ได้แค่สายเวทหรือสายกายภาพ · รีเซ็ตทุกต้นเดือน',
+      'หอคอยระดับยากชั้น 100 ได้ออรัม · มีแล้วผ่านชั้น 100 ซ้ำได้เศษ ×5 ทุกครั้ง · กล่องสมบัติฮีโร่ Special (เลือกตัว) ย้ายไปเป็นรางวัลสิ้นเดือนหอคอยระดับยากชั้น 50 · ระดับปกติชั้น 100 เปลี่ยนเป็นเศษฮีโร่ Special ×30',
+      'สถานะใหม่ โล่กันฮิต: ศัตรูบางตัวในหอคอยระดับยาก (25–40%) และ Story HARD (20%) กันการโดนตีได้ 1–5 ครั้ง ไม่ว่าดาเมจแรงแค่ไหน · มีเลขสีขาวบนหัวบอกจำนวนที่เหลือ (ปิดเอฟเฟคแล้วไม่ขึ้น)'] },
+    { v: 'v322', t: 'เส้นทางพร: ศัตรูแกร่งขึ้นหลังเวฟ 1000 · เรียงอุปกรณ์', it: [
+      'เส้นทางพร: หลังเวฟ 1000 ศัตรูได้ตัวคูณเลือดและดาเมจเพิ่มอีก ×1.003 ต่อเวฟ (ทบกัน) · เวฟ 1500 ≈ ×4.5 · เวฟ 2000 ≈ ×20 · เวฟ 3000 ≈ ×400 (คูณเพิ่มจากสูตรเดิม)',
+      'หน้าอัปเกรดอุปกรณ์: เลือกเรียงได้ 3 แบบ ได้ก่อน / ได้ล่าสุด / ความแรร์ (แรร์สูงก่อน แล้วตามเลเวล +) · จำการเลือกไว้'] },
+    { v: 'v321', t: 'เส้นทางพร: ออโต้หยิบคำสาปได้ตั้งแต่เวฟ 1500', it: [
+      'ตั้งแต่เวฟ 1500 การ์ดคำสาปขึ้นในช่องที่ตั้งเลือกอัตโนมัติได้ ออโต้ (รวมถึงตอนปิดหน้าเลือกพร) จึงอาจหยิบคำสาปให้เอง · ก่อนเวฟ 1500 ยังกันไว้เหมือนเดิม'] },
     { v: 'v320', t: 'เส้นทางพร: คำสาปมาเป็นการ์ด', it: [
       'คำสาปไม่สุ่มโดนหลังเลือกพรแล้ว แต่จะโผล่มาเป็นการ์ดสีแดงปนกับการ์ดพร (โอกาส 20% เพิ่ม 1% ทุก 5 เวฟ สูงสุด 45% · ครั้งละไม่เกิน 1 ใบ)',
       'เลือกการ์ดคำสาป = โดนคำสาปนั้น แต่ได้พรหายากแถม 1 อย่าง และเศษความทรงจำตอนจบ +10% ต่อคำสาป · ไม่อยากได้ก็เลือกใบอื่นหรือสุ่มใหม่',
-      'การ์ดคำสาปจะไม่ขึ้นในช่องที่ตั้งเลือกอัตโนมัติไว้ ออโต้จึงไม่หยิบคำสาปเอง'] },
+      'การ์ดคำสาปจะไม่ขึ้นในช่องที่ตั้งเลือกอัตโนมัติไว้ ออโต้จึงไม่หยิบคำสาปเอง (จนถึงเวฟ 1500 ดู v321)'] },
     { v: 'v319', t: 'แก้รูปแมพหน้าหลักมืด', it: [
       'แก้รูปตัวอย่างแมพที่หน้าหลักค้างมืดและเลื่อนไปทับปุ่มลูกศร หลังปัดเปลี่ยนแมพตอนเปิดโหมดลดกราฟิก/โหมดเย็น'] },
     { v: 'v318', t: 'ปลุกพลังไม่แฟลช · ปุ่มกวาดสีเขียว · เศษนีฟล์ ×10', it: [
