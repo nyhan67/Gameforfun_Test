@@ -984,7 +984,7 @@ body[data-orient="land"] #hInfo .hi-main, #hInfo:not([hidden]) .hi-main { flex: 
 .uppick .btn { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 1.1rem; }
 .uppick .btn small { font-size: .72rem; font-weight: 500; opacity: .85; }
 
-/* v315 */
+/* v319 */
 #sgZoom { position: absolute; left: calc(6.4 * var(--u) + 3 * max(34px, calc(6 * var(--u)))); top: calc(2.4 * var(--u)); width: max(34px, calc(5.2 * var(--u))); height: max(34px, calc(5.2 * var(--u))); padding: calc(.8 * var(--u)); border-radius: 50%; border: calc(.25 * var(--u)) solid #d8c48a; background: linear-gradient(#2a323c, #12191f); color: #ffe3a3; display: grid; place-items: center; cursor: pointer; box-shadow: 0 3px 8px rgba(0, 0, 0, .45); z-index: 3; }
 #sgZoom svg { width: 100%; height: 100%; }
 #sgZoom[hidden] { display: none; }
@@ -2265,7 +2265,7 @@ body.eco #cmBg *, body.eco #cmBg::after { animation: none !important; }
 #cmCf img { width: calc(2 * var(--u)); height: calc(2 * var(--u)); vertical-align: middle; }
 #cmCf .icg, #cmCf .icc, #cmCf i { vertical-align: middle; }
 #cmUI.cm-tw .twc, #cmUI.cm-tw .twm { background: rgba(10,6,16,.42); }
-/* v315 */
+/* v319 */
 #rdHpInfo { margin: 4px 0 0; font-size: max(11px, calc(1.35 * var(--u))); color: #e8dfc6; text-shadow: 0 1px 3px #000; }
 #rdHpInfo b { color: #ffd36b; }
 #rdHpInfo .enr { color: #ff8a7a; font-weight: 700; }
@@ -3053,6 +3053,23 @@ body.navSnow #title #lbNav .btn .ib .ibsnow {
 @keyframes ibSnowFall { to { background-position: 3px 87px, 11px 68px, 18px 123px, 6px 66px; } }
 @keyframes ibSnowSway { from { transform: translateX(-2px); } to { transform: translateX(2px); } }
 @media (prefers-reduced-motion: reduce) { body.navSnow #title #lbNav .btn .ib .ibsnow { animation: none; } }
+/* ================= v316: curses ================= */
+#rgPick .pill.rgcu { border-color: #d0457a; color: #ffb3cc; background: rgba(60,8,24,.75); }
+#rgPick .rgcuw { color: #ff9ab8; font-weight: 700; }
+/* ================= v317: boons auto ================= */
+#rgPick .rgc.rgago::after { animation-duration: .6s; }
+#rgPick .rgclose { position: absolute; z-index: 2; right: calc(2 * var(--u)); top: calc(1.6 * var(--u)); max-width: 34%; line-height: 1.25; text-align: left; padding: 7px 16px; border-radius: 12px; border: 0; background: #2f7d55; color: #eafff2; font-weight: 800; font-size: calc(1.4 * var(--u)); box-shadow: 0 4px 0 #18442d; font-family: inherit; }
+#rgPick .rgclose.off { background: #3a3f3c; color: #b8c2bc; box-shadow: 0 4px 0 #1d201e; }
+#rgShowPick { position: absolute; z-index: 40; left: 50%; transform: translateX(-50%); top: calc(10.5 * var(--u)); display: flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px; border: 2px solid #3df08a; background: rgba(8,24,16,.82); color: #d9ffe8; font-family: var(--font-display); font-weight: 800; font-size: calc(1.25 * var(--u)); }
+#rgShowPick i { width: 8px; height: 8px; border-radius: 50%; background: #3df08a; box-shadow: 0 0 6px #3df08a; }
+#rgShowPick small { font-weight: 600; opacity: .7; font-size: .85em; }
+#rgPick .rgclose small { font-weight: 600; opacity: .85; font-size: .8em; }
+/* ================= v318 ================= */
+@keyframes awPop318 { 0% { transform: scale(.7); } 100% { transform: scale(1); } }
+#awUI .awcard.pop canvas { animation: awPop318 .7s cubic-bezier(.2,1.6,.4,1), awBob 3s ease-in-out .7s infinite; filter: drop-shadow(0 6px 10px rgba(0,0,0,.5)); }
+#rdUI .rdbtns #rdSweep:not(:disabled) { background: linear-gradient(#7ef0a2, #2fb760); color: #06301a; box-shadow: 0 3px 0 #1d7a3e, 0 0 14px rgba(70,230,130,.35); }
+/* ================= v319: map preview ================= */
+body.lgOn #title #mapPrev2, body.lgIdle #title #mapPrev2 { animation: none !important; transform: none !important; opacity: 1 !important; }
 </style>
 
 <div class="wrap">
@@ -4023,13 +4040,13 @@ window.__runGame = function () {
     { id: 'aron', n: 'อารอน', price: 300, gem: true, cost: 1600, hp: 600, atk: 60, range: 50, spd: 60, as: 2, cd: 16, hit: 'ground', aron: true, armP: 200, armM: 150, h: 70, w: 30, col: '#8a1c1c', pcol: '#ff7a2a', ds: 'อัศวินขี่ม้าเปลวไฟ ธาตุไฟ+มืด ตีวนเป็นวงกว้าง 3 แบบ: ① ฟันกว้าง ② ม้ากระโดดแทงดาบลงพื้น ดาเมจ 200% ติดไฟ ③ เหวี่ยงรอบตัวเป็นวงไฟ ดาเมจจริง คริ 100% ตีได้ทั้งพื้นและอากาศ ศัตรูอ่อนแอ เกราะกาย/เวท +100 ฆ่าศัตรูได้ = เร็วขึ้น 10% นาน 5 วิ (ซ้อนสูงสุด 100%)' },
     { id: 'heli', n: 'เฮลิคอปเตอร์', price: 500, cost: 500, hp: 300, atk: 32, range: 140, spd: 60, as: 0.7, cd: 10, hit: 'hybrid', fly: true, h: 40, w: 26, col: '#5a6b4a', pcol: '#ffd24a', ds: 'เครื่องบินเฮลิคอปเตอร์ติดปืนกล บินได้ ยิงกายภาพเร็วใส่ได้ทั้งพื้นและอากาศ' },
     { id: 'judas', n: 'จูดาส', sec: true, gonly: true, pg: true, mag: true, fly: true, jd: true, cost: 1200, hp: 600, atk: 100, range: 190, spd: 44, as: 2.2, cd: 18, hit: 'hybrid', h: 70, w: 22, col: '#a9cdf5', pcol: '#b06bff', ds: 'ปีศาจปีกค้างคาวสีน้ำเงิน ธาตุมืด บินลอยได้ (ปีกขยับตอนเคลื่อนที่) ตีเป็นดาเมจเวท ตีได้ทั้งพื้นและอากาศ สลับ 2 แบบ: ① ปล่อยคลื่นพลังลำแสงเป็นเส้นตรงทะลุศัตรู ตัวแรกที่โดนติดคริ 100% ② วงเวทสีม่วงผุดใต้ศัตรูพร้อมเอฟเฟกต์พุ่งขึ้นฟ้า ดาเมจวงกว้าง 200% · Lv 10: ได้ประตูนรกฟรี 1 อัน (ในกระเป๋า) วางแล้วเรียกศัตรูทุกตัวที่จูดาสเคยฆ่ามาเป็นพวกเรา · Evo: ทุก 30 วิที่อยู่ในสนาม เปิดประตูใหญ่เรียกบอส EXTREME (สุ่ม) มาโจมตีพิเศษ · ได้จาก Portal เท่านั้น' },
-    /* v315 */
+    /* v319 */
     { id: 'alien', v3: 'alien', o2ok: true, n: 'เอเลี่ยน', cost: 600, hp: 260, atk: 45, range: 125, spd: 40, as: 1.3, cd: 9, hit: 'hybrid', mag: true, h: 40, w: 11, col: '#79d94f', pcol: '#9dff6a', ds: 'มนุษย์ต่างดาวสีเขียวถือปืนเลเซอร์ ยิงดาเมจเวทได้ทั้งพื้นและอากาศ หายใจในอวกาศได้ (ไม่ขาดออกซิเจน)' },
     { id: 'ufo', v3: 'ufo', o2ok: true, n: 'ยูเอฟโอ', price: 800, cost: 500, hp: 380, atk: 40, range: 120, spd: 46, as: 1.2, cd: 11, hit: 'hybrid', fly: true, h: 30, w: 26, col: '#9aa7b8', pcol: '#7dffcf', ds: 'จานบินติดปืน บินได้ ยิงกายภาพได้ทั้งพื้นและอากาศ ยิงลำแสงลงพื้นใต้ยาน ศัตรูที่อยู่ในแสงโดนดาเมจต่อเนื่อง หายใจในอวกาศได้' },
     { id: 'zata', v3: 'zata', sp2: true, gonly: true, n: 'ซาร', cost: 1100, hp: 520, atk: 110, range: 170, spd: 42, as: 1.6, cd: 4, hit: 'hybrid', mag: true, h: 56, w: 13, col: '#3ab8ff', pcol: '#8fe6ff', ds: 'นักเวทปีกขนนกแห่งสายลม ธาตุลม ดาเมจเวท ตีได้ทั้งพื้นและอากาศ ปาขนนกพลังเวทสีฟ้าใส่ศัตรู' },
     { id: 'teo', v3: 'teo', sp2: true, gonly: true, n: 'แทโอ', cost: 1500, hp: 700, atk: 130, cr: 0.15, range: 40, spd: 50, as: 1.5, cd: 16, hit: 'hybrid', h: 58, w: 13, col: '#2a2d34', pcol: '#bfe0ff', ds: 'นักดาบผมขาวผ้าคาดหัวแดง ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ฟันพระจันทร์ได้เมื่อแมพมืด' },
     { id: 'boros', v3: 'boros', o2ok: true, sp2: true, gonly: true, n: 'LordAlien', cost: 1800, hp: 800, atk: 140, cr: 0.25, range: 35, spd: 46, as: 1.5, cd: 20, hit: 'ground', mag: true, h: 64, w: 15, col: '#3d2b66', pcol: '#ff6ae0', ds: 'นักสู้เกราะดาราสีขาวตัดชมพู ดาเมจเวท ตีเฉพาะพื้น เตะใส่ศัตรู ยิงลำแสงยักษ์ใส่ตัวที่ตีมาจากไกล หายใจในอวกาศได้' },
-    /* v315 */
+    /* v319 */
     { id: 'wukong', v3: 'wukong', sec: true, gonly: true, s2: true, n: 'ซุนหงอคง', cost: 1800, hp: 1000, atk: 150, range: 170, spd: 48, as: 1.4, cd: 22, hit: 'hybrid', h: 58, w: 13, col: '#c98a3e', pcol: '#ffcf4a', ds: 'ราชาวานรถือกระบองวิเศษ สวมมงคลทองบนหัว ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ระยะใกล้ฟาดกระบอง ระยะไกลยืดกระบองแทงทะลุทั้งแนว' },
     { id: 'nifl', evx: true, gonly: true, nifl: true, mag: true, n: 'นีฟล์', cost: 1600, hp: 800, atk: 150, range: 40, spd: 44, as: 2, cd: 18, hit: 'hybrid', h: 50, w: 12, col: '#bfe9ff', pcol: '#dff8ff', ds: 'นักดาบผนึกหิมะ ตีติดแช่แข็ง ทุกครั้งที่ 2 ปล่อยคลื่นดาบทะลุ' },
     { id: 'rhaze', sp2: true, gonly: true, rhaze: true, n: 'เรซ', cost: 1300, hp: 600, atk: 80, range: 140, spd: 48, as: 1.5, cd: 14, hit: 'hybrid', h: 50, w: 12, col: '#ff6a3d', pcol: '#ff3355', ds: 'นักล่ากรงเล็บเพลิง ข่วนลดฮีล 70% และทำให้อ่อนแอ ทุกการตีครั้งที่ 3 ยิงลูกศรเพลิงระเบิด' },
@@ -5064,7 +5081,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
     var used = (u.jdUsed = u.jdUsed || {}), left = ['zilla', 'chaos'].filter(function (k) { return !used[k]; });
     if (!left.length) return;
     var kd = left[Math.floor(Math.random() * left.length)]; used[kd] = 1;
-    jdDoor(u.side, u.x - dir * 95, u.y, dir, u, null, kd); u.cast = Math.max(u.cast || 0, 2.4); G.bannerT = 2.4; G.bannerTxt = 'จูดาสร่ายเวท เปิดประตูเรียกบอส!'; sfx('boss'); burst(u.x, u.y - 40, '#b06bff', 18, 150); }
+    jdDoor(u.side, u.x - dir * 95, u.y, dir, u, null, kd); u.cast = Math.max(u.cast || 0, 2.4); sfx('boss'); burst(u.x, u.y - 40, '#b06bff', 18, 150); }
   function jdHit(f, o) {
     var ty = f.boss ? 'true' : 'mag', amt = f.dmg, ob = !!(o.boss || (o.d && (o.d.xb || o.d.pt)));
     if (!f.boss && f.src) { if (ob) amt = f.src.atk * 10; else { amt = 1000000; ty = 'true'; } }   /* regular mobs take the real boss attack damage; bosses take 1000% of Judas' damage */
@@ -13677,7 +13694,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
       var u = rzReady(); if (!u) { rzTip('ต้องมีเรซ (Evo) อยู่ในสนาม'); return; }
       rzSel = false; closeBag();
       u.rzUlt = 5; u.rzUt = 0.4; u.rzUn = 0; G.rzCd = G.t + RZ.CD; G.rzSl = G.rzSl || [];
-      G.bannerT = 1.6; G.bannerTxt = 'ประตูเพลิงพันกรงเล็บ!'; sfx('boss');
+      sfx('boss');
     });
   };
   var bagTap0_283 = bagTap;
@@ -13859,7 +13876,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
       if ((u.vsF || 1) !== f) { u.asm = (u.asm || 1) / (u.vsF || 1) * f; u.vsF = f; }
       if (!u.evo) continue;
       u.vsMT = (u.vsMT || 0) + dt;
-      if (u.vsMT >= VS.MOON_EVERY) { u.vsMT = 0; u.vsMoon = G.t + VS.MOON_T; G.vsMoon = Math.max(G.vsMoon || 0, G.t + VS.MOON_T); G.bannerT = 2; G.bannerTxt = 'เวสเปอร์: จันทร์เลือดคว่ำ!'; sfx('boss'); }
+      if (u.vsMT >= VS.MOON_EVERY) { u.vsMT = 0; u.vsMoon = G.t + VS.MOON_T; G.vsMoon = Math.max(G.vsMoon || 0, G.t + VS.MOON_T); sfx('boss'); }
       if (u.vsMoon > G.t) vsFoes(u, function (o) {
         if (o.boss || o.leader || o.d.xb || o.d.pt || o.hp >= o.max * VS.EXEC) return;
         var nc = u.nocr; u.nocr = true; try { damage0_285(o, o.hp + 1, u, 'true'); } finally { u.nocr = nc; }
@@ -15057,7 +15074,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
             u.etEv = MEM.ET_TAP; var dir = u.side === 0 ? 1 : -1, len = (ENX - OURX) / 2, x0 = u.x, x1 = u.x + dir * len, lo2 = Math.min(x0, x1), hi2 = Math.max(x0, x1), list = [];
             memFoes(u, function (f) { if (f.x >= lo2 && f.x <= hi2) { f.stun = Math.max(f.stun || 0, f.boss || f.d.xb ? 1 : 2); list.push(f); } });
             (G.etTap = G.etTap || []).push({ x0: x0, x1: x1, y: u.y, t: 0, src: u, list: list, done: 0 });
-            G.bannerT = 1.4; G.bannerTxt = 'ผืนผ้าแห่งกาลเวลา!'; sfx('ice');
+            sfx('ice');
           }
         }
       }
@@ -16045,6 +16062,154 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
       }
     });
   };
+
+  /* ================= v316: path of boons — curses (bad buffs) can land on you after a pick ================= */
+  RG_IC.skull = '<path d="M24 6c-10 0-16 7-16 15 0 5 2 8 5 10v6h22v-6c3-2 5-5 5-10 0-8-6-15-16-15z" fill="#e9dfff" stroke="#3a1030" stroke-width="3"/><circle cx="18" cy="22" r="4" fill="#3a1030"/><circle cx="30" cy="22" r="4" fill="#3a1030"/><path d="M20 37v-5M24 37v-5M28 37v-5" stroke="#3a1030" stroke-width="2.5"/>';
+  var RG_CU = {
+    eatk: { n: 'ศัตรูดุร้าย', ds: 'ศัตรูดาเมจ +15%', emod: function (u, k) { u.atk *= Math.pow(1.15, k); if (u.atk0 !== undefined) u.atk0 = u.atk; } },
+    ehp: { n: 'ศัตรูหนังหนา', ds: 'ศัตรูเลือด +20%', emod: function (u, k) { var m = Math.pow(1.2, k); u.max = Math.round(u.max * m); u.hp = Math.round(u.hp * m); } },
+    espd: { n: 'ศัตรูคลั่ง', ds: 'ศัตรูเดินเร็ว +15%', emod: function (u, k) { u.spdm *= Math.pow(1.15, k); } },
+    ebase: { n: 'ป้อมเหล็ก', ds: 'ฐานศัตรูเลือด +25%' },
+    weak: { n: 'อ่อนล้า', ds: 'ฮีโร่เราเลือด −10%', ours: function (u, k) { var m = Math.pow(0.9, k), r = u.hp / u.max; u.max = Math.max(1, Math.round(u.max * m)); u.hp = u.max * r; } },
+    slow: { n: 'คำสั่งช้า', ds: 'คูลดาวน์การ์ดช้าลง 15%' },
+    mix: { n: 'ทัพทรยศ', ds: 'ศัตรูมีโอกาส 12% ปล่อยฮีโร่ในเกม (ทุกระดับความหายาก) มาสู้กับเรา' },
+    crack: { n: 'ฐานร้าว', ds: 'ฐานเราเสียเลือดทันที 15%', now: function () { G.hpOur = Math.max(1, G.hpOur - HP_OUR * 0.15); } }
+  };
+  var enemy0_316 = CMODE.rg.enemy;
+  CMODE.rg.enemy = function (d, o) {
+    if (enemy0_316) d = enemy0_316.apply(this, arguments) || d;
+    var k = rgCuN(o, 'mix'); if (!k || Math.random() >= Math.min(0.5, 0.12 * k)) return d;
+    var L = CH.filter(function (h) { return h && h.hp > 0 && !h.xb && !h.pt && !h.hide; });
+    var h = L[Math.floor(Math.random() * L.length)]; if (!h) return d;
+    o.mixN = (o.mixN || 0) + 1; if (o.mixN <= 3 || Math.random() < 0.15) { G.bannerT = 1.6; G.bannerTxt = 'ทัพทรยศ! ศัตรูปล่อย ' + h.n; }
+    return h;
+  };
+  function rgCuN(o, id) { return (o.cu && o.cu[id]) || 0; }
+  function rgCuCount(o) { var n = 0; for (var k in (o.cu || {})) n += o.cu[k]; return n; }
+  function rgCuChance(o) { return Math.min(0.45, 0.2 + Math.floor((o.w || 1) / 5) * 0.01); }
+  var emod0_316 = CMODE.rg.emod;
+  CMODE.rg.emod = function (u, o) { var r = emod0_316.apply(this, arguments); for (var id in (o.cu || {})) if (RG_CU[id].emod) RG_CU[id].emod(u, o.cu[id]); return r; };
+  var ours0_316 = CMODE.rg.ours;
+  CMODE.rg.ours = function (u) { var r = ours0_316.apply(this, arguments), o = G.cm; for (var id in (o.cu || {})) if (RG_CU[id].ours) RG_CU[id].ours(u, o.cu[id]); return r; };
+  var tick0_316 = CMODE.rg.tick;
+  CMODE.rg.tick = function (dt, o) {
+    var r = tick0_316.apply(this, arguments);
+    var k = rgCuN(o, 'slow'); if (k) for (var i = 0; i < G.cdLeft.length; i++) if (G.cdLeft[i] > 0) G.cdLeft[i] += dt * 0.15 * k / (1 + 0.15 * k);
+    if (rgCuN(o, 'ebase') && o.cuW !== o.w) { o.cuW = o.w; G.hpEnMax = Math.round(G.hpEnMax * Math.pow(1.25, rgCuN(o, 'ebase'))); G.hpEn = G.hpEnMax; }
+    return r;
+  };
+  function rgCurse(o) {
+    if (Math.random() >= rgCuChance(o)) return;
+    var ids = Object.keys(RG_CU), id = ids[Math.floor(Math.random() * ids.length)], C = RG_CU[id];
+    o.cu = o.cu || {}; o.cu[id] = (o.cu[id] || 0) + 1;
+    if (C.now) C.now(o);
+    if (id === 'ebase') { var f = G.hpEn / G.hpEnMax; G.hpEnMax = Math.round(G.hpEnMax * 1.25); G.hpEn = G.hpEnMax * f; o.cuW = o.w; }
+    for (var i = 0; i < G.units.length; i++) {
+      var u = G.units[i]; if (u.hp <= 0 || u.d.xb) continue;
+      if (u.side === 1 && C.emod) { var r0 = u.hp / u.max; C.emod(u, 1); u.hp = Math.min(u.max, u.hp); if (id === 'ehp') u.hp = u.max * r0; }
+      if (u.side === 0 && C.ours) C.ours(u, 1);
+    }
+    sfx('boss'); burst(G.units.length ? ENX - 40 : 400, 240, '#b03a6a', 26, 180);
+    o.cuMsg = 'คำสาป! ' + C.n + ' · ' + C.ds;
+  }
+  var rgPickClick0_316 = rgPickClick;
+  rgPickClick = function (e) {
+    var o = G && G.cm; if (!o || o.k !== 'rg') return;
+    var picked = !!e.target.closest('.rgc'); o.cuMsg = '';
+    var r = rgPickClick0_316.apply(this, arguments);
+    if (picked) { rgCurse(o); if (o.cuMsg) { G.bannerT = 3; G.bannerTxt = G.bannerTxt + ' · ' + o.cuMsg; } }
+    return r;
+  };
+  (function () { var p = $('rgPick'); if (p) { p.removeEventListener('click', rgPickClick0_316); p.addEventListener('click', rgPickClick); } })();
+  var rgPickShow0_316 = rgPickShow;
+  rgPickShow = function (o) {
+    var r = rgPickShow0_316.apply(this, arguments), p = $('rgPick');
+    if (p && !p._cu316) { p._cu316 = 1; p.removeEventListener('click', rgPickClick0_316); p.addEventListener('click', rgPickClick); }
+    var top = p && p.querySelector('.rgtop');
+    if (top) top.insertAdjacentHTML('beforeend', Object.keys(o.cu || {}).map(function (id) { return '<span class="pill rgcu" title="' + RG_CU[id].ds + '">☠ ' + RG_CU[id].n + (o.cu[id] > 1 ? ' ×' + o.cu[id] : '') + '</span>'; }).join(''));
+    var h = p && p.querySelector('h2 + p');
+    if (h) h.innerHTML = 'พรอยู่ถึงจบรอบ · เลือกพรเดิมซ้ำได้ (แรงขึ้น) · <span class="rgcuw">☠ หลังเลือกมีโอกาส ' + Math.round(rgCuChance(o) * 100) + '% โดนคำสาป (เศษความทรงจำตอนจบ +10% ต่อคำสาป)</span>';
+    return r;
+  };
+  var end0_316 = CMODE.rg.end;
+  CMODE.rg.end = function (r, o) {
+    var x = end0_316.apply(this, arguments), n = rgCuCount(o);
+    if (n) {
+      var w = o.w, mem = w * 3 + Math.floor(w / 5) * 5, extra = Math.round(mem * 0.1 * n);
+      RGS.mem += extra; rgSave();
+      $('resultReward').textContent += ' · โบนัสคำสาป ×' + n + ' +' + extra + ' เศษ';
+      $('resultDrop').textContent = 'คำสาปรอบนี้: ' + Object.keys(o.cu).map(function (id) { return RG_CU[id].n + (o.cu[id] > 1 ? ' ×' + o.cu[id] : ''); }).join(', ') + '\n' + $('resultDrop').textContent;
+      cmTiles([[rgIcon('skull'), '×' + n, 'คำสาป']]);
+      setTimeout(function () { Array.prototype.forEach.call(document.querySelectorAll('#rwTiles .rw'), function (e) { var sp = e.querySelector('span:last-child'), b = e.querySelector('b'); if (sp && b && sp.textContent === 'เศษความทรงจำ') b.textContent = '+' + (mem + extra); }); }, 0);
+    }
+    return x;
+  };
+
+  /* ================= v317: path of boons — faster auto-pick (0.6s) · after wave 500 close the pick screen and let auto pick silently · quieter banners ================= */
+  RG_AUTO_MS = 600;
+  var RG_HIDE_W = 500;
+  function rgHideOk(o) { return o && o.k === 'rg' && o.w > RG_HIDE_W; }
+  function rgHideBtn() {
+    var o = G && G.cm, b = $('rgShowPick');
+    var want = !!(o && o.k === 'rg' && o.pickHide && !G.over && mode === 'play');
+    if (!want) { if (b) b.hidden = true; return; }
+    if (!b) {
+      b = document.createElement('button'); b.type = 'button'; b.id = 'rgShowPick'; $('stage').appendChild(b);
+      b.addEventListener('click', function (e) { e.stopPropagation(); var q = G && G.cm; if (q) q.pickHide = false; rgHideBtn(); cbToast('หน้าเลือกพรจะกลับมาโชว์ตอนเลือกพรครั้งถัดไป'); });
+    }
+    var side = ['ซ้าย', 'กลาง', 'ขวา'][RGS.auto] || '-';
+    b.innerHTML = '<i></i>พรออโต้ · ' + side + '<small>แตะเพื่อกลับมาเลือกเอง</small>';
+    b.hidden = false;
+  }
+  function rgCloseRow(o) {
+    var p = $('rgPick'); if (!p || p.hidden || !rgHideOk(o)) return;
+    var old = p.querySelector('.rgclose'); if (old) old.remove();
+    var on = RGS.auto >= 0, side = ['ซ้าย', 'กลาง', 'ขวา'][RGS.auto];
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'rgclose' + (on ? '' : ' off');
+    b.innerHTML = '✕ ปิดหน้านี้<br><small>' + (on ? 'ออโต้เลือกการ์ด' + side + 'ให้เรื่อยๆ' : 'เปิด "เลือกอัตโนมัติ" ก่อน') + '</small>';
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (RGS.auto < 0) { cbToast('เลือกด้านการ์ดที่จะให้ออโต้เลือกก่อน (ปุ่มใต้การ์ด)'); return; }
+      o.pickHide = true; rgSilentPick(); rgHideBtn();
+    });
+    p.appendChild(b);
+  }
+  function rgSilentPick() {
+    var p = $('rgPick'); if (!p || p.hidden) return;
+    clearTimeout(rgAutoT);
+    var card = p.querySelector('.rgc[data-i="' + RGS.auto + '"]');
+    if (card) card.click();
+  }
+  var rgPickShow0_317 = rgPickShow;
+  rgPickShow = function (o) {
+    var r = rgPickShow0_317.apply(this, arguments);
+    if (o.pickHide && rgHideOk(o) && RGS.auto >= 0) { rgSilentPick(); rgHideBtn(); return r; }
+    if (o.pickHide && RGS.auto < 0) o.pickHide = false;
+    rgCloseRow(o); rgHideBtn();
+    return r;
+  };
+  /* the auto-side row re-renders on toggle — keep the close button label in sync */
+  var rgAutoRow0_317 = rgAutoRow;
+  rgAutoRow = function () { var r = rgAutoRow0_317.apply(this, arguments); var o = G && G.cm; if (o && o.k === 'rg') rgCloseRow(o); return r; };
+  var tick0_317 = CMODE.rg.tick;
+  CMODE.rg.tick = function (dt, o) {
+    var r = tick0_317.apply(this, arguments);
+    /* after wave 500: no wave-change / traitor banners */
+    if (o.w > RG_HIDE_W && G.bannerT > 0 && typeof G.bannerTxt === 'string' && (/^เวฟ \d+! ศัตรูแกร่งขึ้น/.test(G.bannerTxt) || /^ทัพทรยศ!/.test(G.bannerTxt) || (o.pickHide && /^ได้พร:/.test(G.bannerTxt) && G.bannerTxt.indexOf('คำสาป') < 0))) G.bannerT = 0;
+    var b = $('rgShowPick'); if (!!o.pickHide === !!(b && !b.hidden)) {} else rgHideBtn();
+    return r;
+  };
+  var end0_317 = CMODE.rg.end;
+  CMODE.rg.end = function () { var r = end0_317.apply(this, arguments); var b = $('rgShowPick'); if (b) b.hidden = true; return r; };
+  var showTitle0_317 = showTitle;
+  showTitle = function () { var b = $('rgShowPick'); if (b) b.hidden = true; return showTitle0_317.apply(this, arguments); };
+
+  /* ================= v318: awaken card no flash · raid sweep green · Nifl exchange gives 10 shards ================= */
+  SHARD_GAIN.evx = 10;
+  EV_SHOP.forEach(function (x) { if (x.id === 'nifl') x.ds = 'ครั้งแรกได้ตัว · ครั้งต่อไปเศษ ×10 (30 เศษ = Evo)'; });
+
+  /* ================= v319: map preview never stays dark — the swipe slide was frozen by cool-mode animation pausing ================= */
+  (function () { var c = $('mapPrev2'); if (c) c.addEventListener('animationend', function () { c.classList.remove('swl', 'swr'); }); })();
 
   /* v200 accuracy & evasion: everyone 100% acc / 10% eva; enemies +1% of each every 10 s; bosses never miss */
   var ACC0 = 1, EVA0 = 0.10;
@@ -17114,7 +17279,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   function v3Death(u) {
     var k = u.d.v3;
     if (k === 'boros' && u.lv >= 10 && !u.bEx && u.side === 0) {
-      u.hp = 1; u.inv = 9; u.bEx = 1; u.bst = { k: 'ex', t: 0 }; G.bannerT = 2; G.bannerTxt = 'LordAlien รวมพลังระเบิดตัวเอง!'; sfx('boss');
+      u.hp = 1; u.inv = 9; u.bEx = 1; u.bst = { k: 'ex', t: 0 }; sfx('boss');
       return true;
     }
     if (k === 'wukong' && wkDeath(u)) return true;
@@ -17950,7 +18115,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
     c2.hp = c2.max = Math.round(u.max * 0.5); c2.parm = (u.parm || 0) * 0.5; c2.marm = (u.marm || 0) * 0.5; c2.crl = u.crl; c2.asm = u.asm; c2.rng = u.rng;
     c2.wkUsed = true;
     for (var i = 0; i < 18; i++) G.parts.push({ x: c2.x + (Math.random() - 0.5) * 24, y: c2.y - Math.random() * 50, vx: (Math.random() - 0.5) * 60, vy: -40 - Math.random() * 60, g: 0, life: 0.6, col: i % 2 ? '#ffe9a0' : '#ffffff' });
-    sfx('heal'); G.bannerT = 1.6; G.bannerTxt = 'ซุนหงอคงแยกร่าง!';
+    sfx('heal');
   }
   function wkAttack(u, tgt, dir) {
     if (tgt === 'base') { hitBase(u.side, u.atk); u.wkA = 'thrust'; v3fx({ k: 'rod', x: u.x + dir * 8, y: u.y - u.d.h * 0.55, tx: u.side === 0 ? ENX : OURX, ty: u.y - 30, t: 0, dur: 0.32 }); return true; }
@@ -17986,7 +18151,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
     if (u.lv >= 10 && !u.wkUsed && !u.isClone) {
       u.wkUsed = true; u.hp = 1; u.inv = 9; u.stun = 0; u.kbT = 0;
       u.wk = { t: 0, x0: u.x, dir: u.side === 0 ? 1 : -1, rodH: 0, th: 0 };
-      G.bannerT = 2; G.bannerTxt = 'ซุนหงอคง: กระบองยืดเสียดฟ้า!'; sfx('jump');
+      sfx('jump');
       return true;
     }
     return false;
@@ -18253,7 +18418,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   }
   function posDeath(u) {
     posFx({ k: 'rain', mode: 'storm', side: u.side, src: u, t: POS.stormT, d: POS.stormT, acc: 0 });
-    if (u.side === 0) { G.bannerT = 2.4; G.bannerTxt = G.bannerPlain = 'โพไซดอนล้ม! ฝนตกฟ้าผ่าสตั้นศัตรู'; }
+    if (u.side === 0) { }
   }
   /* level 10: rides a giant wave from the base to the middle of the field; the wave shrinks away, hits everything for 500% and carries it along */
   function posTide(u) {
@@ -21977,6 +22142,21 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
 
   /* v202 update log: newest first; the button shows a dot until the newest entry has been opened */
   var ULOG = [
+    { v: 'v319', t: 'แก้รูปแมพหน้าหลักมืด', it: [
+      'แก้รูปตัวอย่างแมพที่หน้าหลักค้างมืดและเลื่อนไปทับปุ่มลูกศร หลังปัดเปลี่ยนแมพตอนเปิดโหมดลดกราฟิก/โหมดเย็น'] },
+    { v: 'v318', t: 'ปลุกพลังไม่แฟลช · ปุ่มกวาดสีเขียว · เศษนีฟล์ ×10', it: [
+      'หน้าปลุกพลัง: ตัวละครไม่สว่างจ้าขึ้นตอนกดปลุกพลังแล้ว (เด้งขึ้นอย่างเดียว)',
+      'ประตูอสูร: ปุ่ม "กวาด" เป็นสีเขียวเมื่อกดกวาดได้',
+      'อีเวนต์เทศกาลหิมะ: แลกนีฟล์ซ้ำได้เศษ ×10 จากเดิม ×4'] },
+    { v: 'v317', t: 'เส้นทางพร: ออโต้เร็วขึ้น · ปิดหน้าเลือกพรได้', it: [
+      'เลือกพรอัตโนมัติเร็วขึ้น รอแค่ 0.6 วิ (จากเดิม 1.5 วิ)',
+      'หลังเวฟ 500 มีปุ่ม "ปิดหน้านี้" บนหน้าเลือกพร · กดแล้วเกมจะเลือกพรให้เองตามด้านการ์ดที่ตั้งออโต้ไว้ โดยไม่หยุดเกม · แตะป้าย "พรออโต้" ด้านบนเพื่อกลับมาเลือกเอง',
+      'หลังเวฟ 500 เลิกแจ้งเตือนเปลี่ยนเวฟและทัพทรยศ',
+      'เอาแถบแจ้งเตือนสีแดงตอนฮีโร่ใช้สกิลออก (เวสเปอร์ จูดาส เรซ เอเธล LordAlien ซุนหงอคง โพไซดอน)'] },
+    { v: 'v316', t: 'เส้นทางพร: คำสาป', it: [
+      'หลังเลือกพรแต่ละครั้ง มีโอกาสโดนคำสาป 20% (เพิ่ม 1% ทุก 5 เวฟ สูงสุด 45%) · หน้าเลือกพรบอกโอกาสไว้',
+      'คำสาป 8 แบบ: ทัพทรยศ (ศัตรูมีโอกาส 12% ปล่อยฮีโร่ในเกมได้ทุกระดับความหายาก มาสู้กับเรา) · ศัตรูดาเมจ +15% · ศัตรูเลือด +20% · ศัตรูเดินเร็ว +15% · ฐานศัตรูเลือด +25% · ฮีโร่เราเลือด −10% · คูลดาวน์การ์ดช้าลง 15% · ฐานเราเสียเลือดทันที 15% (โดนซ้ำได้ แรงขึ้น)',
+      'คำสาปที่โดนโชว์เป็นป้ายแดง ☠ บนหน้าเลือกพร · ตอนจบรอบได้เศษความทรงจำเพิ่ม 10% ต่อคำสาป 1 อัน'] },
     { v: 'v315', t: 'รวมตัวซ้ำ: ลดตัวที่โชว์ตามจำนวน', it: [
       'เปิด "รวมตัวซ้ำ (ลดแล็ก)" แล้ว: กองตัวซ้ำไม่เกิน 100 ตัวโชว์ 5 ตัวเหมือนเดิม · เกิน 100 ตัวโชว์แค่ 2 ตัว · ถึง 300 ตัวโชว์แค่ 1 ตัว · ป้าย ×จำนวน ยังบอกจำนวนจริง และทุกตัวยังสู้ครบ'] },
     { v: 'v314', t: 'ปิด FX ได้ครบขึ้น', it: [
@@ -22121,7 +22301,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
       'ฮีโร่ใหม่ นีฟล์ (Nifl): ดาเมจเวท เดินพื้น ตีทุก 2 วิ เลือด 800 ดาเมจ 150 ตีติดแช่แข็งซ้อนได้ 90% ทุกการตีครั้งที่ 2 ปล่อยคลื่นดาบทะลุ 200%',
       'นีฟล์ Lv10: เยือกแข็ง 5 สแต็ก = เป็นน้ำแข็งทั้งตัว ตีแล้วคริ 100% แตกทำดาเมจจริง 200 (กันซ้ำ 6 วิ) และตีตัวที่ติดแช่แข็ง/เยือกแข็งแรงขึ้น 100%',
       'นีฟล์ Evo: พายุหิมะทั้งแมพทุก 10 วิ (5 วิ, ดาเมจจริง 300 + 200%) ออร่าดาเมจเวท 50%/วิ เพื่อนในวงดาเมจเวท +20% และลดดาเมจ/ความเร็วตีบอส 50%',
-      'แลกนีฟล์ได้ที่ร้านเกล็ดหิมะในอีเวนต์ 3,000 เกล็ด แลกได้ 10 ครั้ง (ครั้งแรกได้ตัวพร้อมฉากเปิดตัว ครั้งต่อไปได้เศษ ×4)',
+      'แลกนีฟล์ได้ที่ร้านเกล็ดหิมะในอีเวนต์ 3,000 เกล็ด แลกได้ 10 ครั้ง (ครั้งแรกได้ตัวพร้อมฉากเปิดตัว ครั้งต่อไปได้เศษ ×10 ตั้งแต่ v318)',
       'เมนู ☰ มีปุ่มใหม่ "คลังฮีโร่": หน้าของฮีโร่ทุกตัว มีภาพใหญ่ ค่าสถานะ วิธีหา สนามทดลองดูการโจมตีจริง (Lv1 / Lv10 / Evo) และความสามารถทุกขั้น ปัดหรือกดลูกศรเพื่อเปลี่ยนตัว'] },
     { v: 'v274', t: 'ฐานโดนสกิลบอสล่าอสูรเบาลง', it: [
       'ประตูอสูร: ถ้ามีฮีโร่ฝั่งเราอยู่ในสนามอย่างน้อย 1 ตัว สกิลของบอสที่ยิงใส่ฐาน (ฟาดข้ามแมพ/ลำแสง) ทำดาเมจใส่ฐานแค่ 20% (ลดลง 80%) และมีโล่สีฟ้าขึ้นที่ฐาน',
