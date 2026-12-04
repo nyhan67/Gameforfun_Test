@@ -984,7 +984,7 @@ body[data-orient="land"] #hInfo .hi-main, #hInfo:not([hidden]) .hi-main { flex: 
 .uppick .btn { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 1.1rem; }
 .uppick .btn small { font-size: .72rem; font-weight: 500; opacity: .85; }
 
-/* v310 */
+/* v312 */
 #sgZoom { position: absolute; left: calc(6.4 * var(--u) + 3 * max(34px, calc(6 * var(--u)))); top: calc(2.4 * var(--u)); width: max(34px, calc(5.2 * var(--u))); height: max(34px, calc(5.2 * var(--u))); padding: calc(.8 * var(--u)); border-radius: 50%; border: calc(.25 * var(--u)) solid #d8c48a; background: linear-gradient(#2a323c, #12191f); color: #ffe3a3; display: grid; place-items: center; cursor: pointer; box-shadow: 0 3px 8px rgba(0, 0, 0, .45); z-index: 3; }
 #sgZoom svg { width: 100%; height: 100%; }
 #sgZoom[hidden] { display: none; }
@@ -2265,7 +2265,7 @@ body.eco #cmBg *, body.eco #cmBg::after { animation: none !important; }
 #cmCf img { width: calc(2 * var(--u)); height: calc(2 * var(--u)); vertical-align: middle; }
 #cmCf .icg, #cmCf .icc, #cmCf i { vertical-align: middle; }
 #cmUI.cm-tw .twc, #cmUI.cm-tw .twm { background: rgba(10,6,16,.42); }
-/* v310 */
+/* v312 */
 #rdHpInfo { margin: 4px 0 0; font-size: max(11px, calc(1.35 * var(--u))); color: #e8dfc6; text-shadow: 0 1px 3px #000; }
 #rdHpInfo b { color: #ffd36b; }
 #rdHpInfo .enr { color: #ff8a7a; font-weight: 700; }
@@ -3026,6 +3026,33 @@ body.lgOn #cmUI .msr { animation: none; }
 #rpUI .rpseg button.rpxm.on { border-color: #ffd257; color: #ffd257; }
 #rpUI .rpseg button:disabled { opacity: .4; cursor: default; }
 #rpUI .rpxmn { margin: 0; font-size: 13px; color: #9fe0ff; }
+/* ================= v311: team slots, team grid ================= */
+#hxScreen .hxslot .ev { top: auto; bottom: 10%; right: 5%; z-index: 2; text-shadow: 0 1px 2px #000; }
+#hxScreen .hxslot .spw { z-index: 2; max-width: 62%; }
+#hxScreen .hxtsheet .hxtsm { margin: 0 0 calc(.3 * var(--u)); color: #ffd36a; font-size: max(10px, calc(1.1 * var(--u))); }
+#hxScreen .hxdrawer .hxfl .hxgrb { color: #ffd36a; border-color: #c9962f !important; background: rgba(0,0,0,.35); }
+#hxNewUi { border-color: #c9962f; color: #ffd257; }
+/* ================= v312: currency colours + snow in the home buttons ================= */
+#hxScreen .hxchip.ccoin { color: #ffd257; border-color: rgba(255,210,87,.45); background: rgba(60,44,10,.55); }
+#hxScreen .hxchip.ccoin i { font-style: normal; color: #ffc21a; text-shadow: 0 0 4px rgba(255,190,40,.6); }
+#hxScreen .hxchip.cgem { color: #7fd6ff; border-color: rgba(127,214,255,.45); background: rgba(10,40,60,.55); }
+#hxScreen .hxchip.cgem i { font-style: normal; color: #4fc3ff; text-shadow: 0 0 4px rgba(80,190,255,.6); }
+#title #lbNav .btn .ib .ibsnow { display: none; }
+body.navSnow #title #lbNav .btn .ib .ibsnow {
+  display: block; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 0; opacity: .9;
+  background-image:
+    radial-gradient(circle, #fff 0 1.4px, transparent 2px),
+    radial-gradient(circle, rgba(255,255,255,.85) 0 1px, transparent 1.6px),
+    radial-gradient(circle, #fff 0 1.8px, transparent 2.4px),
+    radial-gradient(circle, rgba(255,255,255,.7) 0 1px, transparent 1.5px);
+  background-size: 23px 29px, 17px 21px, 31px 37px, 13px 19px;
+  background-position: 3px 0, 11px 5px, 18px 12px, 6px 9px;
+  animation: ibSnowFall 6s linear infinite, ibSnowSway 3s ease-in-out infinite alternate;
+}
+#title #lbNav .btn .ib > svg, #title #lbNav .btn .ib > img { position: relative; z-index: 1; }
+@keyframes ibSnowFall { to { background-position: 3px 87px, 11px 68px, 18px 123px, 6px 66px; } }
+@keyframes ibSnowSway { from { transform: translateX(-2px); } to { transform: translateX(2px); } }
+@media (prefers-reduced-motion: reduce) { body.navSnow #title #lbNav .btn .ib .ibsnow { animation: none; } }
 </style>
 
 <div class="wrap">
@@ -3996,13 +4023,13 @@ window.__runGame = function () {
     { id: 'aron', n: 'อารอน', price: 300, gem: true, cost: 1600, hp: 600, atk: 60, range: 50, spd: 60, as: 2, cd: 16, hit: 'ground', aron: true, armP: 200, armM: 150, h: 70, w: 30, col: '#8a1c1c', pcol: '#ff7a2a', ds: 'อัศวินขี่ม้าเปลวไฟ ธาตุไฟ+มืด ตีวนเป็นวงกว้าง 3 แบบ: ① ฟันกว้าง ② ม้ากระโดดแทงดาบลงพื้น ดาเมจ 200% ติดไฟ ③ เหวี่ยงรอบตัวเป็นวงไฟ ดาเมจจริง คริ 100% ตีได้ทั้งพื้นและอากาศ ศัตรูอ่อนแอ เกราะกาย/เวท +100 ฆ่าศัตรูได้ = เร็วขึ้น 10% นาน 5 วิ (ซ้อนสูงสุด 100%)' },
     { id: 'heli', n: 'เฮลิคอปเตอร์', price: 500, cost: 500, hp: 300, atk: 32, range: 140, spd: 60, as: 0.7, cd: 10, hit: 'hybrid', fly: true, h: 40, w: 26, col: '#5a6b4a', pcol: '#ffd24a', ds: 'เครื่องบินเฮลิคอปเตอร์ติดปืนกล บินได้ ยิงกายภาพเร็วใส่ได้ทั้งพื้นและอากาศ' },
     { id: 'judas', n: 'จูดาส', sec: true, gonly: true, pg: true, mag: true, fly: true, jd: true, cost: 1200, hp: 600, atk: 100, range: 190, spd: 44, as: 2.2, cd: 18, hit: 'hybrid', h: 70, w: 22, col: '#a9cdf5', pcol: '#b06bff', ds: 'ปีศาจปีกค้างคาวสีน้ำเงิน ธาตุมืด บินลอยได้ (ปีกขยับตอนเคลื่อนที่) ตีเป็นดาเมจเวท ตีได้ทั้งพื้นและอากาศ สลับ 2 แบบ: ① ปล่อยคลื่นพลังลำแสงเป็นเส้นตรงทะลุศัตรู ตัวแรกที่โดนติดคริ 100% ② วงเวทสีม่วงผุดใต้ศัตรูพร้อมเอฟเฟกต์พุ่งขึ้นฟ้า ดาเมจวงกว้าง 200% · Lv 10: ได้ประตูนรกฟรี 1 อัน (ในกระเป๋า) วางแล้วเรียกศัตรูทุกตัวที่จูดาสเคยฆ่ามาเป็นพวกเรา · Evo: ทุก 30 วิที่อยู่ในสนาม เปิดประตูใหญ่เรียกบอส EXTREME (สุ่ม) มาโจมตีพิเศษ · ได้จาก Portal เท่านั้น' },
-    /* v310 */
+    /* v312 */
     { id: 'alien', v3: 'alien', o2ok: true, n: 'เอเลี่ยน', cost: 600, hp: 260, atk: 45, range: 125, spd: 40, as: 1.3, cd: 9, hit: 'hybrid', mag: true, h: 40, w: 11, col: '#79d94f', pcol: '#9dff6a', ds: 'มนุษย์ต่างดาวสีเขียวถือปืนเลเซอร์ ยิงดาเมจเวทได้ทั้งพื้นและอากาศ หายใจในอวกาศได้ (ไม่ขาดออกซิเจน)' },
     { id: 'ufo', v3: 'ufo', o2ok: true, n: 'ยูเอฟโอ', price: 800, cost: 500, hp: 380, atk: 40, range: 120, spd: 46, as: 1.2, cd: 11, hit: 'hybrid', fly: true, h: 30, w: 26, col: '#9aa7b8', pcol: '#7dffcf', ds: 'จานบินติดปืน บินได้ ยิงกายภาพได้ทั้งพื้นและอากาศ ยิงลำแสงลงพื้นใต้ยาน ศัตรูที่อยู่ในแสงโดนดาเมจต่อเนื่อง หายใจในอวกาศได้' },
     { id: 'zata', v3: 'zata', sp2: true, gonly: true, n: 'ซาร', cost: 1100, hp: 520, atk: 110, range: 170, spd: 42, as: 1.6, cd: 4, hit: 'hybrid', mag: true, h: 56, w: 13, col: '#3ab8ff', pcol: '#8fe6ff', ds: 'นักเวทปีกขนนกแห่งสายลม ธาตุลม ดาเมจเวท ตีได้ทั้งพื้นและอากาศ ปาขนนกพลังเวทสีฟ้าใส่ศัตรู' },
     { id: 'teo', v3: 'teo', sp2: true, gonly: true, n: 'แทโอ', cost: 1500, hp: 700, atk: 130, cr: 0.15, range: 40, spd: 50, as: 1.5, cd: 16, hit: 'hybrid', h: 58, w: 13, col: '#2a2d34', pcol: '#bfe0ff', ds: 'นักดาบผมขาวผ้าคาดหัวแดง ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ฟันพระจันทร์ได้เมื่อแมพมืด' },
     { id: 'boros', v3: 'boros', o2ok: true, sp2: true, gonly: true, n: 'LordAlien', cost: 1800, hp: 800, atk: 140, cr: 0.25, range: 35, spd: 46, as: 1.5, cd: 20, hit: 'ground', mag: true, h: 64, w: 15, col: '#3d2b66', pcol: '#ff6ae0', ds: 'นักสู้เกราะดาราสีขาวตัดชมพู ดาเมจเวท ตีเฉพาะพื้น เตะใส่ศัตรู ยิงลำแสงยักษ์ใส่ตัวที่ตีมาจากไกล หายใจในอวกาศได้' },
-    /* v310 */
+    /* v312 */
     { id: 'wukong', v3: 'wukong', sec: true, gonly: true, s2: true, n: 'ซุนหงอคง', cost: 1800, hp: 1000, atk: 150, range: 170, spd: 48, as: 1.4, cd: 22, hit: 'hybrid', h: 58, w: 13, col: '#c98a3e', pcol: '#ffcf4a', ds: 'ราชาวานรถือกระบองวิเศษ สวมมงคลทองบนหัว ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ระยะใกล้ฟาดกระบอง ระยะไกลยืดกระบองแทงทะลุทั้งแนว' },
     { id: 'nifl', evx: true, gonly: true, nifl: true, mag: true, n: 'นีฟล์', cost: 1600, hp: 800, atk: 150, range: 40, spd: 44, as: 2, cd: 18, hit: 'hybrid', h: 50, w: 12, col: '#bfe9ff', pcol: '#dff8ff', ds: 'นักดาบผนึกหิมะ ตีติดแช่แข็ง ทุกครั้งที่ 2 ปล่อยคลื่นดาบทะลุ' },
     { id: 'rhaze', sp2: true, gonly: true, rhaze: true, n: 'เรซ', cost: 1300, hp: 600, atk: 80, range: 140, spd: 48, as: 1.5, cd: 14, hit: 'hybrid', h: 50, w: 12, col: '#ff6a3d', pcol: '#ff3355', ds: 'นักล่ากรงเล็บเพลิง ข่วนลดฮีล 70% และทำให้อ่อนแอ ทุกการตีครั้งที่ 3 ยิงลูกศรเพลิงระเบิด' },
@@ -15898,6 +15925,70 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   var rpLaunch0_310 = rpLaunch;
   rpLaunch = function () { if (RP.sel && RP.sel.m === 'evs' && !evOn()) { rpEnd('เทศกาลหิมะจบแล้ว · หยุดเล่นซ้ำ (ชนะไป ' + RP.runs + ' รอบ)'); return; } return rpLaunch0_310(); };
 
+  /* ================= v311: team screen — power chip and evo star apart, grid view, and an option to use the old layout ================= */
+  try { HX.old = store.getItem('rl-hxold') === '1'; } catch (e) { HX.old = false; }
+  function hxOldSave() { try { store.setItem('rl-hxold', HX.old ? '1' : '0'); } catch (e) {} }
+  /* grid view in the team tab: the same sheet as the hero tab, picking puts the hero into the team */
+  var hxTeamView0_311 = hxTeamView;
+  hxTeamView = function () {
+    var h = hxTeamView0_311.apply(this, arguments);
+    h = h.replace('<div class="hxdrawer"><div class="hxfl">', '<div class="hxdrawer"><div class="hxfl"><button type="button" class="hxchip hxgrb" data-grid="1">▦ ตาราง</button>');
+    if (HX.grid) {
+      var L = hxList().filter(function (i) { return isOwned(i); });
+      h += '<div class="hxsheetbg" data-grid="0"></div><div class="hxsheet hxtsheet"><div class="hxsh"><b>เลือกฮีโร่ใส่ทีม · ' + deckCount() + '/' + DECK_SIZE + '</b><div class="hxfl">' + hxFilters(3) + '</div><button type="button" class="hxob" data-grid="0">ปิด ✕</button></div>' +
+        '<p class="hxtsm">' + hxEsc(HX.msg || (HX.slot >= 0 ? 'แตะฮีโร่เพื่อใส่ช่อง ' + (HX.slot + 1) : 'แตะฮีโร่เพื่อใส่ / เอาออกจากทีม')) + '</p>' +
+        '<div class="hxgrid">' + L.map(function (x) { return hxTile(x); }).join('') + '</div></div>';
+    }
+    return h;
+  };
+  /* the old layout */
+  var hxHead0_311 = hxHead;
+  hxHead = function () {
+    var h = hxHead0_311.apply(this, arguments);
+    if (HX.tab === 'team') h = h.replace('<span class="hxsp"></span>', '<button type="button" class="hxob hxoldb" data-oldui="1">▤ แบบเก่า</button><span class="hxsp"></span>');
+    return h;
+  };
+  $('hxBox').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-oldui]'); if (!b) return;
+    e.stopPropagation(); HX.old = true; hxOldSave(); HX.grid = false; sfx('click'); showHero(); cbToast('ใช้หน้าจัดทีมแบบเก่า · กด "✦ แบบใหม่" เพื่อกลับ');
+  }, true);
+  var hxShow0_311 = hxShow;
+  hxShow = function () {
+    if (HX.old && !TR.on) { $('hxScreen').hidden = true; $('hInfo').hidden = true; $('heroScreen').hidden = false; mode = 'hero'; hxNewBtn(); return; }
+    return hxShow0_311.apply(this, arguments);
+  };
+  function hxNewBtn() {
+    var A = document.querySelector('#heroScreen .hero-actions'); if (!A || $('hxNewUi')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.id = 'hxNewUi'; b.className = 'btn'; b.textContent = '✦ แบบใหม่';
+    b.addEventListener('click', function () { HX.old = false; hxOldSave(); sfx('click'); hxShow(); });
+    A.insertBefore(b, A.firstChild);
+  }
+  (function () { var t = $('heroScreen'); if (t && HX.old) hxNewBtn(); })();
+
+  /* ================= v312: gold coins / blue gems in the hero screen, snow falling inside the home buttons ================= */
+  var hxHead0_312 = hxHead;
+  hxHead = function () {
+    return hxHead0_312.apply(this, arguments)
+      .replace('<span class="hxchip cur">● ', '<span class="hxchip cur ccoin"><i>●</i> ')
+      .replace('<span class="hxchip cur">◆ ', '<span class="hxchip cur cgem"><i>◆</i> ');
+  };
+  function navSnow() {
+    var on = fxOn && !(typeof LG !== 'undefined' && LG.on);
+    document.body.classList.toggle('navSnow', on);
+    if (!on) return;
+    Array.prototype.forEach.call(document.querySelectorAll('#lbNav .btn .ib'), function (b, k) {
+      if (b.querySelector('.ibsnow')) return;
+      var s = document.createElement('span'); s.className = 'ibsnow'; s.setAttribute('aria-hidden', 'true'); s.style.animationDelay = (-k * 1.7) + 's, ' + (-k * 0.9) + 's';
+      b.insertBefore(s, b.firstChild);
+    });
+  }
+  var updFx0_312 = updFx;
+  updFx = function () { var r = updFx0_312.apply(this, arguments); try { navSnow(); } catch (e) {} return r; };
+  var showTitle0_312 = showTitle;
+  showTitle = function () { var r = showTitle0_312.apply(this, arguments); try { navSnow(); } catch (e) {} return r; };
+  setInterval(function () { try { var t = $('title'); if (t && !t.hidden) navSnow(); } catch (e) {} }, 1500);
+  navSnow();
+
   /* v200 accuracy & evasion: everyone 100% acc / 10% eva; enemies +1% of each every 10 s; bosses never miss */
   var ACC0 = 1, EVA0 = 0.10;
   function isBossU(u) { return !!(u && (u.boss || (u.d && (u.d.xb || u.d.pt || u.d.boss)))); }
@@ -21829,6 +21920,13 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
 
   /* v202 update log: newest first; the button shows a dot until the newest entry has been opened */
   var ULOG = [
+    { v: 'v312', t: 'สีเงิน/เพชร · หิมะในปุ่มหน้าหลัก', it: [
+      'หน้าฮีโร่และจัดทีม: เหรียญเป็นสีทอง เพชรเป็นสีฟ้า',
+      'ปุ่มหน้าหลัก (ฮีโร่ · อัปเกรด · กระเป๋า · กาชา · ร้านค้า · ท้าทาย) มีหิมะตกอยู่ข้างในเมื่อเปิดเอฟเฟกต์ (FX) และไม่ได้เปิดโหมดลดกราฟิก'] },
+    { v: 'v311', t: 'หน้าจัดทีม: ตาราง · แบบเก่า · ค่าพลังไม่ทับดาว', it: [
+      'ช่องในทีม: ดาว Evo ★ ย้ายไปมุมขวาล่าง ค่าพลัง ⚡ อยู่มุมขวาบน ไม่ทับกันแล้ว',
+      'หน้าจัดทีมมีปุ่ม "▦ ตาราง" ดูฮีโร่ที่มีทั้งหมดเป็นตาราง แตะเพื่อใส่ / เอาออกจากทีม (แตะช่องทีมก่อนแล้วแตะฮีโร่ = ใส่ช่องนั้น)',
+      'ปุ่ม "▤ แบบเก่า" ในหน้าจัดทีม สลับไปใช้หน้าเลือกฮีโร่แบบเดิม · หน้าแบบเก่ามีปุ่ม "✦ แบบใหม่" กลับมา · เกมจำแบบที่เลือกไว้'] },
     { v: 'v310', t: 'ตั๋วบันทึกการเล่น: ด่านอีเวนต์คริสต์มาส', it: [
       'ตั๋วบันทึกการเล่นเลือกโหมด "🎄 อีเวนต์คริสต์มาส" ได้แล้ว · เลือกด่าน ทุ่งน้ำแข็ง (ง่าย) · ป่าสนหิมะ (กลาง) · ถ้ำคริสตัล (ยาก)',
       'เล่นซ้ำแล้วได้เกล็ดหิมะทุกตาที่ชนะเหมือนเล่นเอง (รวมโบนัสฮีโร่ธาตุน้ำ) · ถ้าเทศกาลจบระหว่างเล่นซ้ำจะหยุดเอง'] },
