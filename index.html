@@ -984,7 +984,7 @@ body[data-orient="land"] #hInfo .hi-main, #hInfo:not([hidden]) .hi-main { flex: 
 .uppick .btn { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 1.1rem; }
 .uppick .btn small { font-size: .72rem; font-weight: 500; opacity: .85; }
 
-/* v319 */
+/* v320 */
 #sgZoom { position: absolute; left: calc(6.4 * var(--u) + 3 * max(34px, calc(6 * var(--u)))); top: calc(2.4 * var(--u)); width: max(34px, calc(5.2 * var(--u))); height: max(34px, calc(5.2 * var(--u))); padding: calc(.8 * var(--u)); border-radius: 50%; border: calc(.25 * var(--u)) solid #d8c48a; background: linear-gradient(#2a323c, #12191f); color: #ffe3a3; display: grid; place-items: center; cursor: pointer; box-shadow: 0 3px 8px rgba(0, 0, 0, .45); z-index: 3; }
 #sgZoom svg { width: 100%; height: 100%; }
 #sgZoom[hidden] { display: none; }
@@ -2265,7 +2265,7 @@ body.eco #cmBg *, body.eco #cmBg::after { animation: none !important; }
 #cmCf img { width: calc(2 * var(--u)); height: calc(2 * var(--u)); vertical-align: middle; }
 #cmCf .icg, #cmCf .icc, #cmCf i { vertical-align: middle; }
 #cmUI.cm-tw .twc, #cmUI.cm-tw .twm { background: rgba(10,6,16,.42); }
-/* v319 */
+/* v320 */
 #rdHpInfo { margin: 4px 0 0; font-size: max(11px, calc(1.35 * var(--u))); color: #e8dfc6; text-shadow: 0 1px 3px #000; }
 #rdHpInfo b { color: #ffd36b; }
 #rdHpInfo .enr { color: #ff8a7a; font-weight: 700; }
@@ -3070,6 +3070,10 @@ body.navSnow #title #lbNav .btn .ib .ibsnow {
 #rdUI .rdbtns #rdSweep:not(:disabled) { background: linear-gradient(#7ef0a2, #2fb760); color: #06301a; box-shadow: 0 3px 0 #1d7a3e, 0 0 14px rgba(70,230,130,.35); }
 /* ================= v319: map preview ================= */
 body.lgOn #title #mapPrev2, body.lgIdle #title #mapPrev2 { animation: none !important; transform: none !important; opacity: 1 !important; }
+/* ================= v320: curse cards ================= */
+#rgPick .rgc.rx { background: linear-gradient(#5a1230, #1e0610); border-color: #d0457a; box-shadow: 0 0 26px rgba(208,69,122,.5); }
+#rgPick .rgc.rx .rgr { color: #fff; }
+#rgPick .rgc.rx b { color: #ffc2d6; }
 </style>
 
 <div class="wrap">
@@ -4040,13 +4044,13 @@ window.__runGame = function () {
     { id: 'aron', n: 'อารอน', price: 300, gem: true, cost: 1600, hp: 600, atk: 60, range: 50, spd: 60, as: 2, cd: 16, hit: 'ground', aron: true, armP: 200, armM: 150, h: 70, w: 30, col: '#8a1c1c', pcol: '#ff7a2a', ds: 'อัศวินขี่ม้าเปลวไฟ ธาตุไฟ+มืด ตีวนเป็นวงกว้าง 3 แบบ: ① ฟันกว้าง ② ม้ากระโดดแทงดาบลงพื้น ดาเมจ 200% ติดไฟ ③ เหวี่ยงรอบตัวเป็นวงไฟ ดาเมจจริง คริ 100% ตีได้ทั้งพื้นและอากาศ ศัตรูอ่อนแอ เกราะกาย/เวท +100 ฆ่าศัตรูได้ = เร็วขึ้น 10% นาน 5 วิ (ซ้อนสูงสุด 100%)' },
     { id: 'heli', n: 'เฮลิคอปเตอร์', price: 500, cost: 500, hp: 300, atk: 32, range: 140, spd: 60, as: 0.7, cd: 10, hit: 'hybrid', fly: true, h: 40, w: 26, col: '#5a6b4a', pcol: '#ffd24a', ds: 'เครื่องบินเฮลิคอปเตอร์ติดปืนกล บินได้ ยิงกายภาพเร็วใส่ได้ทั้งพื้นและอากาศ' },
     { id: 'judas', n: 'จูดาส', sec: true, gonly: true, pg: true, mag: true, fly: true, jd: true, cost: 1200, hp: 600, atk: 100, range: 190, spd: 44, as: 2.2, cd: 18, hit: 'hybrid', h: 70, w: 22, col: '#a9cdf5', pcol: '#b06bff', ds: 'ปีศาจปีกค้างคาวสีน้ำเงิน ธาตุมืด บินลอยได้ (ปีกขยับตอนเคลื่อนที่) ตีเป็นดาเมจเวท ตีได้ทั้งพื้นและอากาศ สลับ 2 แบบ: ① ปล่อยคลื่นพลังลำแสงเป็นเส้นตรงทะลุศัตรู ตัวแรกที่โดนติดคริ 100% ② วงเวทสีม่วงผุดใต้ศัตรูพร้อมเอฟเฟกต์พุ่งขึ้นฟ้า ดาเมจวงกว้าง 200% · Lv 10: ได้ประตูนรกฟรี 1 อัน (ในกระเป๋า) วางแล้วเรียกศัตรูทุกตัวที่จูดาสเคยฆ่ามาเป็นพวกเรา · Evo: ทุก 30 วิที่อยู่ในสนาม เปิดประตูใหญ่เรียกบอส EXTREME (สุ่ม) มาโจมตีพิเศษ · ได้จาก Portal เท่านั้น' },
-    /* v319 */
+    /* v320 */
     { id: 'alien', v3: 'alien', o2ok: true, n: 'เอเลี่ยน', cost: 600, hp: 260, atk: 45, range: 125, spd: 40, as: 1.3, cd: 9, hit: 'hybrid', mag: true, h: 40, w: 11, col: '#79d94f', pcol: '#9dff6a', ds: 'มนุษย์ต่างดาวสีเขียวถือปืนเลเซอร์ ยิงดาเมจเวทได้ทั้งพื้นและอากาศ หายใจในอวกาศได้ (ไม่ขาดออกซิเจน)' },
     { id: 'ufo', v3: 'ufo', o2ok: true, n: 'ยูเอฟโอ', price: 800, cost: 500, hp: 380, atk: 40, range: 120, spd: 46, as: 1.2, cd: 11, hit: 'hybrid', fly: true, h: 30, w: 26, col: '#9aa7b8', pcol: '#7dffcf', ds: 'จานบินติดปืน บินได้ ยิงกายภาพได้ทั้งพื้นและอากาศ ยิงลำแสงลงพื้นใต้ยาน ศัตรูที่อยู่ในแสงโดนดาเมจต่อเนื่อง หายใจในอวกาศได้' },
     { id: 'zata', v3: 'zata', sp2: true, gonly: true, n: 'ซาร', cost: 1100, hp: 520, atk: 110, range: 170, spd: 42, as: 1.6, cd: 4, hit: 'hybrid', mag: true, h: 56, w: 13, col: '#3ab8ff', pcol: '#8fe6ff', ds: 'นักเวทปีกขนนกแห่งสายลม ธาตุลม ดาเมจเวท ตีได้ทั้งพื้นและอากาศ ปาขนนกพลังเวทสีฟ้าใส่ศัตรู' },
     { id: 'teo', v3: 'teo', sp2: true, gonly: true, n: 'แทโอ', cost: 1500, hp: 700, atk: 130, cr: 0.15, range: 40, spd: 50, as: 1.5, cd: 16, hit: 'hybrid', h: 58, w: 13, col: '#2a2d34', pcol: '#bfe0ff', ds: 'นักดาบผมขาวผ้าคาดหัวแดง ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ฟันพระจันทร์ได้เมื่อแมพมืด' },
     { id: 'boros', v3: 'boros', o2ok: true, sp2: true, gonly: true, n: 'LordAlien', cost: 1800, hp: 800, atk: 140, cr: 0.25, range: 35, spd: 46, as: 1.5, cd: 20, hit: 'ground', mag: true, h: 64, w: 15, col: '#3d2b66', pcol: '#ff6ae0', ds: 'นักสู้เกราะดาราสีขาวตัดชมพู ดาเมจเวท ตีเฉพาะพื้น เตะใส่ศัตรู ยิงลำแสงยักษ์ใส่ตัวที่ตีมาจากไกล หายใจในอวกาศได้' },
-    /* v319 */
+    /* v320 */
     { id: 'wukong', v3: 'wukong', sec: true, gonly: true, s2: true, n: 'ซุนหงอคง', cost: 1800, hp: 1000, atk: 150, range: 170, spd: 48, as: 1.4, cd: 22, hit: 'hybrid', h: 58, w: 13, col: '#c98a3e', pcol: '#ffcf4a', ds: 'ราชาวานรถือกระบองวิเศษ สวมมงคลทองบนหัว ดาเมจกายภาพ ตีได้ทั้งพื้นและอากาศ ระยะใกล้ฟาดกระบอง ระยะไกลยืดกระบองแทงทะลุทั้งแนว' },
     { id: 'nifl', evx: true, gonly: true, nifl: true, mag: true, n: 'นีฟล์', cost: 1600, hp: 800, atk: 150, range: 40, spd: 44, as: 2, cd: 18, hit: 'hybrid', h: 50, w: 12, col: '#bfe9ff', pcol: '#dff8ff', ds: 'นักดาบผนึกหิมะ ตีติดแช่แข็ง ทุกครั้งที่ 2 ปล่อยคลื่นดาบทะลุ' },
     { id: 'rhaze', sp2: true, gonly: true, rhaze: true, n: 'เรซ', cost: 1300, hp: 600, atk: 80, range: 140, spd: 48, as: 1.5, cd: 14, hit: 'hybrid', h: 50, w: 12, col: '#ff6a3d', pcol: '#ff3355', ds: 'นักล่ากรงเล็บเพลิง ข่วนลดฮีล 70% และทำให้อ่อนแอ ทุกการตีครั้งที่ 3 ยิงลูกศรเพลิงระเบิด' },
@@ -16211,6 +16215,57 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
   /* ================= v319: map preview never stays dark — the swipe slide was frozen by cool-mode animation pausing ================= */
   (function () { var c = $('mapPrev2'); if (c) c.addEventListener('animationend', function () { c.classList.remove('swl', 'swr'); }); })();
 
+  /* ================= v320: path of boons — curses come as cards mixed into the pick (no more surprise curse after a pick) ================= */
+  RG_RC.x = ['คำสาป', '#d0457a'];
+  function rgCuApply(o, id) {
+    var C = RG_CU[id];
+    o.cu = o.cu || {}; o.cu[id] = (o.cu[id] || 0) + 1;
+    if (C.now) C.now(o);
+    if (id === 'ebase') { var f = G.hpEn / G.hpEnMax; G.hpEnMax = Math.round(G.hpEnMax * 1.25); G.hpEn = G.hpEnMax * f; o.cuW = o.w; }
+    for (var i = 0; i < G.units.length; i++) {
+      var u = G.units[i]; if (u.hp <= 0 || u.d.xb) continue;
+      if (u.side === 1 && C.emod) { var r0 = u.hp / u.max; C.emod(u, 1); u.hp = Math.min(u.max, u.hp); if (id === 'ehp') u.hp = u.max * r0; }
+      if (u.side === 0 && C.ours) C.ours(u, 1);
+    }
+  }
+  function rgGiveBoon(o, id) {
+    var B = RG_BL[id]; o.bl[id] = (o.bl[id] || 0) + 1;
+    if (B.now) B.now(o);
+    if (B.ours) for (var i = 0; i < G.units.length; i++) { var u = G.units[i]; if (u.side === 0 && u.hp > 0 && !u.d.xb) { var r0 = u.hp / u.max, a0 = u.atk, m0 = u.max; B.ours(u, 1); if (u.max !== m0) u.hp = u.max * r0; if (u.atk0 !== undefined && u.atk !== a0) u.atk0 = u.atk; } }
+  }
+  function rgIsCu(id) { return typeof id === 'string' && id.indexOf('cu_') === 0; }
+  Object.keys(RG_CU).forEach(function (cid) {
+    var C = RG_CU[cid];
+    RG_BL['cu_' + cid] = { r: 'x', ic: 'skull', n: 'คำสาป: ' + C.n, ds: C.ds + ' · แลกกับ: พรหายากแถม 1 อย่าง + เศษความทรงจำตอนจบ +10%',
+      now: function (o) {
+        delete o.bl['cu_' + cid];
+        rgCuApply(o, cid);
+        var L = Object.keys(RG_BL).filter(function (b) { return RG_BL[b].r === 'e' && !(b === 'holy' && rgN(o, 'holy') >= 2); });
+        var g = L[Math.floor(Math.random() * L.length)]; if (g) rgGiveBoon(o, g);
+        sfx('boss'); burst(ENX - 40, 240, '#b03a6a', 26, 180);
+        o.cuCard = 'คำสาป! ' + C.n + ' · ' + C.ds + (g ? ' · แถมพร: ' + RG_BL[g].n : '');
+      } };
+  });
+  /* the old after-pick roll is gone; it now only shows the banner for a curse card that was picked */
+  rgCurse = function (o) { if (o.cuCard) { G.bannerT = 3; G.bannerTxt = o.cuCard; o.cuCard = ''; } };
+  var rgRoll0_320 = rgRoll;
+  rgRoll = function (o) {
+    var out = rgRoll0_320.apply(this, arguments);
+    if (Math.random() < rgCuChance(o)) {
+      var slots = [0, 1, 2].filter(function (i) { return !(RGS.auto >= 0 && i === RGS.auto); });
+      var s = slots[Math.floor(Math.random() * slots.length)], ids = Object.keys(RG_CU);
+      out[s] = 'cu_' + ids[Math.floor(Math.random() * ids.length)];
+    }
+    return out;
+  };
+  var rgPickShow0_320 = rgPickShow;
+  rgPickShow = function (o) {
+    var r = rgPickShow0_320.apply(this, arguments), p = $('rgPick');
+    var h = p && !p.hidden && p.querySelector('h2 + p');
+    if (h) h.innerHTML = 'พรอยู่ถึงจบรอบ · เลือกพรเดิมซ้ำได้ (แรงขึ้น) · <span class="rgcuw">☠ มีโอกาส ' + Math.round(rgCuChance(o) * 100) + '% มีการ์ดคำสาปโผล่ 1 ใบ (เลือกแล้วได้พรหายากแถม + เศษตอนจบ +10%)</span>';
+    return r;
+  };
+
   /* v200 accuracy & evasion: everyone 100% acc / 10% eva; enemies +1% of each every 10 s; bosses never miss */
   var ACC0 = 1, EVA0 = 0.10;
   function isBossU(u) { return !!(u && (u.boss || (u.d && (u.d.xb || u.d.pt || u.d.boss)))); }
@@ -22142,6 +22197,10 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
 
   /* v202 update log: newest first; the button shows a dot until the newest entry has been opened */
   var ULOG = [
+    { v: 'v320', t: 'เส้นทางพร: คำสาปมาเป็นการ์ด', it: [
+      'คำสาปไม่สุ่มโดนหลังเลือกพรแล้ว แต่จะโผล่มาเป็นการ์ดสีแดงปนกับการ์ดพร (โอกาส 20% เพิ่ม 1% ทุก 5 เวฟ สูงสุด 45% · ครั้งละไม่เกิน 1 ใบ)',
+      'เลือกการ์ดคำสาป = โดนคำสาปนั้น แต่ได้พรหายากแถม 1 อย่าง และเศษความทรงจำตอนจบ +10% ต่อคำสาป · ไม่อยากได้ก็เลือกใบอื่นหรือสุ่มใหม่',
+      'การ์ดคำสาปจะไม่ขึ้นในช่องที่ตั้งเลือกอัตโนมัติไว้ ออโต้จึงไม่หยิบคำสาปเอง'] },
     { v: 'v319', t: 'แก้รูปแมพหน้าหลักมืด', it: [
       'แก้รูปตัวอย่างแมพที่หน้าหลักค้างมืดและเลื่อนไปทับปุ่มลูกศร หลังปัดเปลี่ยนแมพตอนเปิดโหมดลดกราฟิก/โหมดเย็น'] },
     { v: 'v318', t: 'ปลุกพลังไม่แฟลช · ปุ่มกวาดสีเขียว · เศษนีฟล์ ×10', it: [
