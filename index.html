@@ -32169,7 +32169,7 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
       '<div class="lgpts" id="lgPts"></div><span class="lgsp"></span><span class="lgw" id="lgWal"></span></div>' +
       '<div class="lgbody"><nav class="lgnav" id="lgNav" role="tablist"></nav><div class="lgmain" id="lgMain"></div></div><div class="lgtoast" id="lgToast" aria-live="polite"></div>';
     ref.parentNode.insertBefore(sec, ref);
-    sec.addEventListener('click', lgClick);
+    sec.addEventListener('click', function (e) { lgClick(e); });   /* v453: always the current lgClick, and only one listener */
     try { v383Fit(); } catch (e) { errLog(e, 'legacy-hub-hero-mastery-1#4') }
     return sec;
   }
@@ -33334,14 +33334,6 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
       return;
     }
     return lgClick0_432.apply(this, arguments);
-  };
-  /* the click listener was bound to the old function: route through the new one */
-  (function () { var s = $('lgScreen'); if (s) { s.removeEventListener('click', lgClick0_432); s.addEventListener('click', function (e) { lgClick(e); }); } })();
-  var lgBuild0_432 = lgBuild;
-  lgBuild = function () {
-    var had = !!$('lgScreen'), s = lgBuild0_432.apply(this, arguments);
-    if (!had && s) { s.removeEventListener('click', lgClick0_432); s.addEventListener('click', function (e) { lgClick(e); }); }
-    return s;
   };
   var lgRender0_432 = lgRender;
   lgRender = function () { var t = $('lgTip'); if (t) t.hidden = true; return lgRender0_432.apply(this, arguments); };
@@ -40936,6 +40928,9 @@ Object.keys(DKS).forEach(function (k) { var e = DKS[k], im = new Image(); im.onl
 
   /* v202 update log: newest first; the button shows a dot until the newest entry has been opened */
   var ULOG = [
+    { v: 'v454', t: 'แก้ปุ่มในเส้นทางตำนานที่กดไม่ติด', it: [
+      'ปุ่มในหน้าเส้นทางตำนานทำงานซ้ำ 2 ครั้งต่อการแตะ ปุ่มแบบเปิด/ปิดเลยกลับที่เดิม: เลือกคำสาปในห้วงลึก ช่องโชว์ฮีโร่ในหอเกียรติยศ ฯลฯ ตอนนี้แตะครั้งเดียวทำงานครั้งเดียวแล้ว',
+      'ห้วงลึก: ปุ่มถอนตัวต้องแตะยืนยันอีกครั้งตามที่ตั้งใจไว้ (ก่อนหน้านี้แตะครั้งเดียวก็ถอนตัวเลย)'] },
     { v: 'v453', t: 'ปุ่ม AUTO เดิม · รางวัลเป็นรูป · แมพยาวไม่มีรอยต่อ', it: [
       'ปุ่ม AUTO กลับเป็นแบบเดิม (AUTO / เปิด · ปิด)',
       'ปุ่มอัปฐานไม่เรืองแสงแล้ว: เอาแสงวาบตอนอัปสำเร็จออก และบนมือถือปุ่มไม่ค้างสีหลังแตะ',
